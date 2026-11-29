@@ -1,16 +1,16 @@
 {
-  "scraped_at": "2026-11-28 15:11 UTC",
-  "total_items_indexed": 56,
+  "scraped_at": "2026-11-29 15:13 UTC",
+  "total_items_indexed": 87,
   "slot_summary": [
     {
       "assetType": 44,
       "slot": "Shoulder",
       "price_floor": 55,
-      "chart_hits": 5,
-      "low_fav_breakouts": 2,
-      "min_favs_in_chart": 789,
+      "chart_hits": 8,
+      "low_fav_breakouts": 4,
+      "min_favs_in_chart": 695,
       "creator_diversity_pct": 100,
-      "openness_score": 61.1
+      "openness_score": 75.7
     },
     {
       "assetType": 42,
@@ -26,11 +26,11 @@
       "assetType": 45,
       "slot": "Front",
       "price_floor": 55,
-      "chart_hits": 5,
-      "low_fav_breakouts": 1,
-      "min_favs_in_chart": 1665,
+      "chart_hits": 7,
+      "low_fav_breakouts": 3,
+      "min_favs_in_chart": 1007,
       "creator_diversity_pct": 100,
-      "openness_score": 49.2
+      "openness_score": 71.0
     },
     {
       "assetType": 43,
@@ -38,50 +38,50 @@
       "price_floor": 55,
       "chart_hits": 3,
       "low_fav_breakouts": 1,
-      "min_favs_in_chart": 1357,
+      "min_favs_in_chart": 1466,
       "creator_diversity_pct": 100,
-      "openness_score": 58.7
+      "openness_score": 58.3
     },
     {
       "assetType": 47,
       "slot": "Waist",
       "price_floor": 65,
-      "chart_hits": 1,
-      "low_fav_breakouts": 1,
-      "min_favs_in_chart": 649,
+      "chart_hits": 3,
+      "low_fav_breakouts": 2,
+      "min_favs_in_chart": 1959,
       "creator_diversity_pct": 100,
-      "openness_score": 60.9
+      "openness_score": 75.4
     },
     {
       "assetType": 8,
       "slot": "Hat",
       "price_floor": 95,
-      "chart_hits": 15,
-      "low_fav_breakouts": 7,
-      "min_favs_in_chart": 505,
-      "creator_diversity_pct": 80,
-      "openness_score": 93.9
+      "chart_hits": 33,
+      "low_fav_breakouts": 11,
+      "min_favs_in_chart": 293,
+      "creator_diversity_pct": 73,
+      "openness_score": 100.0
     },
     {
       "assetType": 46,
       "slot": "Back",
       "price_floor": 140,
-      "chart_hits": 1,
-      "low_fav_breakouts": 0,
-      "min_favs_in_chart": 36499,
+      "chart_hits": 4,
+      "low_fav_breakouts": 1,
+      "min_favs_in_chart": 4299,
       "creator_diversity_pct": 100,
-      "openness_score": 35.0
+      "openness_score": 48.7
     }
   ],
   "keyword_stats": [
     {
-      "keyword": "crown",
+      "keyword": "horns",
       "sample_count": 30,
-      "low_fav_count": 14,
-      "median_favs": 4703,
-      "avg_favs": 45248,
-      "top_example": "Silver Star Iconic Sigil Crown",
-      "top_example_favs": 87434
+      "low_fav_count": 13,
+      "median_favs": 4746,
+      "avg_favs": 12929,
+      "top_example": "[⏳] Black Steel Horns Of Conquest",
+      "top_example_favs": 77135
     }
   ],
   "hype_radar": [
@@ -113,7 +113,7 @@
         "Latveria",
         "Marvel"
       ],
-      "days_until": 20,
+      "days_until": 19,
       "lead_score": 98
     },
     {
@@ -135,7 +135,7 @@
         "Liquid Platinum Silver"
       ],
       "banned_terms": [],
-      "days_until": 27,
+      "days_until": 26,
       "lead_score": 98
     },
     {
@@ -162,7 +162,7 @@
         "Igris",
         "Arise"
       ],
-      "days_until": 48,
+      "days_until": 47,
       "lead_score": 76
     },
     {
@@ -189,7 +189,7 @@
         "Gojo",
         "Domain Expansion"
       ],
-      "days_until": 65,
+      "days_until": 64,
       "lead_score": 76
     },
     {
@@ -215,7 +215,7 @@
         "Tanjiro",
         "Muzan"
       ],
-      "days_until": 107,
+      "days_until": 106,
       "lead_score": 62
     }
   ],
@@ -435,27 +435,6 @@
   ],
   "items": [
     {
-      "id": 77762950612663,
-      "name": "Cartoony Rainbow Crown Neck Fur Dragon Aura Combo",
-      "creator": "Dodanuki UGC",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 1083,
-      "sources": [
-        "KW:crown #2"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 2,
-      "breakout_score": 90.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/77762950612663"
-    },
-    {
       "id": 79586674805678,
       "name": "Frozen Star Crown",
       "creator": "JuiceStudio",
@@ -463,84 +442,96 @@
       "slot": "Hat",
       "floor": 95,
       "price": 120,
-      "favs": 513,
+      "favs": 755,
       "sources": [
-        "Day Best #4",
-        "KW:crown #5"
+        "Day Best #7"
       ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 4,
-      "breakout_score": 90.8,
+      "keywords": [],
+      "best_rank": 7,
+      "breakout_score": 83.6,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/79586674805678"
     },
     {
-      "id": 79051349287789,
-      "name": "Fallen Star Crown",
-      "creator": "JuiceStudio",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 800000,
-      "favs": 1036,
-      "sources": [
-        "Day Best #14",
-        "KW:crown #7"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 7,
-      "breakout_score": 81.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/79051349287789"
-    },
-    {
-      "id": 77768812563857,
-      "name": "Black spinel Domino Crown",
-      "creator": "LARP COMMUNITYs",
+      "id": 17514082488,
+      "name": "✅ Horns",
+      "creator": "Glowz UGC",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 73,
+      "favs": 2489,
       "sources": [
-        "KW:crown #11"
+        "KW:horns #2"
       ],
       "keywords": [
-        "crown"
+        "horns"
       ],
-      "best_rank": 11,
-      "breakout_score": 79.6,
+      "best_rank": 2,
+      "breakout_score": 81.7,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/77768812563857"
+      "url": "https://www.roblox.com/catalog/17514082488"
     },
     {
-      "id": 105211886310674,
-      "name": "Emerald of Domino Crown",
-      "creator": "ScriptingZek",
+      "id": 139448474533934,
+      "name": "Coquette Pink Bow 🎀",
+      "creator": "JetLag805",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 95,
+      "favs": 1007,
+      "sources": [
+        "Day Rising #8"
+      ],
+      "keywords": [],
+      "best_rank": 8,
+      "breakout_score": 80.2,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/139448474533934"
+    },
+    {
+      "id": 125854398660726,
+      "name": "Christmas Happy Hamster Meme Waist Plush 🎅🐹",
+      "creator": "PlushiesDL",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 65,
+      "favs": 1959,
+      "sources": [
+        "Day Rising #5"
+      ],
+      "keywords": [],
+      "best_rank": 5,
+      "breakout_score": 80.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/125854398660726"
+    },
+    {
+      "id": 107497102988622,
+      "name": "Cartoony Horns and Halo White",
+      "creator": "Cartoony Ugcs!",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
-      "price": 878878878,
-      "favs": 505,
+      "price": 95,
+      "favs": 1303,
       "sources": [
-        "Day Best #29",
-        "KW:crown #10"
+        "KW:horns #9"
       ],
       "keywords": [
-        "crown"
+        "horns"
       ],
-      "best_rank": 10,
-      "breakout_score": 79.2,
+      "best_rank": 9,
+      "breakout_score": 76.7,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/105211886310674"
+      "url": "https://www.roblox.com/catalog/107497102988622"
     },
     {
       "id": 113968382529920,
@@ -550,16 +541,155 @@
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 1170,
+      "favs": 1331,
       "sources": [
         "Day Best #9"
       ],
       "keywords": [],
       "best_rank": 9,
-      "breakout_score": 77.4,
+      "breakout_score": 76.5,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/113968382529920"
+    },
+    {
+      "id": 138542382349571,
+      "name": ",, 🖤. black gothic bat beret with horns",
+      "creator": "sry",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 1173,
+      "sources": [
+        "KW:horns #10"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 10,
+      "breakout_score": 75.6,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/138542382349571"
+    },
+    {
+      "id": 135404929185391,
+      "name": "Dr Doom's Vest",
+      "creator": "[CO // 零]",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 65,
+      "favs": 2540,
+      "sources": [
+        "Day Rising #6"
+      ],
+      "keywords": [],
+      "best_rank": 6,
+      "breakout_score": 74.8,
+      "low_fav_breakout": true,
+      "copyright_clean_title": false,
+      "url": "https://www.roblox.com/catalog/135404929185391"
+    },
+    {
+      "id": 129630202884241,
+      "name": "[ANIMATED] Gold Sovereign Dominus w/ Horns",
+      "creator": "Xanto Store",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 854,
+      "sources": [
+        "KW:horns #13"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 13,
+      "breakout_score": 71.7,
+      "low_fav_breakout": true,
+      "copyright_clean_title": false,
+      "url": "https://www.roblox.com/catalog/129630202884241"
+    },
+    {
+      "id": 108761572114503,
+      "name": "White/Gold Jewelled Horns of the Abyss",
+      "creator": "UGC Corp.",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 978,
+      "sources": [
+        "Day Rising #13"
+      ],
+      "keywords": [],
+      "best_rank": 13,
+      "breakout_score": 71.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/108761572114503"
+    },
+    {
+      "id": 79051349287789,
+      "name": "Fallen Star Crown",
+      "creator": "JuiceStudio",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 800000,
+      "favs": 1072,
+      "sources": [
+        "Day Best #13"
+      ],
+      "keywords": [],
+      "best_rank": 13,
+      "breakout_score": 70.6,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/79051349287789"
+    },
+    {
+      "id": 128696352244852,
+      "name": "[UGC] Abyss Frost Horns",
+      "creator": "QuantumPhoenix Studio",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 356,
+      "sources": [
+        "KW:horns #15"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 15,
+      "breakout_score": 70.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/128696352244852"
+    },
+    {
+      "id": 76302941962353,
+      "name": "Dr Doom's Waist & Belt",
+      "creator": "[CO // 零]",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 75,
+      "favs": 2534,
+      "sources": [
+        "Day Rising #9"
+      ],
+      "keywords": [],
+      "best_rank": 9,
+      "breakout_score": 69.8,
+      "low_fav_breakout": true,
+      "copyright_clean_title": false,
+      "url": "https://www.roblox.com/catalog/76302941962353"
     },
     {
       "id": 70628516537542,
@@ -569,117 +699,77 @@
       "slot": "Neck",
       "floor": 55,
       "price": 55,
-      "favs": 1357,
+      "favs": 1466,
       "sources": [
-        "Day Best #12"
+        "Day Best #14"
       ],
       "keywords": [],
-      "best_rank": 12,
-      "breakout_score": 70.9,
+      "best_rank": 14,
+      "breakout_score": 66.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/70628516537542"
     },
     {
-      "id": 81137095602172,
-      "name": "Black Void Star Crown",
-      "creator": "The.Archive",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 105,
-      "favs": 601,
-      "sources": [
-        "KW:crown #15"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 15,
-      "breakout_score": 69.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/81137095602172"
-    },
-    {
-      "id": 78708503573594,
-      "name": "Christmas Santa Bag",
-      "creator": "SANTA CLAUS CHRISTMAS",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 1718,
-      "sources": [
-        "Day Best #15"
-      ],
-      "keywords": [],
-      "best_rank": 15,
-      "breakout_score": 63.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/78708503573594"
-    },
-    {
-      "id": 78229234323335,
-      "name": "Cartoony Galaxy Crown🌌",
-      "creator": "B5 UGC",
+      "id": 104129072358104,
+      "name": "White Jeweled Moon Horns of the Abyss",
+      "creator": "UGC Corp.",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 1490,
+      "favs": 947,
       "sources": [
-        "KW:crown #18"
+        "Day Rising #17"
       ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 18,
-      "breakout_score": 59.4,
+      "keywords": [],
+      "best_rank": 17,
+      "breakout_score": 63.7,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/78229234323335"
+      "url": "https://www.roblox.com/catalog/104129072358104"
     },
     {
-      "id": 80812035227335,
-      "name": "Diamond of Domino Crown",
-      "creator": "ScriptingZek",
+      "id": 135559890234978,
+      "name": "⏳ Rainbow Animated Neon Fiery Horns",
+      "creator": "Aura Drops",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
-      "price": 999999999,
-      "favs": 295,
+      "price": 95,
+      "favs": 5004,
       "sources": [
-        "KW:crown #21"
+        "KW:horns #4"
       ],
       "keywords": [
-        "crown"
+        "horns"
       ],
-      "best_rank": 21,
-      "breakout_score": 58.8,
-      "low_fav_breakout": true,
+      "best_rank": 4,
+      "breakout_score": 62.6,
+      "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/80812035227335"
+      "url": "https://www.roblox.com/catalog/135559890234978"
     },
     {
-      "id": 82506262177515,
-      "name": "Girl Avatar Bundle Shoulder",
-      "creator": "Bundles For People",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 789,
+      "id": 88721021754934,
+      "name": "Black and Gold Netherworld Horns",
+      "creator": "bucket",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 818,
       "sources": [
-        "Day Best #20"
+        "KW:horns #18"
       ],
-      "keywords": [],
-      "best_rank": 20,
-      "breakout_score": 58.7,
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 18,
+      "breakout_score": 62.4,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/82506262177515"
+      "url": "https://www.roblox.com/catalog/88721021754934"
     },
     {
       "id": 123725951778786,
@@ -689,218 +779,155 @@
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 5307,
+      "favs": 5538,
       "sources": [
-        "Day Best #6"
+        "Day Best #3"
       ],
       "keywords": [],
-      "best_rank": 6,
-      "breakout_score": 58.2,
+      "best_rank": 3,
+      "breakout_score": 60.6,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/123725951778786"
     },
     {
-      "id": 127662133511369,
-      "name": "Pink Diamond of Domino Crown",
-      "creator": "ScriptingZek",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 676676676,
-      "favs": 257,
-      "sources": [
-        "KW:crown #22"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 22,
-      "breakout_score": 57.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/127662133511369"
-    },
-    {
-      "id": 125258369023053,
-      "name": "crown",
-      "creator": "On Clearance",
+      "id": 127788341921145,
+      "name": "anime bunny camohood (◍ ´꒳` ◍)",
+      "creator": "xoi7o",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 4703,
+      "favs": 2539,
       "sources": [
-        "KW:crown #12"
+        "Day Rising #15"
       ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 12,
-      "breakout_score": 53.5,
+      "keywords": [],
+      "best_rank": 15,
+      "breakout_score": 59.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/125258369023053"
+      "url": "https://www.roblox.com/catalog/127788341921145"
     },
     {
-      "id": 93996612400798,
-      "name": "⌛ RAINBOW ANIMATED | Neon Star Crown",
-      "creator": "TOP UGC!",
+      "id": 106012774319975,
+      "name": "Static Wolf Head",
+      "creator": "Hlghnoon",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
-      "price": 95,
-      "favs": 749,
+      "price": 90,
+      "favs": 3842,
       "sources": [
-        "KW:crown #23"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 23,
-      "breakout_score": 53.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/93996612400798"
-    },
-    {
-      "id": 113936189730604,
-      "name": "Black Tactical Neck Gaiter Face Mask",
-      "creator": "Prysm UGC",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 55,
-      "favs": 5520,
-      "sources": [
-        "Day Best #11"
+        "Day Rising #11"
       ],
       "keywords": [],
       "best_rank": 11,
-      "breakout_score": 50.6,
+      "breakout_score": 59.5,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/106012774319975"
+    },
+    {
+      "id": 93122648739548,
+      "name": "Black/Gold Jewelled Horns of the Abyss",
+      "creator": "UGC Corp.",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 1082,
+      "sources": [
+        "Day Rising #19"
+      ],
+      "keywords": [],
+      "best_rank": 19,
+      "breakout_score": 59.4,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/93122648739548"
+    },
+    {
+      "id": 80008924771949,
+      "name": "Christmas Cowboy Hat",
+      "creator": "Prysm UGC",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 293,
+      "sources": [
+        "Day Best #21"
+      ],
+      "keywords": [],
+      "best_rank": 21,
+      "breakout_score": 58.8,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/80008924771949"
+    },
+    {
+      "id": 17321891045,
+      "name": "black devil beret with Bows and horns",
+      "creator": "inveracity",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 5084,
+      "sources": [
+        "KW:horns #7"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 7,
+      "breakout_score": 58.2,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/113936189730604"
+      "url": "https://www.roblox.com/catalog/17321891045"
     },
     {
-      "id": 114479588499349,
-      "name": "White Grunge Star Crown",
-      "creator": "KARNAGE UGC",
+      "id": 109349282861393,
+      "name": "ᨳ dreamy unicorn princess horn pastel sprinkles",
+      "creator": "tinsier",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 484,
+      "favs": 2298,
       "sources": [
-        "KW:crown #25"
+        "KW:horns #17"
       ],
       "keywords": [
-        "crown"
+        "horns"
       ],
-      "best_rank": 25,
-      "breakout_score": 50.3,
+      "best_rank": 17,
+      "breakout_score": 57.6,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/114479588499349"
+      "url": "https://www.roblox.com/catalog/109349282861393"
     },
     {
-      "id": 127601634384278,
-      "name": "Silver of Domino Crown",
-      "creator": "ScriptingZek",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 414414414,
-      "favs": 119,
-      "sources": [
-        "KW:crown #27"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 27,
-      "breakout_score": 47.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/127601634384278"
-    },
-    {
-      "id": 119497272557521,
-      "name": "GTA VI Physical Disc Case",
-      "creator": "Nagetto Devs",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 1665,
-      "sources": [
-        "Day Best #25"
-      ],
-      "keywords": [],
-      "best_rank": 25,
-      "breakout_score": 46.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/119497272557521"
-    },
-    {
-      "id": 77651599453951,
-      "name": "Halloween Music Emote Pack 🎃 Forsaken",
-      "creator": "RELICSxyz",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 399,
-      "favs": 649,
-      "sources": [
-        "Day Best #27"
-      ],
-      "keywords": [],
-      "best_rank": 27,
-      "breakout_score": 45.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/77651599453951"
-    },
-    {
-      "id": 117021544168081,
-      "name": "christmas hat with bow ♡",
-      "creator": "Few Bux's UGC",
+      "id": 129553179219590,
+      "name": "[ANIMATED] Grey Glitch Spiked Horns",
+      "creator": ".L3NXQ",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 2753,
+      "favs": 662,
       "sources": [
-        "Day Best #23"
-      ],
-      "keywords": [],
-      "best_rank": 23,
-      "breakout_score": 45.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/117021544168081"
-    },
-    {
-      "id": 131934011398606,
-      "name": "Black Antler Crown",
-      "creator": "THINK DIFFERENT.",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 888,
-      "favs": 1658,
-      "sources": [
-        "KW:crown #28"
+        "KW:horns #21"
       ],
       "keywords": [
-        "crown"
+        "horns"
       ],
-      "best_rank": 28,
-      "breakout_score": 40.9,
+      "best_rank": 21,
+      "breakout_score": 57.4,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/131934011398606"
+      "url": "https://www.roblox.com/catalog/129553179219590"
     },
     {
       "id": 129278995181160,
@@ -910,37 +937,374 @@
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 2609,
+      "favs": 2704,
       "sources": [
-        "Day Best #28"
+        "Day Best #16"
       ],
       "keywords": [],
-      "best_rank": 28,
-      "breakout_score": 38.0,
+      "best_rank": 16,
+      "breakout_score": 57.4,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/129278995181160"
     },
     {
-      "id": 116375583041217,
-      "name": "Pastel Pink Heart Tiara Princess Crown",
-      "creator": "chained",
+      "id": 125657332155295,
+      "name": "Black Horns",
+      "creator": "OceanCraft UGC",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 2231,
+      "favs": 4234,
       "sources": [
-        "KW:crown #29"
+        "KW:horns #11"
       ],
       "keywords": [
-        "crown"
+        "horns"
       ],
-      "best_rank": 29,
-      "breakout_score": 37.5,
+      "best_rank": 11,
+      "breakout_score": 57.4,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/116375583041217"
+      "url": "https://www.roblox.com/catalog/125657332155295"
+    },
+    {
+      "id": 89809295283971,
+      "name": "good boy text",
+      "creator": "ShadowStyles",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 1973,
+      "sources": [
+        "Day Best #18"
+      ],
+      "keywords": [],
+      "best_rank": 18,
+      "breakout_score": 57.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/89809295283971"
+    },
+    {
+      "id": 82506262177515,
+      "name": "Girl Avatar Bundle Shoulder",
+      "creator": "Bundles For People",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 1181,
+      "sources": [
+        "Day Best #20"
+      ],
+      "keywords": [],
+      "best_rank": 20,
+      "breakout_score": 57.1,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/82506262177515"
+    },
+    {
+      "id": 113936189730604,
+      "name": "Black Tactical Neck Gaiter Face Mask",
+      "creator": "Prysm UGC",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 5607,
+      "sources": [
+        "Day Best #10"
+      ],
+      "keywords": [],
+      "best_rank": 10,
+      "breakout_score": 51.3,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/113936189730604"
+    },
+    {
+      "id": 121633519496631,
+      "name": "black plaid emo horn beret w pins",
+      "creator": "westwood archive",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 275,
+      "sources": [
+        "KW:horns #25"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 25,
+      "breakout_score": 51.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/121633519496631"
+    },
+    {
+      "id": 99026660375515,
+      "name": "Studded Yellow Goth Yabujin Y2K Evade Spiked Hood",
+      "creator": "Linphéa",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 5242,
+      "sources": [
+        "Day Rising #12"
+      ],
+      "keywords": [],
+      "best_rank": 12,
+      "breakout_score": 50.7,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/99026660375515"
+    },
+    {
+      "id": 122093182090165,
+      "name": "♡ Cute Devil Horns with Hair Clips",
+      "creator": "Astore",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 2249,
+      "sources": [
+        "KW:horns #22"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 22,
+      "breakout_score": 49.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/122093182090165"
+    },
+    {
+      "id": 90982254786684,
+      "name": "[⌛RED] Stormblazing Horns",
+      "creator": "Paradx",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 249,
+      "favs": 1471,
+      "sources": [
+        "KW:horns #24"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 24,
+      "breakout_score": 48.7,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/90982254786684"
+    },
+    {
+      "id": 110427246937459,
+      "name": "Winter Christmas Plaid Scarf [3.0]",
+      "creator": "Chaotiq",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 55,
+      "favs": 3166,
+      "sources": [
+        "Day Rising #21"
+      ],
+      "keywords": [],
+      "best_rank": 21,
+      "breakout_score": 47.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/110427246937459"
+    },
+    {
+      "id": 18912324439,
+      "name": "✅ Green Horns",
+      "creator": "Glowz UGC",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 851,
+      "sources": [
+        "KW:horns #26"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 26,
+      "breakout_score": 47.2,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/18912324439"
+    },
+    {
+      "id": 130500650503623,
+      "name": "Black Valk🖤[CODE：7003]🖤Cheap",
+      "creator": "23:58",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 6592,
+      "sources": [
+        "Day Rising #10"
+      ],
+      "keywords": [],
+      "best_rank": 10,
+      "breakout_score": 46.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": false,
+      "url": "https://www.roblox.com/catalog/130500650503623"
+    },
+    {
+      "id": 136976484271931,
+      "name": "black small side devil horns",
+      "creator": "SNAKEYESS",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 414,
+      "sources": [
+        "KW:horns #28"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 28,
+      "breakout_score": 44.7,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/136976484271931"
+    },
+    {
+      "id": 12770193464,
+      "name": "Small Black Horns",
+      "creator": "iSEANxo",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 4746,
+      "sources": [
+        "KW:horns #19"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 19,
+      "breakout_score": 43.8,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/12770193464"
+    },
+    {
+      "id": 79802642771513,
+      "name": "Girl Emo Avatar",
+      "creator": "shynz",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 3395,
+      "sources": [
+        "Day Rising #23"
+      ],
+      "keywords": [],
+      "best_rank": 23,
+      "breakout_score": 43.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/79802642771513"
+    },
+    {
+      "id": 109118626979185,
+      "name": "Cartoony Black&White",
+      "creator": "Dodanuki UGC",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 695,
+      "sources": [
+        "Day Best #29"
+      ],
+      "keywords": [],
+      "best_rank": 29,
+      "breakout_score": 42.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/109118626979185"
+    },
+    {
+      "id": 79872318329464,
+      "name": "Goose Beanie",
+      "creator": "6 ᅠ ᅠ",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 503,
+      "sources": [
+        "Day Rising #30"
+      ],
+      "keywords": [],
+      "best_rank": 30,
+      "breakout_score": 40.6,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/79872318329464"
+    },
+    {
+      "id": 93448468211775,
+      "name": "absorbent matching blue",
+      "creator": "pippo ୨ৎ",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 65,
+      "favs": 7929,
+      "sources": [
+        "Day Best #8"
+      ],
+      "keywords": [],
+      "best_rank": 8,
+      "breakout_score": 40.5,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/93448468211775"
+    },
+    {
+      "id": 132596082611263,
+      "name": "(҂  °´ཀ °) niche vampire bat wings and horns",
+      "creator": "kakujas",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 3127,
+      "sources": [
+        "KW:horns #27"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 27,
+      "breakout_score": 38.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/132596082611263"
     },
     {
       "id": 86404483074277,
@@ -950,77 +1314,136 @@
       "slot": "Front",
       "floor": 55,
       "price": 55,
-      "favs": 6795,
+      "favs": 6971,
       "sources": [
-        "Day Best #17"
+        "Day Best #19"
       ],
       "keywords": [],
-      "best_rank": 17,
-      "breakout_score": 37.2,
+      "best_rank": 19,
+      "breakout_score": 34.3,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/86404483074277"
     },
     {
-      "id": 124249545351593,
-      "name": "Rainbow Crown",
-      "creator": "qliz",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 4121,
+      "id": 91595308408602,
+      "name": "Human Anatomy Label Weirdcore Dreamcore Aura (Red)",
+      "creator": "Vellichore",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 4299,
       "sources": [
-        "KW:crown #26"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 26,
-      "breakout_score": 36.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/124249545351593"
-    },
-    {
-      "id": 14968831239,
-      "name": "Glimmer Gold Shadow Crown",
-      "creator": "Aesthetic Vibe",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 5762,
-      "sources": [
-        "KW:crown #24"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 24,
-      "breakout_score": 33.3,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/14968831239"
-    },
-    {
-      "id": 83389659801057,
-      "name": "Brown Fur Fluffy Winter Earmuffs",
-      "creator": "qliz",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 3495,
-      "sources": [
-        "Day Best #30"
+        "Day Rising #28"
       ],
       "keywords": [],
-      "best_rank": 30,
-      "breakout_score": 32.2,
+      "best_rank": 28,
+      "breakout_score": 32.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/83389659801057"
+      "url": "https://www.roblox.com/catalog/91595308408602"
+    },
+    {
+      "id": 73890195247643,
+      "name": "Long Bunny Ears",
+      "creator": "Peak Design",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 6595,
+      "sources": [
+        "Day Rising #25"
+      ],
+      "keywords": [],
+      "best_rank": 25,
+      "breakout_score": 29.1,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/73890195247643"
+    },
+    {
+      "id": 2226791400,
+      "name": "Wooly Winter Wizard Hat",
+      "creator": "Roblox",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 200,
+      "favs": 8630,
+      "sources": [
+        "Day Rising #20"
+      ],
+      "keywords": [],
+      "best_rank": 20,
+      "breakout_score": 26.3,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/2226791400"
+    },
+    {
+      "id": 104644438395334,
+      "name": "[🌟 Emissive] Glow Moon Stars Sakura Black Horns",
+      "creator": "Prime UGC 3",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 500,
+      "favs": 6063,
+      "sources": [
+        "KW:horns #30"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 30,
+      "breakout_score": 25.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/104644438395334"
+    },
+    {
+      "id": 117833666399641,
+      "name": "Horns",
+      "creator": "Hatty's Heaven",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 10337,
+      "sources": [
+        "KW:horns #14"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 14,
+      "breakout_score": 23.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/117833666399641"
+    },
+    {
+      "id": 95287708531950,
+      "name": "White Alicorn Horn",
+      "creator": "The Faerie Workshop",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 11087,
+      "sources": [
+        "KW:horns #23"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 23,
+      "breakout_score": 14.6,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/95287708531950"
     },
     {
       "id": 74450601740888,
@@ -1030,79 +1453,56 @@
       "slot": "Shoulder",
       "floor": 55,
       "price": 55,
-      "favs": 12201,
+      "favs": 12373,
       "sources": [
-        "Day Best #8"
+        "Day Best #11"
       ],
       "keywords": [],
-      "best_rank": 8,
-      "breakout_score": 16.0,
+      "best_rank": 11,
+      "breakout_score": 14.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/74450601740888"
     },
     {
-      "id": 72903137528791,
-      "name": "Thorn Crown 3.0",
-      "creator": "[ Content DeIeted ]ᅠᅠ",
+      "id": 135537564863547,
+      "name": "Red Void⚠️[CODE：3001]⚠️Cheap",
+      "creator": "Roblox ᅠᅠ ᅠ ᅠ ᅠᅠ ᅠ ᅠ",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 12265,
+      "favs": 12312,
       "sources": [
-        "KW:crown #17"
+        "Day Rising #26"
       ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 17,
-      "breakout_score": 12.4,
+      "keywords": [],
+      "best_rank": 26,
+      "breakout_score": 9.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/72903137528791"
+      "url": "https://www.roblox.com/catalog/135537564863547"
     },
     {
-      "id": 130919632456300,
-      "name": "Red Crown",
-      "creator": "qliz",
+      "id": 72289299633112,
+      "name": "black small devil horns",
+      "creator": "SNAKEYESS",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 12233,
+      "favs": 14104,
       "sources": [
-        "KW:crown #20"
+        "KW:horns #5"
       ],
       "keywords": [
-        "crown"
+        "horns"
       ],
-      "best_rank": 20,
-      "breakout_score": 11.4,
+      "best_rank": 5,
+      "breakout_score": 5.5,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/130919632456300"
-    },
-    {
-      "id": 118035446358036,
-      "name": "[ANIMATED] Angelic Crown",
-      "creator": "hav_iir",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 13651,
-      "sources": [
-        "KW:crown #6"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 6,
-      "breakout_score": 8.1,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/118035446358036"
+      "url": "https://www.roblox.com/catalog/72289299633112"
     },
     {
       "id": 82367619524356,
@@ -1112,79 +1512,56 @@
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 15510,
+      "favs": 15665,
       "sources": [
-        "Day Best #16"
+        "Day Best #17"
       ],
       "keywords": [],
-      "best_rank": 16,
+      "best_rank": 17,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/82367619524356"
     },
     {
-      "id": 139064829356225,
-      "name": "Tropical Flower Crown",
-      "creator": "Fijis UGC",
+      "id": 102085951637372,
+      "name": "Cat Ears",
+      "creator": "Clover Tree",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 15775,
+      "favs": 17901,
       "sources": [
-        "KW:crown #13"
+        "Day Best #30"
       ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 13,
+      "keywords": [],
+      "best_rank": 30,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/139064829356225"
+      "url": "https://www.roblox.com/catalog/102085951637372"
     },
     {
-      "id": 13735317450,
-      "name": "Black Spike Crown",
-      "creator": "afterthefall",
+      "id": 108618158585510,
+      "name": "Bloodmoon Red Antler Horns",
+      "creator": "Wospooki",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
-      "price": 95,
-      "favs": 16157,
+      "price": 105,
+      "favs": 19026,
       "sources": [
-        "KW:crown #19"
+        "KW:horns #16"
       ],
       "keywords": [
-        "crown"
-      ],
-      "best_rank": 19,
-      "breakout_score": 0.0,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/13735317450"
-    },
-    {
-      "id": 18333944447,
-      "name": "Burger King Crown",
-      "creator": "heIIsing",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 17196,
-      "sources": [
-        "KW:crown #16"
-      ],
-      "keywords": [
-        "crown"
+        "horns"
       ],
       "best_rank": 16,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/18333944447"
+      "url": "https://www.roblox.com/catalog/108618158585510"
     },
     {
       "id": 72173440970233,
@@ -1194,7 +1571,7 @@
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 21581,
+      "favs": 21929,
       "sources": [
         "Day Best #2"
       ],
@@ -1206,6 +1583,67 @@
       "url": "https://www.roblox.com/catalog/72173440970233"
     },
     {
+      "id": 91823990696838,
+      "name": "Glitch Animated Halo+Horn Angel/Devil B/W",
+      "creator": "JOYFUL UGC",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 22917,
+      "sources": [
+        "KW:horns #29"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 29,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/91823990696838"
+    },
+    {
+      "id": 112416963940858,
+      "name": "(ANIMATED) Alya cape",
+      "creator": "Oboreru?",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 23488,
+      "sources": [
+        "Day Rising #16"
+      ],
+      "keywords": [],
+      "best_rank": 16,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/112416963940858"
+    },
+    {
+      "id": 121282939995677,
+      "name": "Black spiky horns",
+      "creator": "Atemporal.",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 23980,
+      "sources": [
+        "KW:horns #20"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 20,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/121282939995677"
+    },
+    {
       "id": 75908917097690,
       "name": "Comfy Dark Red Christmas Santa Hat",
       "creator": "vuriae",
@@ -1213,37 +1651,56 @@
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 24007,
+      "favs": 24246,
       "sources": [
-        "Day Best #7"
+        "Day Best #6"
       ],
       "keywords": [],
-      "best_rank": 7,
+      "best_rank": 6,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/75908917097690"
     },
     {
-      "id": 134980470062677,
-      "name": "Black and White Crown",
-      "creator": "qliz",
+      "id": 86364637078572,
+      "name": "Unicorn Horn W/ Ears",
+      "creator": "Dream Haze",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 24812,
+      "favs": 24978,
       "sources": [
-        "KW:crown #4"
+        "KW:horns #3"
       ],
       "keywords": [
-        "crown"
+        "horns"
       ],
-      "best_rank": 4,
+      "best_rank": 3,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/134980470062677"
+      "url": "https://www.roblox.com/catalog/86364637078572"
+    },
+    {
+      "id": 140094373109538,
+      "name": "Goat Mask",
+      "creator": "Grame",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 25261,
+      "sources": [
+        "Day Rising #24"
+      ],
+      "keywords": [],
+      "best_rank": 24,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/140094373109538"
     },
     {
       "id": 119153912220117,
@@ -1253,12 +1710,12 @@
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 28192,
+      "favs": 28383,
       "sources": [
-        "Day Best #22"
+        "Day Best #27"
       ],
       "keywords": [],
-      "best_rank": 22,
+      "best_rank": 27,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
@@ -1272,56 +1729,77 @@
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 29605,
+      "favs": 29956,
       "sources": [
-        "Day Best #10"
+        "Day Best #15"
       ],
       "keywords": [],
-      "best_rank": 10,
+      "best_rank": 15,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/109543446057602"
     },
     {
-      "id": 116930991247014,
-      "name": "Black Gothic Void Rusty Halo Crown",
-      "creator": "holysoul",
+      "id": 75649909674942,
+      "name": "Sup Beanie",
+      "creator": "6 ᅠ ᅠ",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 30448,
+      "favs": 31650,
       "sources": [
-        "KW:crown #8"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 8,
-      "breakout_score": 0.0,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/116930991247014"
-    },
-    {
-      "id": 122679841619004,
-      "name": "Key of Infinite Wonders",
-      "creator": "Roblox",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 36499,
-      "sources": [
-        "Day Best #1"
+        "Day Rising #3"
       ],
       "keywords": [],
-      "best_rank": 1,
+      "best_rank": 3,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/122679841619004"
+      "url": "https://www.roblox.com/catalog/75649909674942"
+    },
+    {
+      "id": 121458674500549,
+      "name": "pastel unicorn horn w/ sparkles",
+      "creator": "too sweet'",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 32610,
+      "sources": [
+        "KW:horns #6"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 6,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/121458674500549"
+    },
+    {
+      "id": 99570148974424,
+      "name": "Spiraled Horn & Fur Lamb Ears",
+      "creator": "Benere's Fabulous UGC",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 36654,
+      "sources": [
+        "KW:horns #12"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 12,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/99570148974424"
     },
     {
       "id": 97956435042472,
@@ -1331,12 +1809,12 @@
       "slot": "Front",
       "floor": 55,
       "price": 55,
-      "favs": 41630,
+      "favs": 41934,
       "sources": [
-        "Day Best #24"
+        "Day Best #23"
       ],
       "keywords": [],
-      "best_rank": 24,
+      "best_rank": 23,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": false,
@@ -1350,37 +1828,36 @@
       "slot": "Front",
       "floor": 55,
       "price": 55,
-      "favs": 42210,
+      "favs": 42965,
       "sources": [
-        "Day Best #26"
+        "Day Rising #14"
       ],
       "keywords": [],
-      "best_rank": 26,
+      "best_rank": 14,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/140217304136945"
     },
     {
-      "id": 139985855730835,
-      "name": "Cartoony Crown",
-      "creator": "qliz",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 45517,
+      "id": 122679841619004,
+      "name": "Key of Infinite Wonders",
+      "creator": "Roblox",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 45808,
       "sources": [
-        "KW:crown #3"
+        "Day Best #1",
+        "Day Rising #1"
       ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 3,
+      "keywords": [],
+      "best_rank": 1,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/139985855730835"
+      "url": "https://www.roblox.com/catalog/122679841619004"
     },
     {
       "id": 77947662255350,
@@ -1390,58 +1867,16 @@
       "slot": "Shoulder",
       "floor": 55,
       "price": 55,
-      "favs": 46612,
+      "favs": 46830,
       "sources": [
-        "Day Best #19"
+        "Day Best #24"
       ],
       "keywords": [],
-      "best_rank": 19,
+      "best_rank": 24,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/77947662255350"
-    },
-    {
-      "id": 13632274891,
-      "name": "Lightning Sparkles Crown - Blue",
-      "creator": "Cosplay Box Store - Accessories for You!",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 56679,
-      "sources": [
-        "KW:crown #14"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 14,
-      "breakout_score": 0.0,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/13632274891"
-    },
-    {
-      "id": 13241836994,
-      "name": "Verdant Crown",
-      "creator": "Roblox",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 3300,
-      "favs": 62951,
-      "sources": [
-        "KW:crown #30"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 30,
-      "breakout_score": 0.0,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/13241836994"
     },
     {
       "id": 104446747191536,
@@ -1451,16 +1886,37 @@
       "slot": "Neck",
       "floor": 55,
       "price": 55,
-      "favs": 65436,
+      "favs": 65721,
       "sources": [
-        "Day Best #21"
+        "Day Best #26"
       ],
       "keywords": [],
-      "best_rank": 21,
+      "best_rank": 26,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/104446747191536"
+    },
+    {
+      "id": 15343116493,
+      "name": "[⏳] Hellbound Horns Reborn",
+      "creator": "REB0RN.",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 71576,
+      "sources": [
+        "KW:horns #8"
+      ],
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 8,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/15343116493"
     },
     {
       "id": 140127383196216,
@@ -1470,16 +1926,38 @@
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 76981,
+      "favs": 77135,
       "sources": [
-        "Day Best #18"
+        "Day Best #22",
+        "KW:horns #1"
       ],
-      "keywords": [],
-      "best_rank": 18,
+      "keywords": [
+        "horns"
+      ],
+      "best_rank": 1,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/140127383196216"
+    },
+    {
+      "id": 72192725971077,
+      "name": "[ANIMATED] Devil & Angel Wings",
+      "creator": "hav_iir",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 85054,
+      "sources": [
+        "Day Best #25"
+      ],
+      "keywords": [],
+      "best_rank": 25,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/72192725971077"
     },
     {
       "id": 18419951631,
@@ -1489,19 +1967,111 @@
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 87434,
+      "favs": 87652,
       "sources": [
-        "Day Best #13",
-        "KW:crown #1"
+        "Day Best #12"
       ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 1,
+      "keywords": [],
+      "best_rank": 12,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/18419951631"
+    },
+    {
+      "id": 92265888903833,
+      "name": "8-bit crown 👑[CODE：NJJ]👑",
+      "creator": "23:58",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 109966,
+      "sources": [
+        "Day Rising #22"
+      ],
+      "keywords": [],
+      "best_rank": 22,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/92265888903833"
+    },
+    {
+      "id": 11668603778,
+      "name": "White Winter Ribbon Beret",
+      "creator": "DIDIgamedev",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 110862,
+      "sources": [
+        "Day Rising #27"
+      ],
+      "keywords": [],
+      "best_rank": 27,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/11668603778"
+    },
+    {
+      "id": 116963959487702,
+      "name": "💔[CODE：CCJ]💔Extreme headphone",
+      "creator": "23:58",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 114593,
+      "sources": [
+        "Day Rising #18"
+      ],
+      "keywords": [],
+      "best_rank": 18,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/116963959487702"
+    },
+    {
+      "id": 105268898990071,
+      "name": "grunge distressed cat cap",
+      "creator": "Pity",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 132083,
+      "sources": [
+        "Day Best #28"
+      ],
+      "keywords": [],
+      "best_rank": 28,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/105268898990071"
+    },
+    {
+      "id": 127740491930529,
+      "name": "[⌛💀] Y2k Skeleton Spiked Streetwear Hat",
+      "creator": "psychotic ᅠ",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 306995,
+      "sources": [
+        "Day Rising #2"
+      ],
+      "keywords": [],
+      "best_rank": 2,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/127740491930529"
     },
     {
       "id": 16290585600,
@@ -1511,7 +2081,7 @@
       "slot": "Front",
       "floor": 55,
       "price": 55,
-      "favs": 348720,
+      "favs": 349172,
       "sources": [
         "Day Best #5"
       ],
@@ -1523,6 +2093,25 @@
       "url": "https://www.roblox.com/catalog/16290585600"
     },
     {
+      "id": 10159600649,
+      "name": "8-Bit Royal Crown",
+      "creator": "Roblox",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 300,
+      "favs": 491245,
+      "sources": [
+        "Day Rising #29"
+      ],
+      "keywords": [],
+      "best_rank": 29,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/10159600649"
+    },
+    {
       "id": 150381051,
       "name": "Spring Fairy",
       "creator": "Roblox",
@@ -1530,37 +2119,36 @@
       "slot": "Shoulder",
       "floor": 55,
       "price": 300,
-      "favs": 756378,
+      "favs": 757391,
       "sources": [
-        "Day Best #3"
+        "Day Best #4",
+        "Day Rising #7"
       ],
       "keywords": [],
-      "best_rank": 3,
+      "best_rank": 4,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/150381051"
     },
     {
-      "id": 139152472,
-      "name": "Holiday Crown",
-      "creator": "Roblox",
+      "id": 17165040274,
+      "name": "Rainbow Fun Fedora",
+      "creator": "Basic Games Fun",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
-      "price": 95,
-      "favs": 936655,
+      "price": 96,
+      "favs": 17830244,
       "sources": [
-        "KW:crown #9"
+        "Day Rising #4"
       ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 9,
+      "keywords": [],
+      "best_rank": 4,
       "breakout_score": 0.0,
       "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/139152472"
+      "copyright_clean_title": false,
+      "url": "https://www.roblox.com/catalog/17165040274"
     }
   ]
 }
