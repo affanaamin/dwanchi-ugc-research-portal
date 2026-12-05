@@ -513,49 +513,49 @@
     "group_id": "35743490",
     "drops": [
       {
-        "name": "Emerald Sovereign — Claude Opus/Sonnet + Cycles GPU Armor Suit",
-        "status": "Claude-Sculpted, Cycles-Baked, Group-Approved & Live in Studio (Version 22) — READY TO PUBLISH",
-        "set_price_floor": 365,
+        "name": "Emerald Sovereign V2 — AI-Plate Projected, R6-Animating Armor Suit",
+        "status": "V2 rebuilt, uploaded and Approved under Dwanchi Inc.; verified in Studio standing + walking pose. Ready to publish.",
+        "set_price_floor": 305,
         "items": [
           {
             "id": "01",
-            "title": "Emerald Sovereign Draped Hooded Cowl",
+            "title": "Emerald Sovereign Hooded Mask",
             "slot": "Hat",
             "floor": 95,
-            "tris": 1584,
-            "mesh_id": "106130762823824"
+            "tris": 3716,
+            "mesh_id": "93372220821593"
           },
           {
             "id": "02",
-            "title": "Emerald Sovereign Forged Steel Mask",
-            "slot": "Face",
-            "floor": 95,
-            "tris": 2846,
-            "mesh_id": "115603793079381"
+            "title": "Emerald Sovereign Brocade Surcoat",
+            "slot": "Front",
+            "floor": 55,
+            "tris": 512,
+            "mesh_id": "132286437212703"
           },
           {
             "id": "03",
-            "title": "Emerald Sovereign Quilted Vest Tunic",
-            "slot": "Front",
+            "title": "Emerald Sovereign Bandaged Left Arm",
+            "slot": "Shoulder",
             "floor": 55,
-            "tris": 2364,
-            "mesh_id": "87523510233818"
+            "tris": 560,
+            "mesh_id": "121624080006860"
           },
           {
             "id": "04",
-            "title": "Emerald Sovereign Gauntlets and Cape",
+            "title": "Emerald Sovereign Strapped Right Arm",
             "slot": "Shoulder",
             "floor": 55,
-            "tris": 3224,
-            "mesh_id": "135748217311827"
+            "tris": 560,
+            "mesh_id": "83819734846160"
           },
           {
             "id": "05",
-            "title": "Emerald Sovereign Belt and Shin Greaves",
-            "slot": "Waist",
-            "floor": 65,
-            "tris": 2600,
-            "mesh_id": "118815979162699"
+            "title": "Emerald Sovereign Draped Royal Cloak",
+            "slot": "Back",
+            "floor": 140,
+            "tris": 1580,
+            "mesh_id": "130066120383601"
           }
         ]
       }
