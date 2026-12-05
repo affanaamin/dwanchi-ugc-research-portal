@@ -47,6 +47,46 @@
     `).join("");
   }
 
+  function renderCompetitors(data) {
+    const box = document.getElementById("competitor-container");
+    if (!box) return;
+    const comps = data.competitor_watch || [];
+    if (!comps.length) {
+      box.innerHTML = `<div class="muted small">No competitor store data in current snapshot.</div>`;
+      return;
+    }
+    box.innerHTML = comps.map((c) => {
+      const renderList = (items) => (items || []).slice(0, 6).map((it) => `
+        <li>
+          <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(it.name)}</a>
+          <span class="muted small">• ${escapeHtml(it.slot)} (${it.price} R$) • <strong>${it.favs.toLocaleString()} favs</strong></span>
+          ${it.copyright_clean_title ? '<span class="tag-safe">Clean</span>' : '<span class="tag-warn">IP Risk</span>'}
+        </li>
+      `).join("");
+      return `
+        <div class="comp-card">
+          <div class="opp-top">
+            <div>
+              <h3><a href="${escapeHtml(c.store_url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(c.name)}</a> <span class="muted small">(Group ${c.group_id})</span></h3>
+              <div class="muted small">${escapeHtml(c.focus)}</div>
+            </div>
+          </div>
+          <div class="comp-cols">
+            <div>
+              <div class="comp-subhead">Weekly Top Sellers</div>
+              <ul class="drop-list">${renderList(c.weekly_top)}</ul>
+            </div>
+            <div>
+              <div class="comp-subhead">Newest Store Releases</div>
+              <ul class="drop-list">${renderList(c.newest_releases)}</ul>
+            </div>
+          </div>
+          <div class="opp-safe">${escapeHtml(c.takeaway)}</div>
+        </div>
+      `;
+    }).join("");
+  }
+
   function renderHypeRadar(data) {
     const grid = document.getElementById("hype-radar-grid");
     grid.innerHTML = (data.hype_radar || []).map((ev) => {
@@ -199,6 +239,7 @@
       state.data = data;
       renderHeader(data);
       renderOpportunities(data);
+      renderCompetitors(data);
       renderHypeRadar(data);
       renderSlotTable(data);
       renderKeywords(data);

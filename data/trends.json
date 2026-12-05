@@ -99,20 +99,20 @@
       "title": "Avengers: Doomsday (Theatrical Release)",
       "medium": "Marvel Film",
       "event_date": "2026-12-18",
-      "hype_driver": "RDJ as Doctor Doom, X-Men & Fantastic Four multiverse incursion surge across Gen-Z/Alpha",
-      "safe_archetype": "Iron Sovereign & Arcane Warlock Armor (Open Crown-Helm, Brow Visage, Spiked Gorget, Rune Blades)",
+      "hype_driver": "13 days to premiere: RDJ theatrical surge is actively driving masked armor buyers, while TEL0lV-Studios' white-and-gold 'God' alt ranks among their top weekly drops.",
+      "safe_archetype": "Emerald Sovereign (Ready to Publish!) + Ivory & Imperial Gold Astral Sovereign (5-Slot Cycles Re-Bake)",
       "bmesh_fit": 5,
       "recommended_slots": [
         "Hat (95 R$)",
         "Face (95 R$)",
+        "Front (55 R$)",
         "Shoulder (55 R$)",
-        "Neck (55 R$)",
         "Waist (65 R$)"
       ],
       "target_colorways": [
         "Emerald Arcane Iron",
-        "Astral Liquid Platinum",
-        "Obsidian Void"
+        "Ivory & Imperial Gold",
+        "Obsidian Cosmic Plate"
       ],
       "banned_terms": [
         "Doom",
@@ -127,47 +127,76 @@
     },
     {
       "id": "holiday-giftcard-wave",
-      "title": "Holiday Peak -> Gift-Card Robux Wave",
+      "title": "Holiday Peak -> Dec 26 Robux Gift-Card Wave",
       "medium": "Seasonal Economy",
-      "event_date": "2026-12-25",
-      "hype_driver": "Dec 18-25 torso lights & festive surge transitions on Dec 26 into massive Roblox gift-card redemptions",
-      "safe_archetype": "Festive Body Lights + Year-Round Platinum/Gold/Obsidian Full Avatar Sets",
+      "event_date": "2026-12-26",
+      "hype_driver": "Dec 15-25 Santa/holiday impulse transitions on Dec 26 into the year's biggest Robux gift-card wave for full 365 R$ coordinated armor sets.",
+      "safe_archetype": "Crimson Velvet & Winter Fur Sovereign Mantle (doubles as Festive + Year-Round Royal Armor)",
       "bmesh_fit": 5,
       "recommended_slots": [
-        "Front (55 R$)",
         "Shoulder (55 R$)",
+        "Front (55 R$)",
         "Hat (95 R$)"
       ],
       "target_colorways": [
-        "Festive Holiday Aurora",
+        "Crimson Velvet & Frost Fur",
         "Imperial Gold",
-        "Liquid Platinum Silver"
+        "Emerald Arcane Iron"
       ],
       "banned_terms": [],
       "days_until": 21,
       "lead_score": 98
     },
     {
-      "id": "solo-leveling-monarch",
-      "title": "Solo Leveling — Monarch & Armored Knight Surge",
-      "medium": "Anime / Battlegrounds",
-      "event_date": "2027-01-15",
-      "hype_driver": "Roblox Battlegrounds players (TSB, Heroes Battlegrounds) buying violet/obsidian dark-knight capes & armor (<300 favs charting today)",
-      "safe_archetype": "Umbral Void Sovereign Armor, Floating Rune Shard Pauldrons, Glowing Arcane Blades",
+      "id": "sakamoto-tactical-winter",
+      "title": "Winter 2027 Assassin & Tactical Streetwear Wave",
+      "medium": "Anime / Neck Arbitrage",
+      "event_date": "2027-01-11",
+      "hype_driver": "Sakamoto Days S2 & winter urban meta align with Prysm UGC's Black Tactical Neck Gaiter charting Global Paid #18 in Neck (55 R$) instead of Face (95 R$).",
+      "safe_archetype": "Shadow Operator Tactical Breather Gaiter (Neck 55 R$) + Tinted Assassin Glasses (Face 95 R$) + Combat Coat",
       "bmesh_fit": 5,
       "recommended_slots": [
+        "Neck (55 R$)",
+        "Face (95 R$)",
         "Shoulder (55 R$)",
-        "Waist (65 R$)",
-        "Neck (55 R$)"
+        "Waist (65 R$)"
       ],
       "target_colorways": [
-        "Umbral Void Monarch",
-        "Obsidian Void"
+        "Stealth Matte Charcoal",
+        "Arctic Desert Tan",
+        "Dark Crimson Trim"
+      ],
+      "banned_terms": [
+        "Sakamoto",
+        "Valorant",
+        "CSGO",
+        "CS2"
+      ],
+      "days_until": 37,
+      "lead_score": 82
+    },
+    {
+      "id": "battlegrounds-monarch-crusader",
+      "title": "2027 Battlegrounds Monarch & Heavy Crusader Meta",
+      "medium": "Anime / Dark Sci-Fi",
+      "event_date": "2027-01-25",
+      "hype_driver": "Dark fantasy Battlegrounds & grimdark RPG releases sustain high demand for horned abyssal plates, wyvern horns (184-775 favs charting), and inquisitor pauldrons.",
+      "safe_archetype": "Umbral Void Monarch & Heavy Gothic Crusader Plate (Horned Helm, Layered Pauldrons, Chain Tassets)",
+      "bmesh_fit": 5,
+      "recommended_slots": [
+        "Hat (95 R$)",
+        "Shoulder (55 R$)",
+        "Waist (65 R$)",
+        "Back (140 R$)"
+      ],
+      "target_colorways": [
+        "Umbral Void Violet",
+        "Gothic Gunmetal & Brass",
+        "Blood Crimson"
       ],
       "banned_terms": [
         "Solo Leveling",
         "Shadow Monarch",
-        "Sung Jinwoo",
         "Igris",
         "Arise"
       ],
@@ -193,29 +222,201 @@
       ],
       "banned_terms": [
         "Jujutsu",
-        "Culling Game",
-        "Sukuna",
-        "Gojo",
-        "Domain Expansion"
+        "Warhammer",
+        "Space Marine",
+        "Monster Hunter"
       ],
       "days_until": 59,
       "lead_score": 76
     },
     {
-      "id": "demon-slayer-castle",
-      "title": "Demon Slayer: Infinity Castle Part 2",
-      "medium": "Anime Film",
-      "event_date": "2027-03-15",
-      "hype_driver": "2027 theatrical sequel keeping crimson/gold katana, dark demon horns & slayer haori aesthetics high-velocity",
-      "safe_archetype": "Crimson / Gold Horned Crown-Helm & Rune Waist Blades",
-      "bmesh_fit": 5,
-      "recommended_slots": [
-        "Waist (65 R$)",
-        "Hat (95 R$)"
+      "group_id": 7995517,
+      "name": "TEL0lV-Studios",
+      "store_url": "https://www.roblox.com/communities/7995517/TEL0lV-Studios#!/store",
+      "focus": "Superhero/Comic R6 Full Armor Suits (Primary Benchmark)",
+      "weekly_top": [
+        {
+          "id": 112568746414372,
+          "name": "Doom's DOOM Head",
+          "slot": "Hat",
+          "price": 90,
+          "favs": 157,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/112568746414372"
+        },
+        {
+          "id": 118138161538983,
+          "name": "Doom's DOOM Torso R6",
+          "slot": "Back",
+          "price": 140,
+          "favs": 58,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/118138161538983"
+        },
+        {
+          "id": 112851078938572,
+          "name": "Noir's Coat",
+          "slot": "Back",
+          "price": 145,
+          "favs": 5843,
+          "copyright_clean_title": true,
+          "url": "https://www.roblox.com/catalog/112851078938572"
+        },
+        {
+          "id": 107571271938649,
+          "name": "Doom's DOOM God Head ALT",
+          "slot": "Hat",
+          "price": 90,
+          "favs": 102,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/107571271938649"
+        },
+        {
+          "id": 139235787911477,
+          "name": "Doom's DOOM God Torso R6",
+          "slot": "Back",
+          "price": 140,
+          "favs": 70,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/139235787911477"
+        },
+        {
+          "id": 95412696917792,
+          "name": "Doom's DOOM L Arm R6",
+          "slot": "Shoulder",
+          "price": 55,
+          "favs": 21,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/95412696917792"
+        },
+        {
+          "id": 96266483364473,
+          "name": "Doom's DOOM R Arm R6",
+          "slot": "Shoulder",
+          "price": 55,
+          "favs": 17,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/96266483364473"
+        },
+        {
+          "id": 119785088897746,
+          "name": "Doom's DOOM Head ALT",
+          "slot": "Hat",
+          "price": 90,
+          "favs": 42,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/119785088897746"
+        },
+        {
+          "id": 76429277129293,
+          "name": "The Void's Thunderbolts Cape",
+          "slot": "Back",
+          "price": 140,
+          "favs": 4889,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/76429277129293"
+        },
+        {
+          "id": 109555910852017,
+          "name": "Barnes' Winter Tactical Mask",
+          "slot": "Face",
+          "price": 95,
+          "favs": 3116,
+          "copyright_clean_title": true,
+          "url": "https://www.roblox.com/catalog/109555910852017"
+        }
       ],
-      "target_colorways": [
-        "Crimson Eclipse",
-        "Imperial Gold"
+      "newest_releases": [
+        {
+          "id": 104128995660228,
+          "name": "Kid Speedster's BTBATB Cowl",
+          "slot": "Hat",
+          "price": 95,
+          "favs": 4,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/104128995660228"
+        },
+        {
+          "id": 72534728586882,
+          "name": "Kid Speedster's BTBATB R Shoulder",
+          "slot": "Shoulder",
+          "price": 55,
+          "favs": 0,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/72534728586882"
+        },
+        {
+          "id": 138019257566774,
+          "name": "Kid Speedster's BTBATB L Shoulder",
+          "slot": "Shoulder",
+          "price": 55,
+          "favs": 0,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/138019257566774"
+        },
+        {
+          "id": 140712919663346,
+          "name": "Kid Speedster's BTBATB Upper",
+          "slot": "Front",
+          "price": 55,
+          "favs": 0,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/140712919663346"
+        },
+        {
+          "id": 77745955454657,
+          "name": "Kid Speedster's BTBATB R Arm R6",
+          "slot": "Shoulder",
+          "price": 55,
+          "favs": 0,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/77745955454657"
+        },
+        {
+          "id": 104498489585297,
+          "name": "Kid Speedster's BTBATB L Arm R6",
+          "slot": "Shoulder",
+          "price": 55,
+          "favs": 0,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/104498489585297"
+        },
+        {
+          "id": 97254336723915,
+          "name": "Kid Speedster's BTBATB Torso R6",
+          "slot": "Front",
+          "price": 55,
+          "favs": 1,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/97254336723915"
+        },
+        {
+          "id": 97722245305631,
+          "name": "Kid Speedster's BTBATB Head",
+          "slot": "Hat",
+          "price": 90,
+          "favs": 1,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/97722245305631"
+        },
+        {
+          "id": 133802037630710,
+          "name": "Speedster's BTBATB Cowl",
+          "slot": "Hat",
+          "price": 95,
+          "favs": 0,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/133802037630710"
+        },
+        {
+          "id": 129594588915042,
+          "name": "Speedster's BTBATB R Shoulder",
+          "slot": "Shoulder",
+          "price": 55,
+          "favs": 0,
+          "copyright_clean_title": false,
+          "url": "https://www.roblox.com/catalog/129594588915042"
+        }
       ],
       "banned_terms": [
         "Demon Slayer",
@@ -231,88 +432,80 @@
   "opportunities": [
     {
       "rank": 1,
-      "drop": "Drop #2 (Wave A — Target Live By Dec 8)",
-      "title": "Iron Sovereign Horned Crown-Helm",
-      "slot": "Hat",
-      "floor": 95,
-      "archetype": "Iron Sovereign & Cursed Monarch",
-      "opportunity_score": 96.4,
-      "why_now": "Avengers: Doomsday hits theaters Dec 18 (21 days). New 'armor'/'doom'/'monarch' hats break out with <1,500 favs while avoiding hoods/full grilles.",
+      "drop": "Drop #1B (Fastest Win — Zero New Modeling, Cycles Material Re-Bake)",
+      "title": "Ivory & Imperial Gold Sovereign Full Suit",
+      "slot": "Hat / Face / Front / Shoulder / Waist (5-Slot)",
+      "floor": 365,
+      "archetype": "Astral Sovereign Re-Bake",
+      "opportunity_score": 98.6,
+      "why_now": "13 days to Doomsday premiere: TEL0lV-Studios' #4/#5 weekly bestseller is their White & Gold 'God' alt (102 favs). Re-baking our existing #01-#05 meshes in pearl ceramic enamel + 24K gold trim launches a second 365 R$ flagship set immediately.",
       "colorways": [
-        "Emerald Arcane Iron",
-        "Umbral Void Monarch",
-        "Crimson Cursed Sovereign",
-        "Astral Silver"
+        "Ivory Enamel & Imperial Gold",
+        "Obsidian & Crimson Variant"
       ],
-      "copyright_safe_note": "Open-face war-crown + swept horns + diamond arcane crest (NO hood, NO mouth grille, NO 'Doom/Marvel' title)."
+      "copyright_safe_note": "Zero IP titles, reuses verified Cycles-baked meshes (106130762823824..118815979162699) with new pearl/gold atlas."
     },
     {
       "rank": 2,
-      "drop": "Drop #2 (Wave A — Target Live By Dec 8)",
-      "title": "Sovereign Iron Battle Visage",
-      "slot": "Face",
-      "floor": 95,
-      "archetype": "Iron Sovereign & Cursed Monarch",
-      "opportunity_score": 94.8,
-      "why_now": "Face gets full 95 R$ Hat pricing with ~6x fewer competitors. Y2K/armor face visors chart in Daily Top 60 under 800 favs.",
+      "drop": "Drop #2 (Live Breakout Meta — 100.0 Openness Slots First)",
+      "title": "Abyssal Frost Knight Helm & Pauldrons",
+      "slot": "Hat (95 R$) / Shoulder (55 R$) + Optional Back (140 R$)",
+      "floor": 55,
+      "archetype": "Glacial Dark Fantasy",
+      "opportunity_score": 97.2,
+      "why_now": "Hat & Shoulder both hit 100.0 Openness (26 & 11 breakouts <5k favs) while Back lags at 47.2. Abyss Frost Horns hits Global Daily #15 (1,061 favs) and Frozen Moon Sword hits #13 (258 favs) — launch Shoulder/Hat at 55-95 R$ first before any 140 R$ Back sword.",
       "colorways": [
-        "Emerald Arcane Iron",
-        "Umbral Void Monarch",
-        "Crimson Cursed Sovereign",
-        "Astral Silver"
+        "Abyssal Ice Blue & Blackened Iron",
+        "Frostbound Silver"
       ],
-      "copyright_safe_note": "Upper brow-to-cheek angular visor leaving jaw open so it stacks cleanly below #06 Crown-Helm."
+      "copyright_safe_note": "Original crystalline frost plates + glowing ice veins baked in Cycles HIP; strictly uses clean Glacial/Abyssal naming."
     },
     {
       "rank": 3,
-      "drop": "Drop #2 (Wave A — Target Live By Dec 8)",
-      "title": "Monarch Spiked Pauldrons & Rune Shard Aura",
-      "slot": "Shoulder",
-      "floor": 55,
-      "archetype": "Iron Sovereign & Cursed Monarch",
-      "opportunity_score": 93.9,
-      "why_now": "Shoulder is #1 fastest breakout slot (362 favs at Day #14). Back cloaks/capes are 140 R$; shoulder pauldrons + floating arcane shards deliver big aura for 55 R$.",
+      "drop": "Drop #3 (Blue-Ocean Dec 18 Counter-Programming)",
+      "title": "Sandstorm Prophet — Astral Desert Nomad Suit",
+      "slot": "Hat (95 R$) / Face (95 R$) / Shoulder / Waist",
+      "floor": 365,
+      "archetype": "Desert Sci-Fi Nomad",
+      "opportunity_score": 95.8,
+      "why_now": "Dune: Part Three drops alongside Doomsday on Dec 18 (13 days away). Zero Cycles-baked desert armor sets exist on Roblox while desert shemaghs (23.7k favs) & desert gaiters (1.2k favs) sell steadily.",
       "colorways": [
-        "Emerald Arcane Iron",
-        "Umbral Void Monarch",
-        "Crimson Cursed Sovereign",
-        "Astral Silver"
+        "Weathered Slate & Brass",
+        "Sandstorm Obsidian",
+        "Luminous Azure Eyes"
       ],
-      "copyright_safe_note": "Twin metallic pauldrons + floating crystal shards; leaves Back slot free."
+      "copyright_safe_note": "Use Sandstorm Prophet, Astral Nomad & Desert Breather Mask with zero sci-fi film trademarks."
     },
     {
       "rank": 4,
-      "drop": "Drop #2 (Wave A — Target Live By Dec 8)",
-      "title": "Spiked Sovereign Iron Gorget Collar",
+      "drop": "Impulse Breakout Slot (Price-Floor Arbitrage)",
+      "title": "Shadow Operator Tactical Breather Gaiter",
       "slot": "Neck",
       "floor": 55,
-      "archetype": "Iron Sovereign & Cursed Monarch",
-      "opportunity_score": 90.2,
-      "why_now": "55 R$ impulse stacker pairing cleanly with both Drop #1 (Chains) and Drop #2 (Pauldrons/Visage).",
+      "archetype": "Winter Tactical / Assassin",
+      "opportunity_score": 93.4,
+      "why_now": "Prysm UGC's Black Tactical Neck Gaiter holds Global Paid Daily #18 as a 55 R$ Neck item — 42% cheaper than 95 R$ Face masks while leaving Face free for tactical glasses/eyes.",
       "colorways": [
-        "Emerald Arcane Iron",
-        "Umbral Void Monarch",
-        "Crimson Cursed Sovereign",
-        "Astral Silver"
+        "Stealth Matte Black",
+        "Desert Tan",
+        "Crimson Tactical"
       ],
-      "copyright_safe_note": "Original segmented plate gorget with throat rune gem."
+      "copyright_safe_note": "Rigged carefully around NeckAttachment/collarbone; pairs with sovereign cowls and tactical visors."
     },
     {
       "rank": 5,
-      "drop": "Drop #2 (Wave A — Target Live By Dec 8)",
-      "title": "Sovereign Rune-Chain Hip Tassets & Twin Blades",
-      "slot": "Waist",
-      "floor": 65,
-      "archetype": "Iron Sovereign & Cursed Monarch",
-      "opportunity_score": 89.5,
-      "why_now": "Using Waist (65 R$) instead of Front lets buyers wear Drop #1's Front Body Lights simultaneously with all 5 Drop #2 pieces!",
+      "drop": "Holiday-to-Year-Round Crossover",
+      "title": "Crimson Velvet & Winter Fur Sovereign Mantle",
+      "slot": "Shoulder",
+      "floor": 55,
+      "archetype": "Royal Winter Crossing",
+      "opportunity_score": 91.5,
+      "why_now": "Captures Dec 10-25 Christmas buyers and Dec 26 gift-card redeemers without becoming dead inventory on Dec 27 like Santa hats.",
       "colorways": [
-        "Emerald Arcane Iron",
-        "Umbral Void Monarch",
-        "Crimson Cursed Sovereign",
-        "Astral Silver"
+        "Royal Crimson & Arctic Fur",
+        "Forest Emerald & Gold Trim"
       ],
-      "copyright_safe_note": "Original sculpted arcane blade silhouette + hip tasset plates."
+      "copyright_safe_note": "Drape-sculpted velvet cape + sculpted white fur collar; zero seasonal-only expiry."
     }
   ],
   "dwanchi_portfolio": {
@@ -321,7 +514,7 @@
     "drops": [
       {
         "name": "Emerald Sovereign — Claude Opus/Sonnet + Cycles GPU Armor Suit",
-        "status": "Claude-Sculpted, Cycles-Baked, Group-Approved & Live in Studio (Version 22)",
+        "status": "Claude-Sculpted, Cycles-Baked, Group-Approved & Live in Studio (Version 22) — READY TO PUBLISH",
         "set_price_floor": 365,
         "items": [
           {
@@ -404,6 +597,24 @@
     "doom",
     "doomsday",
     "latveria",
+    "doctor doom",
+    "dune",
+    "fremen",
+    "arrakis",
+    "atreides",
+    "stillsuit",
+    "crysknife",
+    "thanos",
+    "mad titan",
+    "thunderbolts",
+    "sentry",
+    "winter soldier",
+    "btbatb",
+    "warhammer",
+    "astartes",
+    "space marine",
+    "sakamoto",
+    "monster hunter",
     "solo leveling",
     "shadow monarch",
     "igris",
@@ -561,13 +772,55 @@
         "KW:armor #6"
       ],
       "keywords": [
-        "armor"
+        "goth"
+      ],
+      "best_rank": 11,
+      "breakout_score": 74.5,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/104365547905049"
+    },
+    {
+      "id": 73349787697699,
+      "name": "White-Silver Frozen Roses Wreath Crown Tiara",
+      "creator": "Chaotiq",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 1743,
+      "sources": [
+        "KW:frozen #9"
+      ],
+      "keywords": [
+        "frozen"
+      ],
+      "best_rank": 9,
+      "breakout_score": 74.2,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/73349787697699"
+    },
+    {
+      "id": 95833358145177,
+      "name": "♡ ꒰ kawaii tweencore mezzo piano hot pink visor",
+      "creator": "aikyu",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 1495,
+      "sources": [
+        "KW:visor #10"
+      ],
+      "keywords": [
+        "visor"
       ],
       "best_rank": 6,
       "breakout_score": 77.5,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/102558743999202"
+      "url": "https://www.roblox.com/catalog/95833358145177"
     },
     {
       "id": 124554547571818,

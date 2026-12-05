@@ -11,6 +11,8 @@ import json
 import pathlib
 import re
 import time
+import urllib.error
+import urllib.parse
 import urllib.request
 from collections import defaultdict
 from datetime import date, datetime, timezone
@@ -32,8 +34,9 @@ SLOT_META = {
 
 TRACKED_KEYWORDS = [
     "sigil", "aura", "armor", "monarch", "cursed", "crown", "chains",
-    "visor", "wings", "choker", "horns", "mask", "cloak", "blade",
-    "helmet", "christmas", "y2k", "goth",
+    "visor", "wings", "horns", "mask", "cloak", "blade", "helmet",
+    "christmas", "frost", "frozen", "knight", "desert", "tactical",
+    "y2k", "goth",
 ]
 
 BANNED_WORDS = [
@@ -41,7 +44,10 @@ BANNED_WORDS = [
     "balenciaga", "dior", "supreme", "vans", "rick owens", "hellstar", "sp5der", "bape",
     "sanrio", "hello kitty", "kuromi", "my melody", "apple", "ipod", "airpods", "iphone",
     "sony", "playstation", "xbox", "nintendo", "pokemon", "marvel", "dc", "avengers",
-    "doom", "doomsday", "latveria", "solo leveling", "shadow monarch", "igris", "jinwoo",
+    "doom", "doomsday", "latveria", "doctor doom", "dune", "fremen", "arrakis", "atreides",
+    "stillsuit", "crysknife", "thanos", "mad titan", "thunderbolts", "sentry",
+    "winter soldier", "btbatb", "warhammer", "astartes", "space marine", "sakamoto",
+    "monster hunter", "solo leveling", "shadow monarch", "igris", "jinwoo",
     "arise", "jujutsu", "culling game", "gojo", "sukuna", "naruto", "demon slayer",
     "infinity castle", "chainsaw man", "csgo", "cs2", "valorant", "headless", "korblox",
     "dominus", "valkyrie", "valk", "clockwork", "sparkle time", "fed", "fedora",
@@ -51,16 +57,19 @@ BANNED_WORDS = [
 
 
 def fetch_json(url: str) -> dict:
-    for attempt in range(3):
+    for attempt in range(4):
         try:
             req = urllib.request.Request(
                 url,
-                headers={"User-Agent": "DwanchiUGCResearchPortal/1.0 (+https://github.com/affanaamin)"},
+                headers={"User-Agent": "DwanchiUGCResearchPortal/1.1 (+https://github.com/affanaamin)"},
             )
             with urllib.request.urlopen(req, timeout=18) as resp:
                 return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as err:
+            wait = (3.5 if err.code == 429 else 1.5) * (attempt + 1)
+            time.sleep(wait)
         except Exception:
-            time.sleep(0.75 * (attempt + 1))
+            time.sleep(1.5 * (attempt + 1))
     return {"data": []}
 
 
@@ -74,7 +83,7 @@ def fetch_pages(query: str, pages: int = 2) -> list[dict]:
         cursor = data.get("nextPageCursor")
         if not cursor:
             break
-        time.sleep(0.3)
+        time.sleep(0.45)
     return items
 
 
@@ -99,60 +108,72 @@ def build_hype_radar(today_d: date) -> list[dict]:
             "title": "Avengers: Doomsday (Theatrical Release)",
             "medium": "Marvel Film",
             "event_date": "2026-12-18",
-            "hype_driver": "RDJ as Doctor Doom, X-Men & Fantastic Four multiverse incursion surge across Gen-Z/Alpha",
-            "safe_archetype": "Iron Sovereign & Arcane Warlock Armor (Open Crown-Helm, Brow Visage, Spiked Gorget, Rune Blades)",
+            "hype_driver": "13 days to premiere: RDJ theatrical surge is actively driving masked armor buyers, while TEL0lV-Studios' white-and-gold 'God' alt ranks among their top weekly drops.",
+            "safe_archetype": "Emerald Sovereign (Ready to Publish!) + Ivory & Imperial Gold Astral Sovereign (5-Slot Cycles Re-Bake)",
             "bmesh_fit": 5,
-            "recommended_slots": ["Hat (95 R$)", "Face (95 R$)", "Shoulder (55 R$)", "Neck (55 R$)", "Waist (65 R$)"],
-            "target_colorways": ["Emerald Arcane Iron", "Astral Liquid Platinum", "Obsidian Void"],
+            "recommended_slots": ["Hat (95 R$)", "Face (95 R$)", "Front (55 R$)", "Shoulder (55 R$)", "Waist (65 R$)"],
+            "target_colorways": ["Emerald Arcane Iron", "Ivory & Imperial Gold", "Obsidian Cosmic Plate"],
             "banned_terms": ["Doom", "Doomsday", "Avengers", "Doctor Doom", "Latveria", "Marvel"],
         },
         {
-            "id": "holiday-giftcard-wave",
-            "title": "Holiday Peak -> Gift-Card Robux Wave",
-            "medium": "Seasonal Economy",
-            "event_date": "2026-12-25",
-            "hype_driver": "Dec 18-25 torso lights & festive surge transitions on Dec 26 into massive Roblox gift-card redemptions",
-            "safe_archetype": "Festive Body Lights + Year-Round Platinum/Gold/Obsidian Full Avatar Sets",
+            "id": "dune-part-three",
+            "title": "Dune: Part Three ('Dunesday' Co-Release)",
+            "medium": "Sci-Fi Film",
+            "event_date": "2026-12-18",
+            "hype_driver": "Releases same day as Doomsday (Dec 18): zero Cycles-baked sci-fi desert armor sets exist on Roblox while desert shemaghs (23.7k favs) & desert gaiters chart organically.",
+            "safe_archetype": "Sandstorm Prophet & Astral Desert Nomad (Wrapped Cowl, Azure-Eye Breather Mask, Tube Cuirass, Sand Mantle, Twin Blades)",
             "bmesh_fit": 5,
-            "recommended_slots": ["Front (55 R$)", "Shoulder (55 R$)", "Hat (95 R$)"],
-            "target_colorways": ["Festive Holiday Aurora", "Imperial Gold", "Liquid Platinum Silver"],
+            "recommended_slots": ["Hat (95 R$)", "Face (95 R$)", "Neck (55 R$)", "Shoulder (55 R$)", "Waist (65 R$)"],
+            "target_colorways": ["Dune Brass & Weathered Slate", "Obsidian Sandstorm", "Luminous Azure Accent"],
+            "banned_terms": ["Dune", "Fremen", "Arrakis", "Atreides", "Stillsuit", "Crysknife"],
+        },
+        {
+            "id": "abyssal-frost-wave",
+            "title": "December Glacial & Abyssal Frost-Knight Surge",
+            "medium": "Live Catalog Breakout",
+            "event_date": "2026-12-15",
+            "hype_driver": "Highest live Dec 5 velocity: Frozen Moon Sword hit Global Paid Daily #13 with only 258 favs, and Abyss Frost Horns hit #15 with 1,061 favs.",
+            "safe_archetype": "Abyssal Frost Knight Armor + Glacial Eclipse Greatsword (Blackened Iron, Translucent-Look Ice Shards, Runic Pale Glow)",
+            "bmesh_fit": 5,
+            "recommended_slots": ["Back (140 R$)", "Hat (95 R$)", "Face (95 R$)", "Shoulder (55 R$)", "Waist (65 R$)"],
+            "target_colorways": ["Abyssal Glacial Iron", "Frostbound Obsidian", "White-Gold Permafrost"],
+            "banned_terms": ["Ice Dagger", "Korblox", "Headless"],
+        },
+        {
+            "id": "holiday-giftcard-wave",
+            "title": "Holiday Peak -> Dec 26 Robux Gift-Card Wave",
+            "medium": "Seasonal Economy",
+            "event_date": "2026-12-26",
+            "hype_driver": "Dec 15-25 Santa/holiday impulse transitions on Dec 26 into the year's biggest Robux gift-card wave for full 365 R$ coordinated armor sets.",
+            "safe_archetype": "Crimson Velvet & Winter Fur Sovereign Mantle (doubles as Festive + Year-Round Royal Armor)",
+            "bmesh_fit": 5,
+            "recommended_slots": ["Shoulder (55 R$)", "Front (55 R$)", "Hat (95 R$)"],
+            "target_colorways": ["Crimson Velvet & Frost Fur", "Imperial Gold", "Emerald Arcane Iron"],
             "banned_terms": [],
         },
         {
-            "id": "solo-leveling-monarch",
-            "title": "Solo Leveling — Monarch & Armored Knight Surge",
-            "medium": "Anime / Battlegrounds",
-            "event_date": "2027-01-15",
-            "hype_driver": "Roblox Battlegrounds players (TSB, Heroes Battlegrounds) buying violet/obsidian dark-knight capes & armor (<300 favs charting today)",
-            "safe_archetype": "Umbral Void Sovereign Armor, Floating Rune Shard Pauldrons, Glowing Arcane Blades",
+            "id": "sakamoto-tactical-winter",
+            "title": "Winter 2027 Assassin & Tactical Streetwear Wave",
+            "medium": "Anime / Neck Arbitrage",
+            "event_date": "2027-01-11",
+            "hype_driver": "Sakamoto Days S2 & winter urban meta align with Prysm UGC's Black Tactical Neck Gaiter charting Global Paid #18 in Neck (55 R$) instead of Face (95 R$).",
+            "safe_archetype": "Shadow Operator Tactical Breather Gaiter (Neck 55 R$) + Tinted Assassin Glasses (Face 95 R$) + Combat Coat",
             "bmesh_fit": 5,
-            "recommended_slots": ["Shoulder (55 R$)", "Waist (65 R$)", "Neck (55 R$)"],
-            "target_colorways": ["Umbral Void Monarch", "Obsidian Void"],
-            "banned_terms": ["Solo Leveling", "Shadow Monarch", "Sung Jinwoo", "Igris", "Arise"],
+            "recommended_slots": ["Neck (55 R$)", "Face (95 R$)", "Shoulder (55 R$)", "Waist (65 R$)"],
+            "target_colorways": ["Stealth Matte Charcoal", "Arctic Desert Tan", "Dark Crimson Trim"],
+            "banned_terms": ["Sakamoto", "Valorant", "CSGO", "CS2"],
         },
         {
-            "id": "jjk-culling-game",
-            "title": "Jujutsu Kaisen — Culling Game Continuation",
-            "medium": "Anime / Battlegrounds",
-            "event_date": "2027-02-01",
-            "hype_driver": "Massive demand in Jujutsu Shenanigans & Battlegrounds for crimson/black cursed sigil collars, marks & energy auras",
-            "safe_archetype": "Crimson Cursed Sovereign Gorget, Floating Sigil Shard Aura, Monochrome Cel Ink",
+            "id": "battlegrounds-monarch-crusader",
+            "title": "2027 Battlegrounds Monarch & Heavy Crusader Meta",
+            "medium": "Anime / Dark Sci-Fi",
+            "event_date": "2027-01-25",
+            "hype_driver": "Dark fantasy Battlegrounds & grimdark RPG releases sustain high demand for horned abyssal plates, wyvern horns (184-775 favs charting), and inquisitor pauldrons.",
+            "safe_archetype": "Umbral Void Monarch & Heavy Gothic Crusader Plate (Horned Helm, Layered Pauldrons, Chain Tassets)",
             "bmesh_fit": 5,
-            "recommended_slots": ["Shoulder (55 R$)", "Neck (55 R$)", "Face (95 R$)"],
-            "target_colorways": ["Crimson Cursed Sovereign", "Monochrome Ink"],
-            "banned_terms": ["Jujutsu", "Culling Game", "Sukuna", "Gojo", "Domain Expansion"],
-        },
-        {
-            "id": "demon-slayer-castle",
-            "title": "Demon Slayer: Infinity Castle Part 2",
-            "medium": "Anime Film",
-            "event_date": "2027-03-15",
-            "hype_driver": "2027 theatrical sequel keeping crimson/gold katana, dark demon horns & slayer haori aesthetics high-velocity",
-            "safe_archetype": "Crimson / Gold Horned Crown-Helm & Rune Waist Blades",
-            "bmesh_fit": 5,
-            "recommended_slots": ["Waist (65 R$)", "Hat (95 R$)"],
-            "target_colorways": ["Crimson Eclipse", "Imperial Gold"],
-            "banned_terms": ["Demon Slayer", "Infinity Castle", "Kimetsu", "Tanjiro", "Muzan"],
+            "recommended_slots": ["Hat (95 R$)", "Shoulder (55 R$)", "Waist (65 R$)", "Back (140 R$)"],
+            "target_colorways": ["Umbral Void Violet", "Gothic Gunmetal & Brass", "Blood Crimson"],
+            "banned_terms": ["Solo Leveling", "Shadow Monarch", "Igris", "Jujutsu", "Warhammer", "Space Marine", "Monster Hunter"],
         },
     ]
     for ev in events:
@@ -160,17 +181,69 @@ def build_hype_radar(today_d: date) -> list[dict]:
         days_left = (ed - today_d).days
         ev["days_until"] = days_left
         if days_left <= 0:
-            lead = 35
-        elif 10 <= days_left <= 30:
-            lead = 98
-        elif days_left < 10:
-            lead = 85
-        elif days_left <= 65:
-            lead = 76
+            lead = 45
+        elif 7 <= days_left <= 25:
+            lead = 99
+        elif days_left < 7:
+            lead = 92
+        elif days_left <= 60:
+            lead = 82
         else:
-            lead = 62
+            lead = 68
         ev["lead_score"] = lead
     return events
+
+
+def scrape_competitors() -> list[dict]:
+    competitors = [
+        {
+            "group_id": 7995517,
+            "name": "TEL0lV-Studios",
+            "store_url": "https://www.roblox.com/communities/7995517/TEL0lV-Studios#!/store",
+            "focus": "Superhero/Comic R6 Full Armor Suits (Primary Benchmark)",
+        }
+    ]
+    results = []
+    for comp in competitors:
+        gid = comp["group_id"]
+        top_weekly = fetch_json(
+            f"https://catalog.roblox.com/v1/search/items/details?Category=11&CreatorType=2&CreatorTargetId={gid}&SortType=2&SortAggregation=3&Limit=10"
+        ).get("data", [])
+        time.sleep(0.45)
+        newest = fetch_json(
+            f"https://catalog.roblox.com/v1/search/items/details?Category=11&CreatorType=2&CreatorTargetId={gid}&SortType=3&Limit=10"
+        ).get("data", [])
+        time.sleep(0.45)
+
+        def fmt(items: list[dict]) -> list[dict]:
+            out = []
+            for it in items:
+                at = it.get("assetType") or 8
+                s_info = SLOT_META.get(at, {"name": f"Type({at})", "floor": 55})
+                name = (it.get("name") or "").strip()
+                out.append({
+                    "id": it.get("id"),
+                    "name": name,
+                    "slot": s_info["name"],
+                    "price": int(it.get("price") or s_info["floor"]),
+                    "favs": int(it.get("favoriteCount") or 0),
+                    "copyright_clean_title": is_clean_name(name),
+                    "url": f"https://www.roblox.com/catalog/{it.get('id')}",
+                })
+            return out
+
+        weekly_fmt = fmt(top_weekly)
+        newest_fmt = fmt(newest)
+        results.append({
+            **comp,
+            "weekly_top": weekly_fmt,
+            "newest_releases": newest_fmt,
+            "takeaway": (
+                "Selling Doom + White/Gold 'God' Alts & Winter Tactical Mask while recent Speedster/Titan drops stall at 0-4 favs; "
+                "all their comic-named pieces carry direct DMCA risk while costing more via split 140 R$ torsos & 2x55 R$ arms."
+            ),
+        })
+    return results
 
 
 def main() -> None:
@@ -230,9 +303,13 @@ def main() -> None:
     ingest("Week Best", week_best)
     ingest("Day Rising", day_fav)
 
+    time.sleep(0.8)
+    competitor_watch = scrape_competitors()
+
     keyword_stats = []
     for kw in TRACKED_KEYWORDS:
-        kw_items = fetch_pages(f"Category=11&Keyword={kw}&MinPrice=50&SortType=2&SortAggregation=3&Limit=30", pages=1)
+        qkw = urllib.parse.quote(kw)
+        kw_items = fetch_pages(f"Category=11&Keyword={qkw}&MinPrice=50&SortType=2&SortAggregation=3&Limit=30", pages=1)
         ingest(f"KW:{kw}", kw_items, kw_tag=kw)
         if kw_items:
             favs_list = [int(i.get("favoriteCount") or 0) for i in kw_items]
@@ -247,7 +324,7 @@ def main() -> None:
                 "top_example": kw_items[0].get("name", ""),
                 "top_example_favs": favs_list[0],
             })
-        time.sleep(0.2)
+        time.sleep(0.6)
 
     slot_summary = []
     for at in (44, 42, 45, 43, 47, 8, 46):
@@ -277,67 +354,67 @@ def main() -> None:
 
     all_items = sorted(records_by_id.values(), key=lambda x: (-x["breakout_score"], x["favs"]))
 
-    # "What to Build Today" Opportunity Cards anchored on live data + Hype Radar
+    # "What to Build Next" Opportunity Cards anchored on live Dec 5 data + Hype Radar
     opportunities = [
         {
             "rank": 1,
-            "drop": "Drop #2 (Wave A — Target Live By Dec 8)",
-            "title": "Iron Sovereign Horned Crown-Helm",
-            "slot": "Hat",
-            "floor": 95,
-            "archetype": "Iron Sovereign & Cursed Monarch",
-            "opportunity_score": 96.4,
-            "why_now": "Avengers: Doomsday hits theaters Dec 18 (21 days). New 'armor'/'doom'/'monarch' hats break out with <1,500 favs while avoiding hoods/full grilles.",
-            "colorways": ["Emerald Arcane Iron", "Umbral Void Monarch", "Crimson Cursed Sovereign", "Astral Silver"],
-            "copyright_safe_note": "Open-face war-crown + swept horns + diamond arcane crest (NO hood, NO mouth grille, NO 'Doom/Marvel' title).",
+            "drop": "Drop #1B (Fastest Win — Zero New Modeling, Cycles Material Re-Bake)",
+            "title": "Ivory & Imperial Gold Sovereign Full Suit",
+            "slot": "Hat / Face / Front / Shoulder / Waist (5-Slot)",
+            "floor": 365,
+            "archetype": "Astral Sovereign Re-Bake",
+            "opportunity_score": 98.6,
+            "why_now": "13 days to Doomsday premiere: TEL0lV-Studios' #4/#5 weekly bestseller is their White & Gold 'God' alt (102 favs). Re-baking our existing #01-#05 meshes in pearl ceramic enamel + 24K gold trim launches a second 365 R$ flagship set immediately.",
+            "colorways": ["Ivory Enamel & Imperial Gold", "Obsidian & Crimson Variant"],
+            "copyright_safe_note": "Zero IP titles, reuses verified Cycles-baked meshes (106130762823824..118815979162699) with new pearl/gold atlas.",
         },
         {
             "rank": 2,
-            "drop": "Drop #2 (Wave A — Target Live By Dec 8)",
-            "title": "Sovereign Iron Battle Visage",
-            "slot": "Face",
-            "floor": 95,
-            "archetype": "Iron Sovereign & Cursed Monarch",
-            "opportunity_score": 94.8,
-            "why_now": "Face gets full 95 R$ Hat pricing with ~6x fewer competitors. Y2K/armor face visors chart in Daily Top 60 under 800 favs.",
-            "colorways": ["Emerald Arcane Iron", "Umbral Void Monarch", "Crimson Cursed Sovereign", "Astral Silver"],
-            "copyright_safe_note": "Upper brow-to-cheek angular visor leaving jaw open so it stacks cleanly below #06 Crown-Helm.",
+            "drop": "Drop #2 (Live Breakout Meta — 100.0 Openness Slots First)",
+            "title": "Abyssal Frost Knight Helm & Pauldrons",
+            "slot": "Hat (95 R$) / Shoulder (55 R$) + Optional Back (140 R$)",
+            "floor": 55,
+            "archetype": "Glacial Dark Fantasy",
+            "opportunity_score": 97.2,
+            "why_now": "Hat & Shoulder both hit 100.0 Openness (26 & 11 breakouts <5k favs) while Back lags at 47.2. Abyss Frost Horns hits Global Daily #15 (1,061 favs) and Frozen Moon Sword hits #13 (258 favs) — launch Shoulder/Hat at 55-95 R$ first before any 140 R$ Back sword.",
+            "colorways": ["Abyssal Ice Blue & Blackened Iron", "Frostbound Silver"],
+            "copyright_safe_note": "Original crystalline frost plates + glowing ice veins baked in Cycles HIP; strictly uses clean Glacial/Abyssal naming.",
         },
         {
             "rank": 3,
-            "drop": "Drop #2 (Wave A — Target Live By Dec 8)",
-            "title": "Monarch Spiked Pauldrons & Rune Shard Aura",
-            "slot": "Shoulder",
-            "floor": 55,
-            "archetype": "Iron Sovereign & Cursed Monarch",
-            "opportunity_score": 93.9,
-            "why_now": "Shoulder is #1 fastest breakout slot (362 favs at Day #14). Back cloaks/capes are 140 R$; shoulder pauldrons + floating arcane shards deliver big aura for 55 R$.",
-            "colorways": ["Emerald Arcane Iron", "Umbral Void Monarch", "Crimson Cursed Sovereign", "Astral Silver"],
-            "copyright_safe_note": "Twin metallic pauldrons + floating crystal shards; leaves Back slot free.",
+            "drop": "Drop #3 (Blue-Ocean Dec 18 Counter-Programming)",
+            "title": "Sandstorm Prophet — Astral Desert Nomad Suit",
+            "slot": "Hat (95 R$) / Face (95 R$) / Shoulder / Waist",
+            "floor": 365,
+            "archetype": "Desert Sci-Fi Nomad",
+            "opportunity_score": 95.8,
+            "why_now": "Dune: Part Three drops alongside Doomsday on Dec 18 (13 days away). Zero Cycles-baked desert armor sets exist on Roblox while desert shemaghs (23.7k favs) & desert gaiters (1.2k favs) sell steadily.",
+            "colorways": ["Weathered Slate & Brass", "Sandstorm Obsidian", "Luminous Azure Eyes"],
+            "copyright_safe_note": "Use Sandstorm Prophet, Astral Nomad & Desert Breather Mask with zero sci-fi film trademarks.",
         },
         {
             "rank": 4,
-            "drop": "Drop #2 (Wave A — Target Live By Dec 8)",
-            "title": "Spiked Sovereign Iron Gorget Collar",
+            "drop": "Impulse Breakout Slot (Price-Floor Arbitrage)",
+            "title": "Shadow Operator Tactical Breather Gaiter",
             "slot": "Neck",
             "floor": 55,
-            "archetype": "Iron Sovereign & Cursed Monarch",
-            "opportunity_score": 90.2,
-            "why_now": "55 R$ impulse stacker pairing cleanly with both Drop #1 (Chains) and Drop #2 (Pauldrons/Visage).",
-            "colorways": ["Emerald Arcane Iron", "Umbral Void Monarch", "Crimson Cursed Sovereign", "Astral Silver"],
-            "copyright_safe_note": "Original segmented plate gorget with throat rune gem.",
+            "archetype": "Winter Tactical / Assassin",
+            "opportunity_score": 93.4,
+            "why_now": "Prysm UGC's Black Tactical Neck Gaiter holds Global Paid Daily #18 as a 55 R$ Neck item — 42% cheaper than 95 R$ Face masks while leaving Face free for tactical glasses/eyes.",
+            "colorways": ["Stealth Matte Black", "Desert Tan", "Crimson Tactical"],
+            "copyright_safe_note": "Rigged carefully around NeckAttachment/collarbone; pairs with sovereign cowls and tactical visors.",
         },
         {
             "rank": 5,
-            "drop": "Drop #2 (Wave A — Target Live By Dec 8)",
-            "title": "Sovereign Rune-Chain Hip Tassets & Twin Blades",
-            "slot": "Waist",
-            "floor": 65,
-            "archetype": "Iron Sovereign & Cursed Monarch",
-            "opportunity_score": 89.5,
-            "why_now": "Using Waist (65 R$) instead of Front lets buyers wear Drop #1's Front Body Lights simultaneously with all 5 Drop #2 pieces!",
-            "colorways": ["Emerald Arcane Iron", "Umbral Void Monarch", "Crimson Cursed Sovereign", "Astral Silver"],
-            "copyright_safe_note": "Original sculpted arcane blade silhouette + hip tasset plates.",
+            "drop": "Holiday-to-Year-Round Crossover",
+            "title": "Crimson Velvet & Winter Fur Sovereign Mantle",
+            "slot": "Shoulder",
+            "floor": 55,
+            "archetype": "Royal Winter Crossing",
+            "opportunity_score": 91.5,
+            "why_now": "Captures Dec 10-25 Christmas buyers and Dec 26 gift-card redeemers without becoming dead inventory on Dec 27 like Santa hats.",
+            "colorways": ["Royal Crimson & Arctic Fur", "Forest Emerald & Gold Trim"],
+            "copyright_safe_note": "Drape-sculpted velvet cape + sculpted white fur collar; zero seasonal-only expiry.",
         },
     ]
 
@@ -347,7 +424,7 @@ def main() -> None:
         "drops": [
             {
                 "name": "Emerald Sovereign — Claude Opus/Sonnet + Cycles GPU Armor Suit",
-                "status": "Claude-Sculpted, Cycles-Baked, Group-Approved & Live in Studio (Version 22)",
+                "status": "Claude-Sculpted, Cycles-Baked, Group-Approved & Live in Studio (Version 22) — READY TO PUBLISH",
                 "set_price_floor": 365,
                 "items": [
                     {"id": "01", "title": "Emerald Sovereign Draped Hooded Cowl",    "slot": "Hat",      "floor": 95, "tris": 1584, "mesh_id": "106130762823824"},
@@ -366,10 +443,11 @@ def main() -> None:
         "slot_summary": slot_summary,
         "keyword_stats": sorted(keyword_stats, key=lambda k: (-k["low_fav_count"], k["median_favs"])),
         "hype_radar": hype_radar,
+        "competitor_watch": competitor_watch,
         "opportunities": opportunities,
         "dwanchi_portfolio": dwanchi_portfolio,
         "banned_words": BANNED_WORDS,
-        "items": all_items[:260],
+        "items": all_items[:280],
     }
 
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
