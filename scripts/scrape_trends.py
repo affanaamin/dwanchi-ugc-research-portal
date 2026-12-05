@@ -422,21 +422,21 @@ def main() -> None:
         "group_name": "Dwanchi Inc.",
         "group_id": "35743490",
         "drops": [{
-    "name": "Emerald Sovereign V2 — AI-Plate Projected, R6-Animating Armor Suit",
-    "status": "V2 rebuilt, uploaded and Approved under Dwanchi Inc.; verified in Studio standing + walking pose. Ready to publish.",
-    "set_price_floor": 305,
+    "name": "Emerald Sovereign V2.5 — SDF-Sculpted Faceplate, PBR & 360° R6 Armor",
+    "status": "V2.5 rebuilt, uploaded & Approved under Dwanchi Inc. (0 non-man, <=3076 tris); verified in Studio standing + walking pose with 4-view greaves pants.",
+    "set_price_floor": 405,
     "items": [
         {
             "id": "01",
             "title": "Emerald Sovereign Hooded Mask",
             "slot": "Hat",
             "floor": 95,
-            "tris": 3716,
-            "mesh_id": "93372220821593"
+            "tris": 3076,
+            "mesh_id": "123008030256615"
         },
         {
             "id": "02",
-            "title": "Emerald Sovereign Brocade Surcoat",
+            "title": "Emerald Sovereign Royal Surcoat",
             "slot": "Front",
             "floor": 55,
             "tris": 512,
@@ -444,27 +444,35 @@ def main() -> None:
         },
         {
             "id": "03",
-            "title": "Emerald Sovereign Bandaged Left Arm",
+            "title": "Emerald Sovereign Left Vambrace",
             "slot": "Shoulder",
             "floor": 55,
             "tris": 560,
-            "mesh_id": "121624080006860"
+            "mesh_id": "105295986384002"
         },
         {
             "id": "04",
-            "title": "Emerald Sovereign Strapped Right Arm",
+            "title": "Emerald Sovereign Right Vambrace",
             "slot": "Shoulder",
             "floor": 55,
             "tris": 560,
-            "mesh_id": "83819734846160"
+            "mesh_id": "87780884278570"
         },
         {
             "id": "05",
-            "title": "Emerald Sovereign Draped Royal Cloak",
+            "title": "Emerald Sovereign Broadcloth Cloak",
             "slot": "Back",
             "floor": 140,
-            "tris": 1580,
-            "mesh_id": "130066120383601"
+            "tris": 1724,
+            "mesh_id": "94093545388859"
+        },
+        {
+            "id": "06",
+            "title": "Emerald Sovereign Greaves Pants",
+            "slot": "Pants",
+            "floor": 5,
+            "tris": 0,
+            "mesh_id": "127613944318740"
         }
     ]
 }],
