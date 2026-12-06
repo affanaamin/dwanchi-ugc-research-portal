@@ -421,61 +421,118 @@ def main() -> None:
     dwanchi_portfolio = {
         "group_name": "Dwanchi Inc.",
         "group_id": "35743490",
-        "drops": [{
-    "name": "Emerald Sovereign V2.5 — SDF-Sculpted Faceplate, PBR & 360° R6 Armor",
-    "status": "V2.5 rebuilt, uploaded & Approved under Dwanchi Inc. (0 non-man, <=3076 tris); verified in Studio standing + walking pose with 4-view greaves pants.",
-    "set_price_floor": 405,
-    "items": [
-        {
-            "id": "01",
-            "title": "Emerald Sovereign Hooded Mask",
-            "slot": "Hat",
-            "floor": 95,
-            "tris": 3076,
-            "mesh_id": "123008030256615"
-        },
-        {
-            "id": "02",
-            "title": "Emerald Sovereign Royal Surcoat",
-            "slot": "Front",
-            "floor": 55,
-            "tris": 512,
-            "mesh_id": "132286437212703"
-        },
-        {
-            "id": "03",
-            "title": "Emerald Sovereign Left Vambrace",
-            "slot": "Shoulder",
-            "floor": 55,
-            "tris": 560,
-            "mesh_id": "105295986384002"
-        },
-        {
-            "id": "04",
-            "title": "Emerald Sovereign Right Vambrace",
-            "slot": "Shoulder",
-            "floor": 55,
-            "tris": 560,
-            "mesh_id": "87780884278570"
-        },
-        {
-            "id": "05",
-            "title": "Emerald Sovereign Broadcloth Cloak",
-            "slot": "Back",
-            "floor": 140,
-            "tris": 1724,
-            "mesh_id": "94093545388859"
-        },
-        {
-            "id": "06",
-            "title": "Emerald Sovereign Greaves Pants",
-            "slot": "Pants",
-            "floor": 5,
-            "tris": 0,
-            "mesh_id": "127613944318740"
-        }
-    ]
-}],
+        "drops": [
+            {
+                "name": "Emerald Sovereign V3 — Forged Silver, 3D Chest Hardware & Wide A-Line Cloak",
+                "status": "Flagship V3 rebuilt, Approved under Dwanchi Inc. (0 non-man, <=3416 tris), calibrated PBR SurfaceAppearance, exact 4-view greaves pants, verified in Studio.",
+                "set_price_floor": 405,
+                "items": [
+                    {
+                        "id": "01",
+                        "title": "Emerald Sovereign Iron Mask V3",
+                        "slot": "Hat",
+                        "floor": 95,
+                        "tris": 3416,
+                        "mesh_id": "80830125485723"
+                    },
+                    {
+                        "id": "02",
+                        "title": "Emerald Sovereign Royal Surcoat V3",
+                        "slot": "Front",
+                        "floor": 55,
+                        "tris": 1096,
+                        "mesh_id": "78757045628253"
+                    },
+                    {
+                        "id": "03",
+                        "title": "Emerald Sovereign Left Vambrace V3",
+                        "slot": "Shoulder",
+                        "floor": 55,
+                        "tris": 560,
+                        "mesh_id": "103694427104390"
+                    },
+                    {
+                        "id": "04",
+                        "title": "Emerald Sovereign Right Vambrace V3",
+                        "slot": "Shoulder",
+                        "floor": 55,
+                        "tris": 560,
+                        "mesh_id": "118377229506187"
+                    },
+                    {
+                        "id": "05",
+                        "title": "Emerald Sovereign Broadcloth Cloak V3",
+                        "slot": "Back",
+                        "floor": 140,
+                        "tris": 2236,
+                        "mesh_id": "134106477234820"
+                    },
+                    {
+                        "id": "06",
+                        "title": "Emerald Sovereign Greaves Pants V3",
+                        "slot": "Pants",
+                        "floor": 5,
+                        "tris": 0,
+                        "mesh_id": "95223416083836"
+                    }
+                ]
+            },
+            {
+                "name": "Emerald Sovereign V2.5 (Saved Backup) — SDF-Sculpted Faceplate & 360° R6 Armor",
+                "status": "Preserved V2.5 backup (0 non-man, <=3076 tris) Approved under Dwanchi Inc. & kept live in Studio.",
+                "set_price_floor": 405,
+                "items": [
+                    {
+                        "id": "01",
+                        "title": "Emerald Sovereign Hooded Mask",
+                        "slot": "Hat",
+                        "floor": 95,
+                        "tris": 3076,
+                        "mesh_id": "123008030256615"
+                    },
+                    {
+                        "id": "02",
+                        "title": "Emerald Sovereign Royal Surcoat",
+                        "slot": "Front",
+                        "floor": 55,
+                        "tris": 512,
+                        "mesh_id": "132286437212703"
+                    },
+                    {
+                        "id": "03",
+                        "title": "Emerald Sovereign Left Vambrace",
+                        "slot": "Shoulder",
+                        "floor": 55,
+                        "tris": 560,
+                        "mesh_id": "105295986384002"
+                    },
+                    {
+                        "id": "04",
+                        "title": "Emerald Sovereign Right Vambrace",
+                        "slot": "Shoulder",
+                        "floor": 55,
+                        "tris": 560,
+                        "mesh_id": "87780884278570"
+                    },
+                    {
+                        "id": "05",
+                        "title": "Emerald Sovereign Broadcloth Cloak",
+                        "slot": "Back",
+                        "floor": 140,
+                        "tris": 1724,
+                        "mesh_id": "94093545388859"
+                    },
+                    {
+                        "id": "06",
+                        "title": "Emerald Sovereign Greaves Pants",
+                        "slot": "Pants",
+                        "floor": 5,
+                        "tris": 0,
+                        "mesh_id": "127613944318740"
+                    }
+                ]
+            }
+        ],
     }
 
     payload = {
