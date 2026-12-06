@@ -423,8 +423,63 @@ def main() -> None:
         "group_id": "35743490",
         "drops": [
             {
-                "name": "Emerald Sovereign V3 — Forged Silver, 3D Chest Hardware & Wide A-Line Cloak",
-                "status": "Flagship V3 rebuilt, Approved under Dwanchi Inc. (0 non-man, <=3416 tris), calibrated PBR SurfaceAppearance, exact 4-view greaves pants, verified in Studio.",
+                "name": "Emerald Sovereign V4 Collector's Edition — Rounded Cowl, 9-Link Chain & Loaded 3D Gear",
+                "status": "Flagship V4 Approved under Dwanchi Inc. (0 non-man, <=3476 tris): rounded gothic cowl + cloth gorget, serrated grille, 3D hip pouch/holster/keepers, elbow couters & gleaming silver greaves.",
+                "set_price_floor": 405,
+                "items": [
+                    {
+                        "id": "01",
+                        "title": "Emerald Sovereign Iron Mask V4",
+                        "slot": "Hat",
+                        "floor": 95,
+                        "tris": 3476,
+                        "mesh_id": "119386796601466"
+                    },
+                    {
+                        "id": "02",
+                        "title": "Emerald Sovereign Royal Surcoat V4",
+                        "slot": "Front",
+                        "floor": 55,
+                        "tris": 1840,
+                        "mesh_id": "101766152804861"
+                    },
+                    {
+                        "id": "03",
+                        "title": "Emerald Sovereign Left Vambrace V4",
+                        "slot": "Shoulder",
+                        "floor": 55,
+                        "tris": 720,
+                        "mesh_id": "123623449480245"
+                    },
+                    {
+                        "id": "04",
+                        "title": "Emerald Sovereign Right Vambrace V4",
+                        "slot": "Shoulder",
+                        "floor": 55,
+                        "tris": 720,
+                        "mesh_id": "84912663924464"
+                    },
+                    {
+                        "id": "05",
+                        "title": "Emerald Sovereign Broadcloth Cloak V4",
+                        "slot": "Back",
+                        "floor": 140,
+                        "tris": 2540,
+                        "mesh_id": "87202561338096"
+                    },
+                    {
+                        "id": "06",
+                        "title": "Emerald Sovereign Greaves Pants V4",
+                        "slot": "Pants",
+                        "floor": 5,
+                        "tris": 0,
+                        "mesh_id": "122137729419698"
+                    }
+                ]
+            },
+            {
+                "name": "Emerald Sovereign V3 (Saved Backup) — Forged Silver, 3D Chest Hardware & Wide A-Line Cloak",
+                "status": "Preserved V3 backup (0 non-man, <=3416 tris) Approved under Dwanchi Inc. & kept live in Studio.",
                 "set_price_floor": 405,
                 "items": [
                     {
