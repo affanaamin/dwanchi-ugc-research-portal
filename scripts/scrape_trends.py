@@ -423,8 +423,63 @@ def main() -> None:
         "group_id": "35743490",
         "drops": [
             {
-                "name": "Emerald Sovereign V5 Flagship — SDF Full-Plate Greaves, Clasped Vambraces & Hybrid Gothic Cowl",
-                "status": "Flagship V5 Approved under Dwanchi Inc. (0 non-man, <=3476 tris): hybrid soft-crested Gothic cowl, SDF 3-lame pauldrons, fluted clasp vambraces, contoured elbow couters, 3D hip tassets & 100% edge-to-edge silver poleyn/greave/sabaton pants.",
+                "name": "Emerald Sovereign V6 (Premium PBR & High-Poly Bake Edition) — Dynamic Gunmetal, 1:1 Round Chainmail & Hollow 3D Hardware",
+                "status": "Flagship V6 Approved under Dwanchi Inc. (0 non-man, <=3844 tris): 1024px real-time SurfaceAppearance PBR across all 5 rigid slots, high-poly sculpted AO & Normal baked cloth folds, true 3D hollow frame buckle + proud floating 11-link chain, 1:1 circular chainmail UVs, pitch-black 3D recessed eye sockets, and classic gunmetal greaves.",
+                "set_price_floor": 405,
+                "items": [
+                    {
+                        "id": "01",
+                        "title": "Emerald Sovereign Iron Mask V6",
+                        "slot": "Hat",
+                        "floor": 95,
+                        "tris": 3844,
+                        "mesh_id": "84849370521261"
+                    },
+                    {
+                        "id": "02",
+                        "title": "Emerald Sovereign Royal Surcoat V6",
+                        "slot": "Front",
+                        "floor": 55,
+                        "tris": 2152,
+                        "mesh_id": "95421289216333"
+                    },
+                    {
+                        "id": "03",
+                        "title": "Emerald Sovereign Left Vambrace V6",
+                        "slot": "Shoulder",
+                        "floor": 55,
+                        "tris": 720,
+                        "mesh_id": "126226612963019"
+                    },
+                    {
+                        "id": "04",
+                        "title": "Emerald Sovereign Right Vambrace V6",
+                        "slot": "Shoulder",
+                        "floor": 55,
+                        "tris": 720,
+                        "mesh_id": "121540594950547"
+                    },
+                    {
+                        "id": "05",
+                        "title": "Emerald Sovereign Broadcloth Cloak V6",
+                        "slot": "Back",
+                        "floor": 140,
+                        "tris": 2540,
+                        "mesh_id": "71949559680522"
+                    },
+                    {
+                        "id": "06",
+                        "title": "Emerald Sovereign Greaves Pants V6",
+                        "slot": "Pants",
+                        "floor": 5,
+                        "tris": 0,
+                        "mesh_id": "106010068758409"
+                    }
+                ]
+            },
+            {
+                "name": "Emerald Sovereign V5 (Saved Backup) — SDF Full-Plate Greaves, Clasped Vambraces & Hybrid Gothic Cowl",
+                "status": "Preserved V5 backup (0 non-man, <=3476 tris) Approved under Dwanchi Inc. & kept live in Studio.",
                 "set_price_floor": 405,
                 "items": [
                     {
