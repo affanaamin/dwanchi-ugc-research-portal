@@ -423,280 +423,57 @@ def main() -> None:
         "group_id": "35743490",
         "drops": [
             {
-                "name": "Emerald Sovereign V6 (Premium PBR & High-Poly Bake Edition) — Dynamic Gunmetal, 1:1 Round Chainmail & Hollow 3D Hardware",
+                "name": "Emerald Sovereign V6 (Flagship PBR & High-Poly Bake) — Gunmetal, 1:1 Round Chainmail & Hollow 3D Hardware",
                 "status": "Flagship V6 Approved under Dwanchi Inc. (0 non-man, <=3844 tris): 1024px real-time SurfaceAppearance PBR across all 5 rigid slots, high-poly sculpted AO & Normal baked cloth folds, true 3D hollow frame buckle + proud floating 11-link chain, 1:1 circular chainmail UVs, pitch-black 3D recessed eye sockets, and classic gunmetal greaves.",
                 "set_price_floor": 405,
                 "items": [
-                    {
-                        "id": "01",
-                        "title": "Emerald Sovereign Iron Mask V6",
-                        "slot": "Hat",
-                        "floor": 95,
-                        "tris": 3844,
-                        "mesh_id": "84849370521261"
-                    },
-                    {
-                        "id": "02",
-                        "title": "Emerald Sovereign Royal Surcoat V6",
-                        "slot": "Front",
-                        "floor": 55,
-                        "tris": 2152,
-                        "mesh_id": "95421289216333"
-                    },
-                    {
-                        "id": "03",
-                        "title": "Emerald Sovereign Left Vambrace V6",
-                        "slot": "Shoulder",
-                        "floor": 55,
-                        "tris": 720,
-                        "mesh_id": "126226612963019"
-                    },
-                    {
-                        "id": "04",
-                        "title": "Emerald Sovereign Right Vambrace V6",
-                        "slot": "Shoulder",
-                        "floor": 55,
-                        "tris": 720,
-                        "mesh_id": "121540594950547"
-                    },
-                    {
-                        "id": "05",
-                        "title": "Emerald Sovereign Broadcloth Cloak V6",
-                        "slot": "Back",
-                        "floor": 140,
-                        "tris": 2540,
-                        "mesh_id": "71949559680522"
-                    },
-                    {
-                        "id": "06",
-                        "title": "Emerald Sovereign Greaves Pants V6",
-                        "slot": "Pants",
-                        "floor": 5,
-                        "tris": 0,
-                        "mesh_id": "106010068758409"
-                    }
-                ]
+                    {"id": "01", "title": "Emerald Sovereign Iron Mask V6", "slot": "Hat", "floor": 95, "tris": 3844, "mesh_id": "84849370521261"},
+                    {"id": "02", "title": "Emerald Sovereign Royal Surcoat V6", "slot": "Front", "floor": 55, "tris": 2152, "mesh_id": "95421289216333"},
+                    {"id": "03", "title": "Emerald Sovereign Left Vambrace V6", "slot": "Shoulder", "floor": 55, "tris": 720, "mesh_id": "126226612963019"},
+                    {"id": "04", "title": "Emerald Sovereign Right Vambrace V6", "slot": "Shoulder", "floor": 55, "tris": 720, "mesh_id": "121540594950547"},
+                    {"id": "05", "title": "Emerald Sovereign Broadcloth Cloak V6", "slot": "Back", "floor": 140, "tris": 2540, "mesh_id": "71949559680522"},
+                    {"id": "06", "title": "Emerald Sovereign Greaves Pants V6", "slot": "Pants", "floor": 5, "tris": 0, "mesh_id": "106010068758409"},
+                ],
             },
             {
-                "name": "Emerald Sovereign V5 (Saved Backup) — SDF Full-Plate Greaves, Clasped Vambraces & Hybrid Gothic Cowl",
-                "status": "Preserved V5 backup (0 non-man, <=3476 tris) Approved under Dwanchi Inc. & kept live in Studio.",
+                "name": "Imperial Ivory Sovereign V6 — Champagne Gold Plate, Pearl Ivory Broadcloth & Royal Sapphire Eyes",
+                "status": "V6 PBR Colorway Variant Approved under Dwanchi Inc. (0 non-man, <=3844 tris): shares flagship V6 High-Poly SurfaceAppearance maps with brushed champagne gold plate and pearl ivory cloth.",
                 "set_price_floor": 405,
                 "items": [
-                    {
-                        "id": "01",
-                        "title": "Emerald Sovereign Iron Mask V5",
-                        "slot": "Hat",
-                        "floor": 95,
-                        "tris": 3476,
-                        "mesh_id": "113833844693929"
-                    },
-                    {
-                        "id": "02",
-                        "title": "Emerald Sovereign Royal Surcoat V5",
-                        "slot": "Front",
-                        "floor": 55,
-                        "tris": 1936,
-                        "mesh_id": "101073577222775"
-                    },
-                    {
-                        "id": "03",
-                        "title": "Emerald Sovereign Left Vambrace V5",
-                        "slot": "Shoulder",
-                        "floor": 55,
-                        "tris": 912,
-                        "mesh_id": "117681713938140"
-                    },
-                    {
-                        "id": "04",
-                        "title": "Emerald Sovereign Right Vambrace V5",
-                        "slot": "Shoulder",
-                        "floor": 55,
-                        "tris": 912,
-                        "mesh_id": "110269212609281"
-                    },
-                    {
-                        "id": "05",
-                        "title": "Emerald Sovereign Broadcloth Cloak V5",
-                        "slot": "Back",
-                        "floor": 140,
-                        "tris": 2540,
-                        "mesh_id": "76226193874440"
-                    },
-                    {
-                        "id": "06",
-                        "title": "Emerald Sovereign Greaves Pants V5",
-                        "slot": "Pants",
-                        "floor": 5,
-                        "tris": 0,
-                        "mesh_id": "137240913344508"
-                    }
-                ]
+                    {"id": "01", "title": "Imperial Ivory Sovereign Iron Mask V6", "slot": "Hat", "floor": 95, "tris": 3844, "mesh_id": "84849370521261"},
+                    {"id": "02", "title": "Imperial Ivory Sovereign Royal Surcoat V6", "slot": "Front", "floor": 55, "tris": 2152, "mesh_id": "95421289216333"},
+                    {"id": "03", "title": "Imperial Ivory Sovereign Left Vambrace V6", "slot": "Shoulder", "floor": 55, "tris": 720, "mesh_id": "126226612963019"},
+                    {"id": "04", "title": "Imperial Ivory Sovereign Right Vambrace V6", "slot": "Shoulder", "floor": 55, "tris": 720, "mesh_id": "121540594950547"},
+                    {"id": "05", "title": "Imperial Ivory Sovereign Broadcloth Cloak V6", "slot": "Back", "floor": 140, "tris": 2540, "mesh_id": "71949559680522"},
+                    {"id": "06", "title": "Imperial Ivory Sovereign Greaves Pants V6", "slot": "Pants", "floor": 5, "tris": 0, "mesh_id": "116713433396454"},
+                ],
             },
             {
-                "name": "Emerald Sovereign V4 (Saved Backup) — Rounded Cowl, 9-Link Chain & Loaded 3D Gear",
-                "status": "Preserved V4 backup (0 non-man, <=3476 tris) Approved under Dwanchi Inc. & kept live in Studio.",
+                "name": "Abyssal Frost Sovereign V6 — Glacial Silver Titanium, Midnight Navy Broadcloth & Ice-Cyan Eyes",
+                "status": "V6 PBR Colorway Variant Approved under Dwanchi Inc. (0 non-man, <=3844 tris): glacial silver-titanium armor and midnight navy broadcloth tailored for winter & frost demand.",
                 "set_price_floor": 405,
                 "items": [
-                    {
-                        "id": "01",
-                        "title": "Emerald Sovereign Iron Mask V4",
-                        "slot": "Hat",
-                        "floor": 95,
-                        "tris": 3476,
-                        "mesh_id": "119386796601466"
-                    },
-                    {
-                        "id": "02",
-                        "title": "Emerald Sovereign Royal Surcoat V4",
-                        "slot": "Front",
-                        "floor": 55,
-                        "tris": 1840,
-                        "mesh_id": "101766152804861"
-                    },
-                    {
-                        "id": "03",
-                        "title": "Emerald Sovereign Left Vambrace V4",
-                        "slot": "Shoulder",
-                        "floor": 55,
-                        "tris": 720,
-                        "mesh_id": "123623449480245"
-                    },
-                    {
-                        "id": "04",
-                        "title": "Emerald Sovereign Right Vambrace V4",
-                        "slot": "Shoulder",
-                        "floor": 55,
-                        "tris": 720,
-                        "mesh_id": "84912663924464"
-                    },
-                    {
-                        "id": "05",
-                        "title": "Emerald Sovereign Broadcloth Cloak V4",
-                        "slot": "Back",
-                        "floor": 140,
-                        "tris": 2540,
-                        "mesh_id": "87202561338096"
-                    },
-                    {
-                        "id": "06",
-                        "title": "Emerald Sovereign Greaves Pants V4",
-                        "slot": "Pants",
-                        "floor": 5,
-                        "tris": 0,
-                        "mesh_id": "122137729419698"
-                    }
-                ]
+                    {"id": "01", "title": "Abyssal Frost Sovereign Iron Mask V6", "slot": "Hat", "floor": 95, "tris": 3844, "mesh_id": "84849370521261"},
+                    {"id": "02", "title": "Abyssal Frost Sovereign Royal Surcoat V6", "slot": "Front", "floor": 55, "tris": 2152, "mesh_id": "95421289216333"},
+                    {"id": "03", "title": "Abyssal Frost Sovereign Left Vambrace V6", "slot": "Shoulder", "floor": 55, "tris": 720, "mesh_id": "126226612963019"},
+                    {"id": "04", "title": "Abyssal Frost Sovereign Right Vambrace V6", "slot": "Shoulder", "floor": 55, "tris": 720, "mesh_id": "121540594950547"},
+                    {"id": "05", "title": "Abyssal Frost Sovereign Broadcloth Cloak V6", "slot": "Back", "floor": 140, "tris": 2540, "mesh_id": "71949559680522"},
+                    {"id": "06", "title": "Abyssal Frost Sovereign Greaves Pants V6", "slot": "Pants", "floor": 5, "tris": 0, "mesh_id": "92206424890860"},
+                ],
             },
             {
-                "name": "Emerald Sovereign V3 (Saved Backup) — Forged Silver, 3D Chest Hardware & Wide A-Line Cloak",
-                "status": "Preserved V3 backup (0 non-man, <=3416 tris) Approved under Dwanchi Inc. & kept live in Studio.",
+                "name": "Crimson Monarch Sovereign V6 — Blackened Obsidian Iron, Royal Crimson Twill & Ember Eyes",
+                "status": "V6 PBR Colorway Variant Approved under Dwanchi Inc. (0 non-man, <=3844 tris): blackened obsidian steel, blood-crimson broadcloth, and amber-gold sunburst emblem.",
                 "set_price_floor": 405,
                 "items": [
-                    {
-                        "id": "01",
-                        "title": "Emerald Sovereign Iron Mask V3",
-                        "slot": "Hat",
-                        "floor": 95,
-                        "tris": 3416,
-                        "mesh_id": "80830125485723"
-                    },
-                    {
-                        "id": "02",
-                        "title": "Emerald Sovereign Royal Surcoat V3",
-                        "slot": "Front",
-                        "floor": 55,
-                        "tris": 1096,
-                        "mesh_id": "78757045628253"
-                    },
-                    {
-                        "id": "03",
-                        "title": "Emerald Sovereign Left Vambrace V3",
-                        "slot": "Shoulder",
-                        "floor": 55,
-                        "tris": 560,
-                        "mesh_id": "103694427104390"
-                    },
-                    {
-                        "id": "04",
-                        "title": "Emerald Sovereign Right Vambrace V3",
-                        "slot": "Shoulder",
-                        "floor": 55,
-                        "tris": 560,
-                        "mesh_id": "118377229506187"
-                    },
-                    {
-                        "id": "05",
-                        "title": "Emerald Sovereign Broadcloth Cloak V3",
-                        "slot": "Back",
-                        "floor": 140,
-                        "tris": 2236,
-                        "mesh_id": "134106477234820"
-                    },
-                    {
-                        "id": "06",
-                        "title": "Emerald Sovereign Greaves Pants V3",
-                        "slot": "Pants",
-                        "floor": 5,
-                        "tris": 0,
-                        "mesh_id": "95223416083836"
-                    }
-                ]
+                    {"id": "01", "title": "Crimson Monarch Sovereign Iron Mask V6", "slot": "Hat", "floor": 95, "tris": 3844, "mesh_id": "84849370521261"},
+                    {"id": "02", "title": "Crimson Monarch Sovereign Royal Surcoat V6", "slot": "Front", "floor": 55, "tris": 2152, "mesh_id": "95421289216333"},
+                    {"id": "03", "title": "Crimson Monarch Sovereign Left Vambrace V6", "slot": "Shoulder", "floor": 55, "tris": 720, "mesh_id": "126226612963019"},
+                    {"id": "04", "title": "Crimson Monarch Sovereign Right Vambrace V6", "slot": "Shoulder", "floor": 55, "tris": 720, "mesh_id": "121540594950547"},
+                    {"id": "05", "title": "Crimson Monarch Sovereign Broadcloth Cloak V6", "slot": "Back", "floor": 140, "tris": 2540, "mesh_id": "71949559680522"},
+                    {"id": "06", "title": "Crimson Monarch Sovereign Greaves Pants V6", "slot": "Pants", "floor": 5, "tris": 0, "mesh_id": "83165621196194"},
+                ],
             },
-            {
-                "name": "Emerald Sovereign V2.5 (Saved Backup) — SDF-Sculpted Faceplate & 360° Block-Rig Armor",
-                "status": "Preserved V2.5 backup (0 non-man, <=3076 tris) Approved under Dwanchi Inc. & kept live in Studio.",
-                "set_price_floor": 405,
-                "items": [
-                    {
-                        "id": "01",
-                        "title": "Emerald Sovereign Hooded Mask",
-                        "slot": "Hat",
-                        "floor": 95,
-                        "tris": 3076,
-                        "mesh_id": "123008030256615"
-                    },
-                    {
-                        "id": "02",
-                        "title": "Emerald Sovereign Royal Surcoat",
-                        "slot": "Front",
-                        "floor": 55,
-                        "tris": 512,
-                        "mesh_id": "132286437212703"
-                    },
-                    {
-                        "id": "03",
-                        "title": "Emerald Sovereign Left Vambrace",
-                        "slot": "Shoulder",
-                        "floor": 55,
-                        "tris": 560,
-                        "mesh_id": "105295986384002"
-                    },
-                    {
-                        "id": "04",
-                        "title": "Emerald Sovereign Right Vambrace",
-                        "slot": "Shoulder",
-                        "floor": 55,
-                        "tris": 560,
-                        "mesh_id": "87780884278570"
-                    },
-                    {
-                        "id": "05",
-                        "title": "Emerald Sovereign Broadcloth Cloak",
-                        "slot": "Back",
-                        "floor": 140,
-                        "tris": 1724,
-                        "mesh_id": "94093545388859"
-                    },
-                    {
-                        "id": "06",
-                        "title": "Emerald Sovereign Greaves Pants",
-                        "slot": "Pants",
-                        "floor": 5,
-                        "tris": 0,
-                        "mesh_id": "127613944318740"
-                    }
-                ]
-            }
         ],
     }
 
