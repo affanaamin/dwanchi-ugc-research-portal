@@ -474,6 +474,19 @@ def main() -> None:
                     {"id": "06", "title": "Crimson Monarch Sovereign Greaves Pants V6", "slot": "Pants", "floor": 5, "tris": 0, "mesh_id": "83165621196194"},
                 ],
             },
+            {
+                "name": "Sandstorm Prophet V1 (Astral Desert Nomad Bespoke Build) — Ballistic Slate, Sun-Bleached Linen & Oxidized Brass",
+                "status": "Bespoke V1 Approved under Dwanchi Inc. (0 non-man, <=3324 tris, 5/5 ValidateUGCAccessoryAsync PASSED): 1024px SurfaceAppearance PBR across all 5 rigid slots, sculpted multi-wrap desert turban & breather mask with recessed luminous azure eyes, 3D sternum moisture manifold & dual coolant conduits, hollow 3D brass belt buckle, asymmetric left wrist compass vs right coolant pipe, and puttee greaves pants.",
+                "set_price_floor": 405,
+                "items": [
+                    {"id": "01", "title": "Sandstorm Prophet Turban Mask V1", "slot": "Hat", "floor": 95, "tris": 3324, "mesh_id": "92780843136059"},
+                    {"id": "02", "title": "Sandstorm Prophet Exo Harness V1", "slot": "Front", "floor": 55, "tris": 860, "mesh_id": "108860234194967"},
+                    {"id": "03", "title": "Sandstorm Prophet Left Arm Guard V1", "slot": "Shoulder", "floor": 55, "tris": 576, "mesh_id": "139302282051765"},
+                    {"id": "04", "title": "Sandstorm Prophet Right Arm Guard V1", "slot": "Shoulder", "floor": 55, "tris": 544, "mesh_id": "139453612472891"},
+                    {"id": "05", "title": "Sandstorm Prophet Wasteland Mantle V1", "slot": "Back", "floor": 140, "tris": 1996, "mesh_id": "79787570247260"},
+                    {"id": "06", "title": "Prophet Desert Greaves Pants V1", "slot": "Pants", "floor": 5, "tris": 0, "mesh_id": "95081948914183"},
+                ],
+            },
         ],
     }
 
