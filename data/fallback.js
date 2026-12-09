@@ -1,258 +1,159 @@
 window.__DWANCHI_TRENDS__ = {
-  "scraped_at": "2026-12-09 06:11 UTC",
-  "total_items_indexed": 680,
+  "scraped_at": "2026-12-09 20:07 UTC",
+  "total_items_indexed": 319,
   "slot_summary": [
     {
       "assetType": 44,
       "slot": "Shoulder",
       "price_floor": 55,
-      "chart_hits": 20,
-      "low_fav_breakouts": 8,
-      "min_favs_in_chart": 371,
-      "creator_diversity_pct": 85,
-      "openness_score": 98.3
+      "chart_hits": 7,
+      "low_fav_breakouts": 1,
+      "min_favs_in_chart": 2826,
+      "creator_diversity_pct": 86,
+      "openness_score": 46.9
     },
     {
       "assetType": 42,
       "slot": "Face",
       "price_floor": 95,
-      "chart_hits": 10,
-      "low_fav_breakouts": 5,
-      "min_favs_in_chart": 87,
+      "chart_hits": 1,
+      "low_fav_breakouts": 1,
+      "min_favs_in_chart": 2319,
       "creator_diversity_pct": 100,
-      "openness_score": 76.5
+      "openness_score": 61.4
     },
     {
       "assetType": 45,
       "slot": "Front",
       "price_floor": 55,
-      "chart_hits": 11,
-      "low_fav_breakouts": 3,
-      "min_favs_in_chart": 2802,
+      "chart_hits": 5,
+      "low_fav_breakouts": 0,
+      "min_favs_in_chart": 8775,
       "creator_diversity_pct": 100,
-      "openness_score": 61.5
+      "openness_score": 37.2
     },
     {
       "assetType": 43,
       "slot": "Neck",
       "price_floor": 55,
-      "chart_hits": 14,
-      "low_fav_breakouts": 4,
-      "min_favs_in_chart": 363,
-      "creator_diversity_pct": 93,
-      "openness_score": 73.1
+      "chart_hits": 2,
+      "low_fav_breakouts": 1,
+      "min_favs_in_chart": 3269,
+      "creator_diversity_pct": 100,
+      "openness_score": 67.2
     },
     {
       "assetType": 47,
       "slot": "Waist",
       "price_floor": 65,
-      "chart_hits": 5,
+      "chart_hits": 2,
       "low_fav_breakouts": 1,
-      "min_favs_in_chart": 2669,
+      "min_favs_in_chart": 2682,
       "creator_diversity_pct": 100,
-      "openness_score": 52.2
+      "openness_score": 65.0
     },
     {
       "assetType": 8,
       "slot": "Hat",
       "price_floor": 95,
-      "chart_hits": 93,
-      "low_fav_breakouts": 49,
-      "min_favs_in_chart": 23,
-      "creator_diversity_pct": 59,
+      "chart_hits": 41,
+      "low_fav_breakouts": 21,
+      "min_favs_in_chart": 501,
+      "creator_diversity_pct": 61,
       "openness_score": 100.0
     },
     {
       "assetType": 46,
       "slot": "Back",
       "price_floor": 140,
-      "chart_hits": 5,
-      "low_fav_breakouts": 2,
-      "min_favs_in_chart": 759,
-      "creator_diversity_pct": 60,
-      "openness_score": 49.0
+      "chart_hits": 2,
+      "low_fav_breakouts": 0,
+      "min_favs_in_chart": 31842,
+      "creator_diversity_pct": 100,
+      "openness_score": 35.0
     }
   ],
   "keyword_stats": [
     {
-      "keyword": "monarch",
-      "sample_count": 28,
-      "low_fav_count": 27,
-      "median_favs": 156,
-      "avg_favs": 822,
-      "top_example": "Black and Red Monarch Cape",
-      "top_example_favs": 402
-    },
-    {
-      "keyword": "desert",
+      "keyword": "frost",
       "sample_count": 30,
-      "low_fav_count": 25,
-      "median_favs": 484,
-      "avg_favs": 3644,
-      "top_example": "Desert Shemagh",
-      "top_example_favs": 23781
-    },
-    {
-      "keyword": "visor",
-      "sample_count": 30,
-      "low_fav_count": 25,
-      "median_favs": 921,
-      "avg_favs": 2312,
-      "top_example": "Cyclops 97 Ruby Quartz Visor (2/2)",
-      "top_example_favs": 1610
-    },
-    {
-      "keyword": "frozen",
-      "sample_count": 30,
-      "low_fav_count": 23,
-      "median_favs": 759,
-      "avg_favs": 3363,
-      "top_example": "Frozen Star Crown",
-      "top_example_favs": 1662
+      "low_fav_count": 26,
+      "median_favs": 222,
+      "avg_favs": 13597,
+      "top_example": "[UGC] Abyss Frost Horns",
+      "top_example_favs": 1377
     },
     {
       "keyword": "knight",
       "sample_count": 30,
       "low_fav_count": 21,
-      "median_favs": 1633,
-      "avg_favs": 10678,
+      "median_favs": 1634,
+      "avg_favs": 10682,
       "top_example": "Prestige King of the Knight",
-      "top_example_favs": 1331
-    },
-    {
-      "keyword": "blade",
-      "sample_count": 30,
-      "low_fav_count": 19,
-      "median_favs": 1412,
-      "avg_favs": 4130,
-      "top_example": "biplane / plane blade",
-      "top_example_favs": 1372
+      "top_example_favs": 1346
     },
     {
       "keyword": "helmet",
       "sample_count": 30,
       "low_fav_count": 16,
       "median_favs": 2707,
-      "avg_favs": 9597,
+      "avg_favs": 9609,
       "top_example": "born to feel helmet black",
-      "top_example_favs": 9007
-    },
-    {
-      "keyword": "sigil",
-      "sample_count": 30,
-      "low_fav_count": 16,
-      "median_favs": 2901,
-      "avg_favs": 21319,
-      "top_example": "Silver Star Iconic Sigil Crown",
-      "top_example_favs": 89571
-    },
-    {
-      "keyword": "cloak",
-      "sample_count": 30,
-      "low_fav_count": 15,
-      "median_favs": 3965,
-      "avg_favs": 14487,
-      "top_example": "Hero Cloak",
-      "top_example_favs": 1211
-    },
-    {
-      "keyword": "crown",
-      "sample_count": 30,
-      "low_fav_count": 14,
-      "median_favs": 4985,
-      "avg_favs": 43904,
-      "top_example": "Silver Star Iconic Sigil Crown",
-      "top_example_favs": 89571
-    },
-    {
-      "keyword": "tactical",
-      "sample_count": 30,
-      "low_fav_count": 13,
-      "median_favs": 3993,
-      "avg_favs": 7220,
-      "top_example": "Black Tactical Neck Gaiter Face Mask",
-      "top_example_favs": 6550
-    },
-    {
-      "keyword": "horns",
-      "sample_count": 30,
-      "low_fav_count": 13,
-      "median_favs": 4853,
-      "avg_favs": 16449,
-      "top_example": "[⏳] Black Steel Horns Of Conquest",
-      "top_example_favs": 78582
+      "top_example_favs": 9028
     },
     {
       "keyword": "aura",
       "sample_count": 30,
       "low_fav_count": 13,
-      "median_favs": 5013,
-      "avg_favs": 12678,
-      "top_example": "[Animated] Weirdcore Following Eyes Aura",
-      "top_example_favs": 5640
-    },
-    {
-      "keyword": "christmas",
-      "sample_count": 30,
-      "low_fav_count": 11,
-      "median_favs": 4101,
-      "avg_favs": 8987,
-      "top_example": "Christmas Hat Red Santa Holiday New Year Natal 🎅",
-      "top_example_favs": 25851
+      "median_favs": 5018,
+      "avg_favs": 12717,
+      "top_example": "Luffy Gear 5 Aura Haki",
+      "top_example_favs": 94485
     },
     {
       "keyword": "cursed",
       "sample_count": 30,
       "low_fav_count": 11,
-      "median_favs": 5087,
-      "avg_favs": 29824,
+      "median_favs": 5101,
+      "avg_favs": 29847,
       "top_example": "Cursed Flames",
-      "top_example_favs": 498303
+      "top_example_favs": 498482
     },
     {
       "keyword": "mask",
-      "sample_count": 29,
+      "sample_count": 30,
       "low_fav_count": 11,
-      "median_favs": 5554,
-      "avg_favs": 109884,
+      "median_favs": 5612,
+      "avg_favs": 106485,
       "top_example": "Black Tactical Neck Gaiter Face Mask",
-      "top_example_favs": 6550
-    },
-    {
-      "keyword": "goth",
-      "sample_count": 30,
-      "low_fav_count": 11,
-      "median_favs": 9407,
-      "avg_favs": 21474,
-      "top_example": "Black Goth Captain Hat",
-      "top_example_favs": 349594
-    },
-    {
-      "keyword": "wings",
-      "sample_count": 30,
-      "low_fav_count": 10,
-      "median_favs": 12691,
-      "avg_favs": 47566,
-      "top_example": "[ANIMATED] Devil & Angel Wings",
-      "top_example_favs": 89181
+      "top_example_favs": 6592
     },
     {
       "keyword": "chains",
       "sample_count": 30,
-      "low_fav_count": 7,
-      "median_favs": 10924,
-      "avg_favs": 12069,
+      "low_fav_count": 8,
+      "median_favs": 10697,
+      "avg_favs": 11405,
       "top_example": "[BEST] Cartoony GTA 6 Chain",
-      "top_example_favs": 582
+      "top_example_favs": 600
+    },
+    {
+      "keyword": "wings",
+      "sample_count": 30,
+      "low_fav_count": 8,
+      "median_favs": 12757,
+      "avg_favs": 47649,
+      "top_example": "[ANIMATED] Devil & Angel Wings",
+      "top_example_favs": 89370
     },
     {
       "keyword": "y2k",
-      "sample_count": 29,
+      "sample_count": 30,
       "low_fav_count": 4,
-      "median_favs": 14485,
-      "avg_favs": 31216,
+      "median_favs": 14525,
+      "avg_favs": 30412,
       "top_example": "Black Hanging Y2K Waist Suspender 1.0",
-      "top_example_favs": 2669
+      "top_example_favs": 2682
     }
   ],
   "hype_radar": [
@@ -434,98 +335,7 @@ window.__DWANCHI_TRENDS__ = {
       "name": "TEL0lV-Studios",
       "store_url": "https://www.roblox.com/communities/7995517/TEL0lV-Studios#!/store",
       "focus": "Superhero/Comic R6 Full Armor Suits (Primary Benchmark)",
-      "weekly_top": [
-        {
-          "id": 112568746414372,
-          "name": "Doom's DOOM Head",
-          "slot": "Hat",
-          "price": 90,
-          "favs": 197,
-          "copyright_clean_title": false,
-          "url": "https://www.roblox.com/catalog/112568746414372"
-        },
-        {
-          "id": 118138161538983,
-          "name": "Doom's DOOM Torso R6",
-          "slot": "Back",
-          "price": 140,
-          "favs": 85,
-          "copyright_clean_title": false,
-          "url": "https://www.roblox.com/catalog/118138161538983"
-        },
-        {
-          "id": 107571271938649,
-          "name": "Doom's DOOM God Head ALT",
-          "slot": "Hat",
-          "price": 90,
-          "favs": 139,
-          "copyright_clean_title": false,
-          "url": "https://www.roblox.com/catalog/107571271938649"
-        },
-        {
-          "id": 119785088897746,
-          "name": "Doom's DOOM Head ALT",
-          "slot": "Hat",
-          "price": 90,
-          "favs": 58,
-          "copyright_clean_title": false,
-          "url": "https://www.roblox.com/catalog/119785088897746"
-        },
-        {
-          "id": 95412696917792,
-          "name": "Doom's DOOM L Arm R6",
-          "slot": "Shoulder",
-          "price": 60,
-          "favs": 27,
-          "copyright_clean_title": false,
-          "url": "https://www.roblox.com/catalog/95412696917792"
-        },
-        {
-          "id": 112851078938572,
-          "name": "Noir's Coat",
-          "slot": "Back",
-          "price": 70,
-          "favs": 5885,
-          "copyright_clean_title": true,
-          "url": "https://www.roblox.com/catalog/112851078938572"
-        },
-        {
-          "id": 96266483364473,
-          "name": "Doom's DOOM R Arm R6",
-          "slot": "Shoulder",
-          "price": 60,
-          "favs": 21,
-          "copyright_clean_title": false,
-          "url": "https://www.roblox.com/catalog/96266483364473"
-        },
-        {
-          "id": 139235787911477,
-          "name": "Doom's DOOM God Torso R6",
-          "slot": "Back",
-          "price": 140,
-          "favs": 100,
-          "copyright_clean_title": false,
-          "url": "https://www.roblox.com/catalog/139235787911477"
-        },
-        {
-          "id": 76429277129293,
-          "name": "The Void's Thunderbolts Cape",
-          "slot": "Back",
-          "price": 140,
-          "favs": 4898,
-          "copyright_clean_title": false,
-          "url": "https://www.roblox.com/catalog/76429277129293"
-        },
-        {
-          "id": 109555910852017,
-          "name": "Barnes' Winter Tactical Mask",
-          "slot": "Face",
-          "price": 95,
-          "favs": 3148,
-          "copyright_clean_title": true,
-          "url": "https://www.roblox.com/catalog/109555910852017"
-        }
-      ],
+      "weekly_top": [],
       "newest_releases": [
         {
           "id": 104128995660228,
@@ -1075,48 +885,6 @@ window.__DWANCHI_TRENDS__ = {
   ],
   "items": [
     {
-      "id": 89340028874058,
-      "name": "Black and Red Monarch Cape",
-      "creator": "Brushwork",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 145,
-      "favs": 402,
-      "sources": [
-        "KW:monarch #1"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 1,
-      "breakout_score": 97.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/89340028874058"
-    },
-    {
-      "id": 93336757277774,
-      "name": "Blue Monarch Cape",
-      "creator": "Toebuu",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 169,
-      "sources": [
-        "KW:monarch #2"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 2,
-      "breakout_score": 96.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/93336757277774"
-    },
-    {
       "id": 109351405808922,
       "name": "[BEST] Cartoony GTA 6 Chain",
       "creator": "Phantom Evade's UGC",
@@ -1124,146 +892,62 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Neck",
       "floor": 55,
       "price": 55,
-      "favs": 582,
+      "favs": 600,
       "sources": [
-        "Week Best #64",
         "KW:chains #1"
       ],
       "keywords": [
         "chains"
       ],
       "best_rank": 1,
-      "breakout_score": 96.1,
+      "breakout_score": 96.0,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/109351405808922"
     },
     {
-      "id": 117456936401556,
-      "name": "Black and White Monarch Cape",
-      "creator": "Brushwork",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 145,
-      "favs": 107,
+      "id": 118137019036399,
+      "name": "Sweet Dripping Frosting Sprinkle Skirt",
+      "creator": "#bunie",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 60,
+      "favs": 289,
       "sources": [
-        "KW:monarch #4"
+        "KW:frost #3"
       ],
       "keywords": [
-        "monarch"
+        "frost"
       ],
-      "best_rank": 4,
-      "breakout_score": 93.3,
+      "best_rank": 3,
+      "breakout_score": 94.2,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/117456936401556"
+      "url": "https://www.roblox.com/catalog/118137019036399"
     },
     {
-      "id": 97606430674586,
-      "name": "Frozen Moon Sword",
-      "creator": "JuiceStudio",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 900000,
-      "favs": 759,
-      "sources": [
-        "Day Best #32",
-        "KW:frozen #2"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 2,
-      "breakout_score": 93.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/97606430674586"
-    },
-    {
-      "id": 98536113384212,
-      "name": "Dominus Frozen",
-      "creator": "LAST DROP UGC CY",
+      "id": 119071629833882,
+      "name": "Cartoony Rainbow Knight Helmet",
+      "creator": "Dodanuki UGC",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 168,
+      "favs": 186,
       "sources": [
-        "KW:frozen #4"
+        "KW:helmet #14",
+        "KW:knight #4"
       ],
       "keywords": [
-        "frozen"
+        "helmet",
+        "knight"
       ],
       "best_rank": 4,
-      "breakout_score": 92.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/98536113384212"
-    },
-    {
-      "id": 114528447334590,
-      "name": "Hero Cloak",
-      "creator": "Chads UGC",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 1211,
-      "sources": [
-        "KW:cloak #1"
-      ],
-      "keywords": [
-        "cloak"
-      ],
-      "best_rank": 1,
-      "breakout_score": 91.9,
+      "breakout_score": 92.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/114528447334590"
-    },
-    {
-      "id": 15634767073,
-      "name": "Christmas Cloak",
-      "creator": "DandanPH",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 988,
-      "sources": [
-        "KW:cloak #2"
-      ],
-      "keywords": [
-        "cloak"
-      ],
-      "best_rank": 2,
-      "breakout_score": 91.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/15634767073"
-    },
-    {
-      "id": 112728742870095,
-      "name": "Elliot's Pizza Worker Visor [FORSAKEN]",
-      "creator": "Russ UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 417,
-      "sources": [
-        "KW:visor #4"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 4,
-      "breakout_score": 91.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/112728742870095"
+      "url": "https://www.roblox.com/catalog/119071629833882"
     },
     {
       "id": 93660698325565,
@@ -1273,7 +957,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 1331,
+      "favs": 1346,
       "sources": [
         "KW:knight #1"
       ],
@@ -1281,7 +965,7 @@ window.__DWANCHI_TRENDS__ = {
         "knight"
       ],
       "best_rank": 1,
-      "breakout_score": 91.1,
+      "breakout_score": 91.0,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/93660698325565"
@@ -1308,285 +992,67 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/86111508842841"
     },
     {
-      "id": 119071629833882,
-      "name": "Cartoony Rainbow Knight Helmet",
-      "creator": "Dodanuki UGC",
+      "id": 128696352244852,
+      "name": "[UGC] Abyss Frost Horns",
+      "creator": "QuantumPhoenix Studio",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 181,
+      "favs": 1377,
       "sources": [
-        "KW:helmet #14",
-        "KW:knight #5"
+        "KW:frost #1"
       ],
       "keywords": [
-        "helmet",
-        "knight"
-      ],
-      "best_rank": 5,
-      "breakout_score": 90.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/119071629833882"
-    },
-    {
-      "id": 114108010619426,
-      "name": "biplane / plane blade",
-      "creator": "Alphh Store",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 75,
-      "favs": 1372,
-      "sources": [
-        "KW:blade #1"
-      ],
-      "keywords": [
-        "blade"
+        "frost"
       ],
       "best_rank": 1,
-      "breakout_score": 90.9,
+      "breakout_score": 90.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/114108010619426"
+      "url": "https://www.roblox.com/catalog/128696352244852"
     },
     {
-      "id": 73928544813597,
-      "name": "Frozen Antlers",
-      "creator": "Classic Limiteds",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 318,
-      "sources": [
-        "KW:frozen #5"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 5,
-      "breakout_score": 90.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/73928544813597"
-    },
-    {
-      "id": 95088476900921,
-      "name": "Ice Frozen Shiny Antlers",
-      "creator": "Epic's UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 935,
-      "sources": [
-        "KW:frozen #3"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 3,
-      "breakout_score": 90.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/95088476900921"
-    },
-    {
-      "id": 115385319605504,
-      "name": "SWAT Tactical Vest Military Army Desert Camo",
-      "creator": "Vorsmere",
+      "id": 126662422597028,
+      "name": "Sweet Dripping Frosting Sprinkle Top",
+      "creator": "#bunie",
       "assetType": 45,
       "slot": "Front",
       "floor": 55,
       "price": 55,
-      "favs": 44,
+      "favs": 1256,
       "sources": [
-        "KW:desert #6"
+        "KW:frost #2"
       ],
       "keywords": [
-        "desert"
-      ],
-      "best_rank": 6,
-      "breakout_score": 89.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/115385319605504"
-    },
-    {
-      "id": 131084572003849,
-      "name": "Cyclops 97 Ruby Quartz Visor (2/2)",
-      "creator": "LazyMood",
-      "assetType": 42,
-      "slot": "Face",
-      "floor": 95,
-      "price": 95,
-      "favs": 1610,
-      "sources": [
-        "KW:visor #1"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 1,
-      "breakout_score": 89.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/131084572003849"
-    },
-    {
-      "id": 16589463077,
-      "name": "Dark Hell Bringer Visor",
-      "creator": "Dev_R0VER",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 490,
-      "sources": [
-        "KW:visor #5"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 5,
-      "breakout_score": 89.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/16589463077"
-    },
-    {
-      "id": 79586674805678,
-      "name": "Frozen Star Crown",
-      "creator": "JuiceStudio",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 600000,
-      "favs": 1662,
-      "sources": [
-        "Day Best #6",
-        "Week Best #29",
-        "KW:crown #2",
-        "KW:frozen #1"
-      ],
-      "keywords": [
-        "crown",
-        "frozen"
-      ],
-      "best_rank": 1,
-      "breakout_score": 88.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/79586674805678"
-    },
-    {
-      "id": 119006727673909,
-      "name": "Purple Monarch Cape",
-      "creator": "Brushwork",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 145,
-      "favs": 224,
-      "sources": [
-        "KW:monarch #6"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 6,
-      "breakout_score": 88.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/119006727673909"
-    },
-    {
-      "id": 115863516867995,
-      "name": "Black Tactical Ski Mask",
-      "creator": "777〤",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 555,
-      "sources": [
-        "KW:mask #18",
-        "KW:tactical #5"
-      ],
-      "keywords": [
-        "mask",
-        "tactical"
-      ],
-      "best_rank": 5,
-      "breakout_score": 88.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/115863516867995"
-    },
-    {
-      "id": 16358179083,
-      "name": "Sung Monarch Coat",
-      "creator": "CoffeGod UGC",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 1186,
-      "sources": [
-        "KW:monarch #3"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 3,
-      "breakout_score": 88.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/16358179083"
-    },
-    {
-      "id": 103679582134694,
-      "name": "German Military Visor Cap Devil's Black",
-      "creator": "ATP JazzzC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 115,
-      "favs": 1520,
-      "sources": [
-        "KW:visor #2"
-      ],
-      "keywords": [
-        "visor"
+        "frost"
       ],
       "best_rank": 2,
-      "breakout_score": 88.1,
+      "breakout_score": 89.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/103679582134694"
+      "url": "https://www.roblox.com/catalog/126662422597028"
     },
     {
-      "id": 97230203623784,
-      "name": "🦋 Monarch Butterflies - Torso [1.0 Girl]",
-      "creator": "Chaotiq",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 16,
+      "id": 70910499853817,
+      "name": "Red frosting icing gingerbread cookies hairclips",
+      "creator": "『venas』",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 243,
       "sources": [
-        "KW:monarch #7"
+        "KW:frost #6"
       ],
       "keywords": [
-        "monarch"
+        "frost"
       ],
-      "best_rank": 7,
-      "breakout_score": 87.9,
+      "best_rank": 6,
+      "breakout_score": 88.5,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/97230203623784"
+      "url": "https://www.roblox.com/catalog/70910499853817"
     },
     {
       "id": 90126040646539,
@@ -1596,7 +1062,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 1273,
+      "favs": 1280,
       "sources": [
         "KW:helmet #3"
       ],
@@ -1604,7 +1070,7 @@ window.__DWANCHI_TRENDS__ = {
         "helmet"
       ],
       "best_rank": 3,
-      "breakout_score": 87.9,
+      "breakout_score": 87.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/90126040646539"
@@ -1617,276 +1083,164 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Shoulder",
       "floor": 55,
       "price": 55,
-      "favs": 1284,
+      "favs": 1297,
       "sources": [
-        "KW:aura #3",
-        "KW:crown #8"
+        "KW:aura #3"
       ],
       "keywords": [
-        "aura",
-        "crown"
+        "aura"
       ],
       "best_rank": 3,
-      "breakout_score": 87.8,
+      "breakout_score": 87.7,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/77762950612663"
     },
     {
-      "id": 83264733441425,
-      "name": "Betrayed 1x1x1x1 Cloak | Forsaken",
-      "creator": "Vorynix",
+      "id": 78209757997509,
+      "name": "Frosting Piping Bag Front Bow",
+      "creator": "yofus world",
       "assetType": 45,
       "slot": "Front",
       "floor": 55,
       "price": 55,
-      "favs": 1113,
+      "favs": 71,
       "sources": [
-        "KW:cloak #4"
+        "KW:frost #8"
       ],
       "keywords": [
-        "cloak"
+        "frost"
       ],
-      "best_rank": 4,
-      "breakout_score": 87.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/83264733441425"
-    },
-    {
-      "id": 136632591232416,
-      "name": "Animated Cyber Visor",
-      "creator": "Move Bricks Studio",
-      "assetType": 42,
-      "slot": "Face",
-      "floor": 95,
-      "price": 105,
-      "favs": 188,
-      "sources": [
-        "KW:visor #7"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 7,
-      "breakout_score": 86.9,
+      "best_rank": 8,
+      "breakout_score": 85.6,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/136632591232416"
+      "url": "https://www.roblox.com/catalog/78209757997509"
     },
     {
-      "id": 71430820501944,
-      "name": "Yastrub Tactical Neck Warmer / Gaiter, Desert Tan",
-      "creator": "Yastrub Systems",
-      "assetType": 42,
-      "slot": "Face",
-      "floor": 95,
-      "price": 95,
-      "favs": 1214,
-      "sources": [
-        "KW:desert #4"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 4,
-      "breakout_score": 86.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/71430820501944"
-    },
-    {
-      "id": 79051349287789,
-      "name": "Fallen Star Crown",
-      "creator": "JuiceStudio",
+      "id": 91027986445970,
+      "name": "Frost Legionary Overlord Helmet",
+      "creator": "Empyror",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
-      "price": 800000,
-      "favs": 1255,
+      "price": 500,
+      "favs": 632,
       "sources": [
-        "Day Best #4",
-        "Day Rising #55",
-        "KW:crown #9"
+        "KW:frost #7"
       ],
       "keywords": [
-        "crown"
+        "frost"
       ],
+      "best_rank": 7,
+      "breakout_score": 84.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/91027986445970"
+    },
+    {
+      "id": 67201186,
+      "name": "Holiday Starlights Cap",
+      "creator": "Roblox",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 1500,
+      "favs": 1746,
+      "sources": [
+        "Day Best #4"
+      ],
+      "keywords": [],
       "best_rank": 4,
-      "breakout_score": 86.1,
+      "breakout_score": 83.1,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/79051349287789"
+      "url": "https://www.roblox.com/catalog/67201186"
     },
     {
-      "id": 117735535512623,
-      "name": "White Monarch Cape",
-      "creator": "Toebuu",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 29,
+      "id": 79854683596267,
+      "name": "⭐️ Glowing Knight helmet Black Gold",
+      "creator": "Exylia",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 90,
+      "favs": 926,
       "sources": [
-        "KW:monarch #8"
+        "KW:helmet #22",
+        "KW:knight #7"
       ],
       "keywords": [
-        "monarch"
+        "helmet",
+        "knight"
       ],
-      "best_rank": 8,
-      "breakout_score": 85.8,
+      "best_rank": 7,
+      "breakout_score": 82.6,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/117735535512623"
+      "url": "https://www.roblox.com/catalog/79854683596267"
     },
     {
-      "id": 97751191098023,
-      "name": "Black Goth Grunge White Skull Chained Rope Belt",
-      "creator": "holysoul",
+      "id": 121331529164193,
+      "name": "Mittens Head Meme",
+      "creator": "†Sacrifice",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 90,
+      "favs": 1014,
+      "sources": [
+        "Day Rising #7"
+      ],
+      "keywords": [],
+      "best_rank": 7,
+      "breakout_score": 82.1,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/121331529164193"
+    },
+    {
+      "id": 90151514169216,
+      "name": "Black Hanging Y2K Waist Suspender 1.0",
+      "creator": "CSTAR!",
       "assetType": 47,
       "slot": "Waist",
       "floor": 65,
       "price": 65,
-      "favs": 1954,
+      "favs": 2682,
       "sources": [
-        "KW:chains #6",
-        "KW:goth #2"
+        "Week Best #24",
+        "KW:y2k #1"
       ],
       "keywords": [
-        "chains",
-        "goth"
+        "y2k"
       ],
-      "best_rank": 2,
-      "breakout_score": 85.2,
+      "best_rank": 1,
+      "breakout_score": 82.1,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/97751191098023"
+      "url": "https://www.roblox.com/catalog/90151514169216"
     },
     {
-      "id": 112702068042548,
-      "name": "Kawaii Cute Cozy Winter Christmas Cloak in white",
-      "creator": "yurumi",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 255,
-      "sources": [
-        "KW:cloak #8"
-      ],
-      "keywords": [
-        "cloak"
-      ],
-      "best_rank": 8,
-      "breakout_score": 84.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/112702068042548"
-    },
-    {
-      "id": 103573623089138,
-      "name": "Cyber Future Visor Neon EDM",
-      "creator": "gearspec",
-      "assetType": 42,
-      "slot": "Face",
-      "floor": 95,
-      "price": 95,
-      "favs": 440,
-      "sources": [
-        "KW:visor #8"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 8,
-      "breakout_score": 83.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/103573623089138"
-    },
-    {
-      "id": 89639170668012,
-      "name": "Miami Vice Palms Football Helmet Visor",
-      "creator": "Sovereign Sportswear",
-      "assetType": 42,
-      "slot": "Face",
-      "floor": 95,
-      "price": 95,
-      "favs": 119,
-      "sources": [
-        "KW:visor #9"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 9,
-      "breakout_score": 83.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/89639170668012"
-    },
-    {
-      "id": 91120852680986,
-      "name": "Beast Monarch Left Glove",
-      "creator": "Yōma 妖魔",
+      "id": 130292586932220,
+      "name": "Christmas Gingerbread Aura",
+      "creator": "avaeta's ugc",
       "assetType": 44,
       "slot": "Shoulder",
       "floor": 55,
-      "price": 75,
-      "favs": 132,
+      "price": 55,
+      "favs": 1115,
       "sources": [
-        "KW:monarch #9"
+        "KW:aura #7"
       ],
       "keywords": [
-        "monarch"
+        "aura"
       ],
-      "best_rank": 9,
-      "breakout_score": 83.3,
+      "best_rank": 7,
+      "breakout_score": 81.5,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/91120852680986"
-    },
-    {
-      "id": 107516800701648,
-      "name": "Warning Caution Sign Visor & Bow",
-      "creator": "SeonyeoHouse",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1999,
-      "sources": [
-        "KW:visor #3"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 3,
-      "breakout_score": 83.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/107516800701648"
-    },
-    {
-      "id": 105908224096928,
-      "name": "White Chrome Sigil Horns Gothic Alt Dark",
-      "creator": "Dark Sigil Avatar Outfits Creator Store",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 159,
-      "sources": [
-        "KW:sigil #9"
-      ],
-      "keywords": [
-        "sigil"
-      ],
-      "best_rank": 9,
-      "breakout_score": 83.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/105908224096928"
+      "url": "https://www.roblox.com/catalog/130292586932220"
     },
     {
       "id": 102176906946202,
@@ -1898,291 +1252,16 @@ window.__DWANCHI_TRENDS__ = {
       "price": 95,
       "favs": 163,
       "sources": [
-        "KW:wings #9"
+        "KW:wings #10"
       ],
       "keywords": [
         "wings"
       ],
-      "best_rank": 9,
-      "breakout_score": 83.1,
+      "best_rank": 10,
+      "breakout_score": 81.1,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/102176906946202"
-    },
-    {
-      "id": 126232782437131,
-      "name": "Black Sigil Winter Jacket Vest",
-      "creator": "lawofattraction",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 2044,
-      "sources": [
-        "KW:sigil #3"
-      ],
-      "keywords": [
-        "sigil"
-      ],
-      "best_rank": 3,
-      "breakout_score": 82.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/126232782437131"
-    },
-    {
-      "id": 77917933662688,
-      "name": "Realistic Tactical Ops Vest Black Camo Military",
-      "creator": "aftertone",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 892,
-      "sources": [
-        "KW:tactical #7"
-      ],
-      "keywords": [
-        "tactical"
-      ],
-      "best_rank": 7,
-      "breakout_score": 82.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/77917933662688"
-    },
-    {
-      "id": 136471662281626,
-      "name": "♾️ Black and gold noble monarch left shoulder",
-      "creator": "Blue infinity studios",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 75,
-      "favs": 1503,
-      "sources": [
-        "KW:monarch #5"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 5,
-      "breakout_score": 82.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/136471662281626"
-    },
-    {
-      "id": 18489435741,
-      "name": "Red Star Iconic Sigil Crown",
-      "creator": "Khoi UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1275,
-      "sources": [
-        "KW:sigil #6"
-      ],
-      "keywords": [
-        "sigil"
-      ],
-      "best_rank": 6,
-      "breakout_score": 82.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/18489435741"
-    },
-    {
-      "id": 90151514169216,
-      "name": "Black Hanging Y2K Waist Suspender 1.0",
-      "creator": "CSTAR!",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 2669,
-      "sources": [
-        "Day Best #65",
-        "Week Best #25",
-        "KW:y2k #1"
-      ],
-      "keywords": [
-        "y2k"
-      ],
-      "best_rank": 1,
-      "breakout_score": 82.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/90151514169216"
-    },
-    {
-      "id": 136616379780885,
-      "name": "Clash Royale Miner",
-      "creator": "†Sacrifice",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 90,
-      "favs": 999,
-      "sources": [
-        "Day Rising #7"
-      ],
-      "keywords": [],
-      "best_rank": 7,
-      "breakout_score": 82.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/136616379780885"
-    },
-    {
-      "id": 105142244817761,
-      "name": "Cartoony Black&White Hood Aura Dragon Wings Combo",
-      "creator": "Dodanuki UGC",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 95,
-      "favs": 33,
-      "sources": [
-        "KW:aura #10",
-        "KW:wings #23"
-      ],
-      "keywords": [
-        "aura",
-        "wings"
-      ],
-      "best_rank": 10,
-      "breakout_score": 81.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/105142244817761"
-    },
-    {
-      "id": 101522484107495,
-      "name": "Desert Tactical Belt Kit Military Drop Leg Holster",
-      "creator": "Coast UGC",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 44,
-      "sources": [
-        "KW:desert #10"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 10,
-      "breakout_score": 81.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/101522484107495"
-    },
-    {
-      "id": 75876425738510,
-      "name": "Yastrub Tactical Balaclava Ski Mask, Desert Tan",
-      "creator": "Yastrub Systems",
-      "assetType": 42,
-      "slot": "Face",
-      "floor": 95,
-      "price": 95,
-      "favs": 395,
-      "sources": [
-        "KW:desert #9"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 9,
-      "breakout_score": 81.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/75876425738510"
-    },
-    {
-      "id": 130292586932220,
-      "name": "Christmas Gingerbread Aura",
-      "creator": "avaeta's ugc",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 1098,
-      "sources": [
-        "KW:aura #7"
-      ],
-      "keywords": [
-        "aura"
-      ],
-      "best_rank": 7,
-      "breakout_score": 81.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/130292586932220"
-    },
-    {
-      "id": 92903118011660,
-      "name": "❄️ Olaf Snowman Rocks Frozen 3",
-      "creator": "TV and Movie Apparel",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 65,
-      "favs": 93,
-      "sources": [
-        "KW:frozen #10"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 10,
-      "breakout_score": 81.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/92903118011660"
-    },
-    {
-      "id": 134354254758692,
-      "name": "Kars Left Blade (R6)",
-      "creator": "VERSANI 地下",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 60,
-      "favs": 788,
-      "sources": [
-        "KW:blade #8"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 8,
-      "breakout_score": 81.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/134354254758692"
-    },
-    {
-      "id": 109629720944366,
-      "name": "Desert Military Helmet",
-      "creator": "Fine Ill Do It Myself lol",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1756,
-      "sources": [
-        "KW:desert #5"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 5,
-      "breakout_score": 81.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/109629720944366"
     },
     {
       "id": 109013223175977,
@@ -2192,7 +1271,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Waist",
       "floor": 65,
       "price": 65,
-      "favs": 1505,
+      "favs": 1513,
       "sources": [
         "KW:knight #6"
       ],
@@ -2200,95 +1279,10 @@ window.__DWANCHI_TRENDS__ = {
         "knight"
       ],
       "best_rank": 6,
-      "breakout_score": 81.0,
+      "breakout_score": 80.9,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/109013223175977"
-    },
-    {
-      "id": 79854683596267,
-      "name": "⭐️ Glowing Knight helmet Black Gold",
-      "creator": "Exylia",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 90,
-      "favs": 922,
-      "sources": [
-        "KW:helmet #22",
-        "KW:knight #8"
-      ],
-      "keywords": [
-        "helmet",
-        "knight"
-      ],
-      "best_rank": 8,
-      "breakout_score": 80.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/79854683596267"
-    },
-    {
-      "id": 105598737011461,
-      "name": "Mortis Brawl Stars",
-      "creator": "†Sacrifice",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 90,
-      "favs": 962,
-      "sources": [
-        "Day Rising #8"
-      ],
-      "keywords": [],
-      "best_rank": 8,
-      "breakout_score": 80.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/105598737011461"
-    },
-    {
-      "id": 102406711512569,
-      "name": "Ski Mask",
-      "creator": "Valeag",
-      "assetType": 42,
-      "slot": "Face",
-      "floor": 95,
-      "price": 95,
-      "favs": 1871,
-      "sources": [
-        "KW:mask #5"
-      ],
-      "keywords": [
-        "mask"
-      ],
-      "best_rank": 5,
-      "breakout_score": 80.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/102406711512569"
-    },
-    {
-      "id": 17514082488,
-      "name": "✅ Horns",
-      "creator": "Glowz UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 2674,
-      "sources": [
-        "Week Best #68",
-        "KW:horns #2"
-      ],
-      "keywords": [
-        "horns"
-      ],
-      "best_rank": 2,
-      "breakout_score": 80.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/17514082488"
     },
     {
       "id": 90622524313476,
@@ -2298,7 +1292,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Shoulder",
       "floor": 55,
       "price": 55,
-      "favs": 2676,
+      "favs": 2684,
       "sources": [
         "KW:knight #2"
       ],
@@ -2312,132 +1306,170 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/90622524313476"
     },
     {
-      "id": 90130309601961,
-      "name": "[Murder drones] N cute X visor face",
-      "creator": "2X UGC",
-      "assetType": 42,
-      "slot": "Face",
+      "id": 136616379780885,
+      "name": "Clash Royale Miner",
+      "creator": "†Sacrifice",
+      "assetType": 8,
+      "slot": "Hat",
       "floor": 95,
       "price": 90,
-      "favs": 320,
+      "favs": 999,
       "sources": [
-        "KW:visor #10"
+        "Day Rising #8"
       ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 10,
+      "keywords": [],
+      "best_rank": 8,
       "breakout_score": 80.3,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/90130309601961"
+      "url": "https://www.roblox.com/catalog/136616379780885"
     },
     {
-      "id": 136803540672956,
-      "name": "Kars Right Blade (R6)",
-      "creator": "VERSANI 地下",
+      "id": 101485179281718,
+      "name": "Winter Frost Top Hat of Gift Cards Past ADD-ON",
+      "creator": "VOLC UGC",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 19,
+      "sources": [
+        "KW:frost #11"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 11,
+      "breakout_score": 79.9,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/101485179281718"
+    },
+    {
+      "id": 105142244817761,
+      "name": "Cartoony Black&White Hood Aura Dragon Wings Combo",
+      "creator": "Dodanuki UGC",
       "assetType": 44,
       "slot": "Shoulder",
       "floor": 55,
-      "price": 60,
-      "favs": 739,
-      "sources": [
-        "KW:blade #9"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 9,
-      "breakout_score": 79.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/136803540672956"
-    },
-    {
-      "id": 12348977482,
-      "name": "Desert Camo Falcon 5 Backpack",
-      "creator": "Foxtrot Arms",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 2767,
-      "sources": [
-        "KW:desert #2"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 2,
-      "breakout_score": 79.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/12348977482"
-    },
-    {
-      "id": 77916990743574,
-      "name": "Christmas",
-      "creator": "JON. XMAS",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
       "price": 95,
-      "favs": 1095,
+      "favs": 33,
       "sources": [
-        "Day Best #15",
-        "Week Best #14",
-        "KW:christmas #8"
+        "KW:aura #11",
+        "KW:wings #23"
       ],
       "keywords": [
-        "christmas"
-      ],
-      "best_rank": 8,
-      "breakout_score": 79.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/77916990743574"
-    },
-    {
-      "id": 138196679190939,
-      "name": "゙゙゙゙ Domino Crown ゙",
-      "creator": "゙゙゙゙Rob꠰ox ゚゙゙",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 676767676,
-      "favs": 446,
-      "sources": [
-        "KW:crown #10"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 10,
-      "breakout_score": 79.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/138196679190939"
-    },
-    {
-      "id": 72377850525871,
-      "name": "Monarch Butterfly Hairpiece",
-      "creator": "Supreme",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 133,
-      "sources": [
-        "KW:monarch #11"
-      ],
-      "keywords": [
-        "monarch"
+        "aura",
+        "wings"
       ],
       "best_rank": 11,
-      "breakout_score": 79.3,
+      "breakout_score": 79.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/72377850525871"
+      "url": "https://www.roblox.com/catalog/105142244817761"
+    },
+    {
+      "id": 80817987355294,
+      "name": "Crimson Wrath Aura | Cursed Demon Eyes",
+      "creator": "Metsueien",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 55,
+      "favs": 178,
+      "sources": [
+        "KW:cursed #11"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 11,
+      "breakout_score": 79.1,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/80817987355294"
+    },
+    {
+      "id": 102406711512569,
+      "name": "Ski Mask",
+      "creator": "Valeag",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 95,
+      "favs": 1891,
+      "sources": [
+        "KW:mask #6"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 6,
+      "breakout_score": 78.7,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/102406711512569"
+    },
+    {
+      "id": 93805145396613,
+      "name": "GothamChess (Levy)",
+      "creator": "†Sacrifice",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 90,
+      "favs": 990,
+      "sources": [
+        "Day Rising #9"
+      ],
+      "keywords": [],
+      "best_rank": 9,
+      "breakout_score": 78.5,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/93805145396613"
+    },
+    {
+      "id": 97751191098023,
+      "name": "Black Goth Grunge White Skull Chained Rope Belt",
+      "creator": "holysoul",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 65,
+      "favs": 2035,
+      "sources": [
+        "KW:chains #6"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 6,
+      "breakout_score": 77.8,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/97751191098023"
+    },
+    {
+      "id": 76951681135758,
+      "name": "Pink frosting icing gingerbread cookies hairclips",
+      "creator": "『venas』",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 140,
+      "sources": [
+        "KW:frost #12"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 12,
+      "breakout_score": 77.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/76951681135758"
     },
     {
       "id": 106866651337202,
@@ -2447,39 +1479,39 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Neck",
       "floor": 55,
       "price": 55,
-      "favs": 146,
+      "favs": 159,
       "sources": [
-        "KW:chains #11"
+        "KW:chains #12"
       ],
       "keywords": [
         "chains"
       ],
-      "best_rank": 11,
-      "breakout_score": 79.2,
+      "best_rank": 12,
+      "breakout_score": 77.2,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/106866651337202"
     },
     {
-      "id": 133031115306837,
-      "name": "Oracle Ethereal Gaian Cloak Cape | Black Silver",
-      "creator": "G A i A",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 1531,
+      "id": 84166330833493,
+      "name": "creepy cursed bunny weird scary horror halloween",
+      "creator": "lostmedia",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 2950,
       "sources": [
-        "KW:cloak #7"
+        "KW:cursed #3"
       ],
       "keywords": [
-        "cloak"
+        "cursed"
       ],
-      "best_rank": 7,
-      "breakout_score": 79.0,
+      "best_rank": 3,
+      "breakout_score": 77.1,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/133031115306837"
+      "url": "https://www.roblox.com/catalog/84166330833493"
     },
     {
       "id": 74208372989264,
@@ -2491,222 +1523,14 @@ window.__DWANCHI_TRENDS__ = {
       "price": 95,
       "favs": 933,
       "sources": [
-        "Day Rising #9"
+        "Day Rising #10"
       ],
       "keywords": [],
-      "best_rank": 9,
-      "breakout_score": 78.8,
+      "best_rank": 10,
+      "breakout_score": 76.9,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/74208372989264"
-    },
-    {
-      "id": 138542382349571,
-      "name": ",, 🖤. black gothic bat beret with horns",
-      "creator": "sry",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1386,
-      "sources": [
-        "KW:horns #8"
-      ],
-      "keywords": [
-        "horns"
-      ],
-      "best_rank": 8,
-      "breakout_score": 78.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/138542382349571"
-    },
-    {
-      "id": 74281548164754,
-      "name": "White Chrome Tribal Wings Sigil Gothic Alt",
-      "creator": "Dark Sigil Avatar Outfits Creator Store",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 145,
-      "favs": 447,
-      "sources": [
-        "KW:sigil #11"
-      ],
-      "keywords": [
-        "sigil"
-      ],
-      "best_rank": 11,
-      "breakout_score": 77.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/74281548164754"
-    },
-    {
-      "id": 98817759044350,
-      "name": "Christmas Fluffy 2000s Santa Hat in Red",
-      "creator": "avenori",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 2636,
-      "sources": [
-        "Day Rising #4"
-      ],
-      "keywords": [],
-      "best_rank": 4,
-      "breakout_score": 77.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/98817759044350"
-    },
-    {
-      "id": 128773725449443,
-      "name": "Simple Black Horns Add-on (Fiery, Frozen, Poison)",
-      "creator": "miffy.",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 479,
-      "sources": [
-        "KW:frozen #11"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 11,
-      "breakout_score": 77.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/128773725449443"
-    },
-    {
-      "id": 113969746898261,
-      "name": "Azure's Cloak (ALT)",
-      "creator": "Baking Meshes",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 140,
-      "favs": 838,
-      "sources": [
-        "KW:cloak #10"
-      ],
-      "keywords": [
-        "cloak"
-      ],
-      "best_rank": 10,
-      "breakout_score": 77.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/113969746898261"
-    },
-    {
-      "id": 102661884180272,
-      "name": "Red Cursed Pentagram Chain 1.0",
-      "creator": "opponent",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 55,
-      "favs": 504,
-      "sources": [
-        "KW:cursed #11"
-      ],
-      "keywords": [
-        "cursed"
-      ],
-      "best_rank": 11,
-      "breakout_score": 77.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/102661884180272"
-    },
-    {
-      "id": 84166330833493,
-      "name": "creepy cursed bunny weird scary horror halloween",
-      "creator": "lostmedia",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 2916,
-      "sources": [
-        "KW:cursed #3"
-      ],
-      "keywords": [
-        "cursed"
-      ],
-      "best_rank": 3,
-      "breakout_score": 77.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/84166330833493"
-    },
-    {
-      "id": 80817987355294,
-      "name": "Crimson Wrath Aura | Cursed Demon Eyes",
-      "creator": "Metsueien",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 177,
-      "sources": [
-        "KW:cursed #12"
-      ],
-      "keywords": [
-        "cursed"
-      ],
-      "best_rank": 12,
-      "breakout_score": 77.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/80817987355294"
-    },
-    {
-      "id": 70644709341945,
-      "name": "Yastrub Tactical A-Core AMP Headset, Desert Tan",
-      "creator": "Yastrub Systems",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 182,
-      "sources": [
-        "KW:desert #12"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 12,
-      "breakout_score": 77.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/70644709341945"
-    },
-    {
-      "id": 81735317813500,
-      "name": "biplane / plane blade",
-      "creator": "Hollow Co.",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 259,
-      "sources": [
-        "KW:blade #12"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 12,
-      "breakout_score": 76.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/81735317813500"
     },
     {
       "id": 85582110709223,
@@ -2716,7 +1540,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 1319,
+      "favs": 1341,
       "sources": [
         "KW:mask #9"
       ],
@@ -2724,50 +1548,10 @@ window.__DWANCHI_TRENDS__ = {
         "mask"
       ],
       "best_rank": 9,
-      "breakout_score": 76.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/85582110709223"
-    },
-    {
-      "id": 109459056031451,
-      "name": "Frozen Ice Face",
-      "creator": "Project Blackwing",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1962,
-      "sources": [
-        "KW:frozen #7"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 7,
       "breakout_score": 76.5,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/109459056031451"
-    },
-    {
-      "id": 112082442511349,
-      "name": "Midnight Black and Blue Diamond Star Silver Valk",
-      "creator": "Veynor Studio",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 711,
-      "sources": [
-        "Day Rising #11"
-      ],
-      "keywords": [],
-      "best_rank": 11,
-      "breakout_score": 76.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/112082442511349"
+      "url": "https://www.roblox.com/catalog/85582110709223"
     },
     {
       "id": 111403552398887,
@@ -2777,7 +1561,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Waist",
       "floor": 65,
       "price": 65,
-      "favs": 402,
+      "favs": 405,
       "sources": [
         "KW:knight #12"
       ],
@@ -2791,69 +1575,44 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/111403552398887"
     },
     {
-      "id": 105211886310674,
-      "name": "Emerald of Domino Crown",
-      "creator": "ScriptingZek",
+      "id": 98817759044350,
+      "name": "Christmas Fluffy 2000s Santa Hat in Red",
+      "creator": "avenori",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
-      "price": 878878878,
-      "favs": 837,
+      "price": 95,
+      "favs": 2636,
       "sources": [
-        "KW:crown #11"
+        "Day Rising #5"
       ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 11,
-      "breakout_score": 75.5,
+      "keywords": [],
+      "best_rank": 5,
+      "breakout_score": 75.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/105211886310674"
+      "url": "https://www.roblox.com/catalog/98817759044350"
     },
     {
-      "id": 105741656781433,
-      "name": "Pink Love Aura Cupid Wings",
-      "creator": "Impulse UGC",
-      "assetType": 44,
-      "slot": "Shoulder",
+      "id": 102661884180272,
+      "name": "Red Cursed Pentagram Chain 1.0",
+      "creator": "opponent",
+      "assetType": 43,
+      "slot": "Neck",
       "floor": 55,
       "price": 55,
-      "favs": 2427,
+      "favs": 507,
       "sources": [
-        "KW:aura #6",
-        "KW:wings #10"
+        "KW:cursed #12"
       ],
       "keywords": [
-        "aura",
-        "wings"
+        "cursed"
       ],
-      "best_rank": 6,
+      "best_rank": 12,
       "breakout_score": 75.4,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/105741656781433"
-    },
-    {
-      "id": 123312205829399,
-      "name": "♾️ Black and gold noble monarch coat",
-      "creator": "Blue infinity studios",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 85,
-      "favs": 516,
-      "sources": [
-        "KW:monarch #12"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 12,
-      "breakout_score": 75.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/123312205829399"
+      "url": "https://www.roblox.com/catalog/102661884180272"
     },
     {
       "id": 117120174438017,
@@ -2863,7 +1622,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Face",
       "floor": 95,
       "price": 90,
-      "favs": 1589,
+      "favs": 1595,
       "sources": [
         "KW:cursed #9"
       ],
@@ -2877,27 +1636,6 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/117120174438017"
     },
     {
-      "id": 124557863517110,
-      "name": "Desert Tactical Shemagh Scarf",
-      "creator": "tappyslap",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 55,
-      "favs": 193,
-      "sources": [
-        "KW:desert #13"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 13,
-      "breakout_score": 75.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/124557863517110"
-    },
-    {
       "id": 115201730508308,
       "name": "Knight",
       "creator": "Dodanuki UGC",
@@ -2905,7 +1643,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 1614,
+      "favs": 1622,
       "sources": [
         "KW:knight #9"
       ],
@@ -2913,7 +1651,7 @@ window.__DWANCHI_TRENDS__ = {
         "knight"
       ],
       "best_rank": 9,
-      "breakout_score": 75.0,
+      "breakout_score": 74.9,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/115201730508308"
@@ -2926,7 +1664,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 1922,
+      "favs": 1949,
       "sources": [
         "KW:mask #8"
       ],
@@ -2934,285 +1672,75 @@ window.__DWANCHI_TRENDS__ = {
         "mask"
       ],
       "best_rank": 8,
-      "breakout_score": 75.0,
+      "breakout_score": 74.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/119446980245960"
     },
     {
-      "id": 18489467659,
-      "name": "Black Star Iconic Sigil Crown",
-      "creator": "Khoi UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 2788,
-      "sources": [
-        "KW:sigil #5"
-      ],
-      "keywords": [
-        "sigil"
-      ],
-      "best_rank": 5,
-      "breakout_score": 74.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/18489467659"
-    },
-    {
-      "id": 107497102988622,
-      "name": "Cartoony Horns and Halo White",
-      "creator": "Cartoony Ugcs!",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1348,
-      "sources": [
-        "KW:horns #10"
-      ],
-      "keywords": [
-        "horns"
-      ],
-      "best_rank": 10,
-      "breakout_score": 74.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/107497102988622"
-    },
-    {
-      "id": 74056141809052,
-      "name": "Cyber Future Visor Red",
-      "creator": "gearspec",
-      "assetType": 42,
-      "slot": "Face",
-      "floor": 95,
-      "price": 95,
-      "favs": 370,
-      "sources": [
-        "KW:visor #13"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 13,
-      "breakout_score": 74.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/74056141809052"
-    },
-    {
-      "id": 135767906768153,
-      "name": "y2k chrome glasses",
-      "creator": "Driftline Collectives",
-      "assetType": 42,
-      "slot": "Face",
-      "floor": 95,
-      "price": 95,
-      "favs": 1450,
-      "sources": [
-        "KW:y2k #10"
-      ],
-      "keywords": [
-        "y2k"
-      ],
-      "best_rank": 10,
-      "breakout_score": 74.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/135767906768153"
-    },
-    {
-      "id": 73349787697699,
-      "name": "White-Silver Frozen Roses Wreath Crown Tiara",
-      "creator": "Chaotiq",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1763,
-      "sources": [
-        "KW:frozen #9"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 9,
-      "breakout_score": 74.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/73349787697699"
-    },
-    {
-      "id": 110912930664855,
-      "name": "Blade Necklace",
-      "creator": "Lucky 06",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 55,
-      "favs": 15,
-      "sources": [
-        "KW:blade #14"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 14,
-      "breakout_score": 73.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/110912930664855"
-    },
-    {
-      "id": 115292910388614,
-      "name": "♾️ Black and gold noble monarch right shoulder",
-      "creator": "Blue infinity studios",
+      "id": 105741656781433,
+      "name": "Pink Love Aura Cupid Wings",
+      "creator": "Impulse UGC",
       "assetType": 44,
       "slot": "Shoulder",
       "floor": 55,
-      "price": 75,
-      "favs": 1508,
-      "sources": [
-        "KW:monarch #10"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 10,
-      "breakout_score": 73.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/115292910388614"
-    },
-    {
-      "id": 133588891773574,
-      "name": "Cyclo (GLOWING Visor)",
-      "creator": "Vkz Unlimited",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 65,
-      "favs": 56,
-      "sources": [
-        "KW:visor #14"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 14,
-      "breakout_score": 73.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/133588891773574"
-    },
-    {
-      "id": 129630202884241,
-      "name": "[ANIMATED] Gold Sovereign Dominus w/ Horns",
-      "creator": "Xanto Store",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1180,
-      "sources": [
-        "KW:horns #11"
-      ],
-      "keywords": [
-        "horns"
-      ],
-      "best_rank": 11,
-      "breakout_score": 73.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/129630202884241"
-    },
-    {
-      "id": 16725557413,
-      "name": "Red Desert Militia Hood Torso Wrap",
-      "creator": "Dualpoint Interactive",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
       "price": 55,
-      "favs": 92,
+      "favs": 2632,
       "sources": [
-        "KW:desert #14"
+        "KW:aura #6",
+        "KW:wings #9"
       ],
       "keywords": [
-        "desert"
+        "aura",
+        "wings"
       ],
-      "best_rank": 14,
-      "breakout_score": 73.5,
+      "best_rank": 6,
+      "breakout_score": 74.2,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/16725557413"
+      "url": "https://www.roblox.com/catalog/105741656781433"
     },
     {
-      "id": 129826285480633,
-      "name": "Beast Monarch Right Glove",
-      "creator": "Yōma 妖魔",
+      "id": 91062082713475,
+      "name": "MHF OG Frosted Flakes QP Candy Pack",
+      "creator": "M.H.F",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 95,
+      "favs": 222,
+      "sources": [
+        "KW:frost #14"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 14,
+      "breakout_score": 72.9,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/91062082713475"
+    },
+    {
+      "id": 88817215794629,
+      "name": "Cartoony White Void Hood Dragon Aura Combo v3",
+      "creator": "Dodanuki UGC",
       "assetType": 44,
       "slot": "Shoulder",
       "floor": 55,
-      "price": 75,
-      "favs": 154,
+      "price": 55,
+      "favs": 270,
       "sources": [
-        "KW:monarch #14"
+        "KW:aura #14"
       ],
       "keywords": [
-        "monarch"
+        "aura"
       ],
       "best_rank": 14,
-      "breakout_score": 73.2,
+      "breakout_score": 72.7,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/129826285480633"
-    },
-    {
-      "id": 92272711406753,
-      "name": "Light Desert Tactical Vest (R6)",
-      "creator": "Optic Enhancements",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 65,
-      "favs": 1276,
-      "sources": [
-        "KW:desert #11"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 11,
-      "breakout_score": 73.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/92272711406753"
-    },
-    {
-      "id": 113968382529920,
-      "name": "Christmas",
-      "creator": "Coast UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 3590,
-      "sources": [
-        "Day Best #5",
-        "Week Best #5",
-        "KW:christmas #3"
-      ],
-      "keywords": [
-        "christmas"
-      ],
-      "best_rank": 3,
-      "breakout_score": 73.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/113968382529920"
+      "url": "https://www.roblox.com/catalog/88817215794629"
     },
     {
       "id": 114674140958339,
@@ -3222,7 +1750,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Neck",
       "floor": 55,
       "price": 55,
-      "favs": 2026,
+      "favs": 2041,
       "sources": [
         "KW:chains #9"
       ],
@@ -3230,7 +1758,7 @@ window.__DWANCHI_TRENDS__ = {
         "chains"
       ],
       "best_rank": 9,
-      "breakout_score": 72.7,
+      "breakout_score": 72.6,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/114674140958339"
@@ -3243,7 +1771,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Face",
       "floor": 95,
       "price": 95,
-      "favs": 670,
+      "favs": 682,
       "sources": [
         "KW:mask #13"
       ],
@@ -3251,345 +1779,51 @@ window.__DWANCHI_TRENDS__ = {
         "mask"
       ],
       "best_rank": 13,
-      "breakout_score": 72.6,
+      "breakout_score": 72.5,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/131715655704289"
     },
     {
-      "id": 70628516537542,
-      "name": "Christmas",
-      "creator": "ketchup rice",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 55,
-      "favs": 3167,
-      "sources": [
-        "Day Best #25",
-        "Week Best #8",
-        "KW:christmas #5"
-      ],
-      "keywords": [
-        "christmas"
-      ],
-      "best_rank": 5,
-      "breakout_score": 72.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/70628516537542"
-    },
-    {
-      "id": 88942832319591,
-      "name": "(EMISSIVE) Glowing Pink Star Sigil Crown",
-      "creator": "Gloom & Glow Co.",
-      "assetType": 8,
-      "slot": "Hat",
+      "id": 135767906768153,
+      "name": "y2k chrome glasses",
+      "creator": "Driftline Collectives",
+      "assetType": 42,
+      "slot": "Face",
       "floor": 95,
-      "price": 500,
-      "favs": 1764,
+      "price": 95,
+      "favs": 1466,
       "sources": [
-        "KW:sigil #10"
+        "KW:y2k #11"
       ],
       "keywords": [
-        "sigil"
+        "y2k"
       ],
-      "best_rank": 10,
-      "breakout_score": 72.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/88942832319591"
-    },
-    {
-      "id": 17046840324,
-      "name": "Beast Monarch Fur Coat",
-      "creator": "minaarex",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 145,
-      "favs": 721,
-      "sources": [
-        "KW:monarch #13"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 13,
-      "breakout_score": 72.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/17046840324"
-    },
-    {
-      "id": 104365547905049,
-      "name": "┊♰ ꒱ goth ruffled mini skirt ꒰black꒱",
-      "creator": "fatal decay",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 60,
-      "favs": 1115,
-      "sources": [
-        "KW:goth #12"
-      ],
-      "keywords": [
-        "goth"
-      ],
-      "best_rank": 12,
+      "best_rank": 11,
       "breakout_score": 72.2,
       "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/104365547905049"
-    },
-    {
-      "id": 95833358145177,
-      "name": "♡ ꒰ kawaii tweencore mezzo piano hot pink visor",
-      "creator": "aikyu",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1528,
-      "sources": [
-        "KW:visor #11"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 11,
-      "breakout_score": 71.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/95833358145177"
-    },
-    {
-      "id": 123746808254406,
-      "name": "Lei Heng's Tiantui Star's Blade",
-      "creator": "La Manchaland Sisyphe",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 1545,
-      "sources": [
-        "KW:blade #11"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 11,
-      "breakout_score": 71.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/123746808254406"
-    },
-    {
-      "id": 78708503573594,
-      "name": "Christmas Santa Bag",
-      "creator": "SANTA CLAUS CHRISTMAS",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 140,
-      "favs": 2779,
-      "sources": [
-        "Week Best #11",
-        "KW:christmas #7"
-      ],
-      "keywords": [
-        "christmas"
-      ],
-      "best_rank": 7,
-      "breakout_score": 71.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/78708503573594"
-    },
-    {
-      "id": 77767043506058,
-      "name": "Black Tactical Belt Kit Military Drop Leg Holster",
-      "creator": "Coast UGC",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 2228,
-      "sources": [
-        "KW:tactical #9"
-      ],
-      "keywords": [
-        "tactical"
-      ],
-      "best_rank": 9,
-      "breakout_score": 71.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/77767043506058"
-    },
-    {
-      "id": 17420136101,
-      "name": "frozen ice spikes left shoulder 1.0",
-      "creator": "Moonylit",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 181,
-      "sources": [
-        "KW:frozen #15"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 15,
-      "breakout_score": 71.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/17420136101"
-    },
-    {
-      "id": 112433317506917,
-      "name": "Black Monarch Cape",
-      "creator": "Brushwork",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 145,
-      "favs": 182,
-      "sources": [
-        "KW:monarch #15"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 15,
-      "breakout_score": 71.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/112433317506917"
-    },
-    {
-      "id": 128696352244852,
-      "name": "[UGC] Abyss Frost Horns",
-      "creator": "QuantumPhoenix Studio",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1358,
-      "sources": [
-        "KW:horns #12"
-      ],
-      "keywords": [
-        "horns"
-      ],
-      "best_rank": 12,
-      "breakout_score": 70.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/128696352244852"
-    },
-    {
-      "id": 90962164319350,
-      "name": "[D1-VG-2202] ARES-CORE Helmet - Black",
-      "creator": "Osu Corp",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 105,
-      "favs": 3441,
-      "sources": [
-        "KW:helmet #5"
-      ],
-      "keywords": [
-        "helmet"
-      ],
-      "best_rank": 5,
-      "breakout_score": 70.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/90962164319350"
-    },
-    {
-      "id": 133234679850973,
-      "name": "Purple and Black Monarch Valk",
-      "creator": "Brushwork",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 105,
-      "favs": 657,
-      "sources": [
-        "Day Rising #14"
-      ],
-      "keywords": [],
-      "best_rank": 14,
-      "breakout_score": 70.8,
-      "low_fav_breakout": true,
       "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/133234679850973"
+      "url": "https://www.roblox.com/catalog/135767906768153"
     },
     {
-      "id": 88817215794629,
-      "name": "Cartoony White Void Hood Dragon Aura Combo v3",
-      "creator": "Dodanuki UGC",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 268,
-      "sources": [
-        "KW:aura #15"
-      ],
-      "keywords": [
-        "aura"
-      ],
-      "best_rank": 15,
-      "breakout_score": 70.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/88817215794629"
-    },
-    {
-      "id": 94668929089708,
-      "name": "Fallen Moon Sword",
-      "creator": "JuiceStudio",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 900000,
-      "favs": 762,
-      "sources": [
-        "Day Best #14"
-      ],
-      "keywords": [],
-      "best_rank": 14,
-      "breakout_score": 70.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/94668929089708"
-    },
-    {
-      "id": 18489414382,
-      "name": "Blue Star Iconic Sigil Crown",
-      "creator": "Khoi UGC",
+      "id": 77916990743574,
+      "name": "Christmas",
+      "creator": "JON. XMAS",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 793,
+      "favs": 1129,
       "sources": [
-        "KW:sigil #14"
+        "Day Best #12",
+        "Week Best #14"
       ],
-      "keywords": [
-        "sigil"
-      ],
-      "best_rank": 14,
-      "breakout_score": 70.1,
+      "keywords": [],
+      "best_rank": 12,
+      "breakout_score": 72.1,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/18489414382"
+      "url": "https://www.roblox.com/catalog/77916990743574"
     },
     {
       "id": 111929698367053,
@@ -3599,188 +1833,81 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Shoulder",
       "floor": 55,
       "price": 55,
-      "favs": 14,
+      "favs": 15,
       "sources": [
-        "KW:knight #16"
+        "KW:knight #15"
       ],
       "keywords": [
         "knight"
       ],
-      "best_rank": 16,
-      "breakout_score": 69.9,
+      "best_rank": 15,
+      "breakout_score": 71.9,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/111929698367053"
     },
     {
-      "id": 119110721833603,
-      "name": "Effie Trinket Monarch Butterfly Hat Hunger Games",
-      "creator": "Fairytale Princess",
-      "assetType": 8,
-      "slot": "Hat",
+      "id": 109716320069304,
+      "name": "^ཀ^ pastel cupcake frosting in white",
+      "creator": "kebyo",
+      "assetType": 42,
+      "slot": "Face",
       "floor": 95,
       "price": 95,
-      "favs": 25,
+      "favs": 160,
       "sources": [
-        "KW:monarch #16"
+        "KW:frost #15"
       ],
       "keywords": [
-        "monarch"
-      ],
-      "best_rank": 16,
-      "breakout_score": 69.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/119110721833603"
-    },
-    {
-      "id": 133257278307400,
-      "name": "Black Tactical Military Helmet w Mask & Goggles",
-      "creator": "aftertone",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 618,
-      "sources": [
-        "KW:helmet #15",
-        "KW:tactical #21"
-      ],
-      "keywords": [
-        "helmet",
-        "tactical"
+        "frost"
       ],
       "best_rank": 15,
-      "breakout_score": 69.0,
+      "breakout_score": 71.2,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/133257278307400"
+      "url": "https://www.roblox.com/catalog/109716320069304"
     },
     {
-      "id": 129460740537815,
-      "name": "Black Bat Void Crown",
-      "creator": "Starlight Highway",
+      "id": 90962164319350,
+      "name": "[D1-VG-2202] ARES-CORE Helmet - Black",
+      "creator": "Osu Corp",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
-      "price": 95,
-      "favs": 641,
+      "price": 105,
+      "favs": 3482,
       "sources": [
-        "KW:crown #15"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 15,
-      "breakout_score": 68.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/129460740537815"
-    },
-    {
-      "id": 80626877554072,
-      "name": "Wpnz helmet",
-      "creator": "Permanent Placeholder",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 271,
-      "sources": [
-        "KW:helmet #16"
+        "KW:helmet #5"
       ],
       "keywords": [
         "helmet"
       ],
-      "best_rank": 16,
-      "breakout_score": 68.7,
+      "best_rank": 5,
+      "breakout_score": 70.6,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/80626877554072"
+      "url": "https://www.roblox.com/catalog/90962164319350"
     },
     {
-      "id": 78388855634421,
-      "name": "Pathetic | quote cute goth emo vkei moe",
-      "creator": ".bunnie",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 1456,
-      "sources": [
-        "KW:goth #13"
-      ],
-      "keywords": [
-        "goth"
-      ],
-      "best_rank": 13,
-      "breakout_score": 68.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/78388855634421"
-    },
-    {
-      "id": 106526642664773,
-      "name": "Blade Dancer Left R6",
-      "creator": "BlackoutUGC",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 60,
-      "favs": 4054,
-      "sources": [
-        "KW:blade #4"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 4,
-      "breakout_score": 68.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/106526642664773"
-    },
-    {
-      "id": 120766054113304,
-      "name": "Realistic Tactical Military Field Ops Vest",
-      "creator": "Controller General",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
+      "id": 127400822895898,
+      "name": "Frosted Snowflake Crystal Skirt Accents",
+      "creator": "Mercina",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
       "price": 65,
-      "favs": 1202,
+      "favs": 2488,
       "sources": [
-        "KW:tactical #14"
+        "KW:frost #9"
       ],
       "keywords": [
-        "tactical"
+        "frost"
       ],
-      "best_rank": 14,
-      "breakout_score": 68.1,
+      "best_rank": 9,
+      "breakout_score": 70.1,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/120766054113304"
-    },
-    {
-      "id": 72536673181871,
-      "name": "Military Black Helmet",
-      "creator": "ufotabIe",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1900,
-      "sources": [
-        "KW:helmet #12"
-      ],
-      "keywords": [
-        "helmet"
-      ],
-      "best_rank": 12,
-      "breakout_score": 68.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/72536673181871"
+      "url": "https://www.roblox.com/catalog/127400822895898"
     },
     {
       "id": 132842499333563,
@@ -3792,142 +1919,99 @@ window.__DWANCHI_TRENDS__ = {
       "price": 95,
       "favs": 11,
       "sources": [
-        "KW:helmet #17"
+        "KW:helmet #16"
       ],
       "keywords": [
         "helmet"
       ],
-      "best_rank": 17,
-      "breakout_score": 68.0,
+      "best_rank": 16,
+      "breakout_score": 69.9,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/132842499333563"
     },
     {
-      "id": 88721021754934,
-      "name": "Black and Gold Netherworld Horns",
-      "creator": "bucket",
+      "id": 94083312152834,
+      "name": "Snow Cannon Frosted Winter hood - blue",
+      "creator": "Enchanted Radiance",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 838,
+      "favs": 89,
       "sources": [
-        "KW:horns #15"
+        "KW:frost #16"
       ],
       "keywords": [
-        "horns"
+        "frost"
+      ],
+      "best_rank": 16,
+      "breakout_score": 69.6,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/94083312152834"
+    },
+    {
+      "id": 133257278307400,
+      "name": "Black Tactical Military Helmet w Mask & Goggles",
+      "creator": "aftertone",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 625,
+      "sources": [
+        "KW:helmet #15"
+      ],
+      "keywords": [
+        "helmet"
       ],
       "best_rank": 15,
+      "breakout_score": 69.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/133257278307400"
+    },
+    {
+      "id": 113968382529920,
+      "name": "Christmas",
+      "creator": "Coast UGC",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 3745,
+      "sources": [
+        "Day Best #6",
+        "Week Best #5"
+      ],
+      "keywords": [],
+      "best_rank": 5,
+      "breakout_score": 69.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/113968382529920"
+    },
+    {
+      "id": 72536673181871,
+      "name": "Military Black Helmet",
+      "creator": "ufotabIe",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 1919,
+      "sources": [
+        "KW:helmet #12"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 12,
       "breakout_score": 68.0,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/88721021754934"
-    },
-    {
-      "id": 123948181215960,
-      "name": "Dragon Slayer Winter Frozen Ice Pauldron Left",
-      "creator": "rosepath",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 1950,
-      "sources": [
-        "KW:frozen #12"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 12,
-      "breakout_score": 67.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/123948181215960"
-    },
-    {
-      "id": 18406133662,
-      "name": "Yastrub Tactical \"Akrites\" Battle Belt, Desert Tan",
-      "creator": "Yastrub Systems",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 469,
-      "sources": [
-        "KW:desert #16"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 16,
-      "breakout_score": 67.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/18406133662"
-    },
-    {
-      "id": 139160646049842,
-      "name": "Frozen Monarch Ice Knight Helm",
-      "creator": "Divine Legend",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 74,
-      "sources": [
-        "KW:monarch #17"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 17,
-      "breakout_score": 67.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/139160646049842"
-    },
-    {
-      "id": 75801121138928,
-      "name": "Simple White Horns Add-on (Fiery, Frozen, Poison)",
-      "creator": "miffy.",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 95,
-      "sources": [
-        "KW:frozen #17"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 17,
-      "breakout_score": 67.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/75801121138928"
-    },
-    {
-      "id": 16831172065,
-      "name": "Combat Visor Raised",
-      "creator": "GOD | ACRD",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 921,
-      "sources": [
-        "KW:visor #15"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 15,
-      "breakout_score": 67.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/16831172065"
+      "url": "https://www.roblox.com/catalog/72536673181871"
     },
     {
       "id": 120968300037925,
@@ -3937,7 +2021,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Face",
       "floor": 95,
       "price": 95,
-      "favs": 3229,
+      "favs": 3230,
       "sources": [
         "KW:cursed #8"
       ],
@@ -3951,235 +2035,128 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/120968300037925"
     },
     {
-      "id": 16725452419,
-      "name": "Black Desert Militia Hood Torso Wrap",
-      "creator": "Dualpoint Interactive",
+      "id": 70628516537542,
+      "name": "Christmas",
+      "creator": "ketchup rice",
       "assetType": 43,
       "slot": "Neck",
       "floor": 55,
       "price": 55,
-      "favs": 180,
+      "favs": 3269,
       "sources": [
-        "KW:desert #17"
+        "Day Best #13",
+        "Week Best #8"
       ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 17,
-      "breakout_score": 67.2,
+      "keywords": [],
+      "best_rank": 8,
+      "breakout_score": 67.3,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/16725452419"
+      "url": "https://www.roblox.com/catalog/70628516537542"
     },
     {
-      "id": 84586642874084,
-      "name": "[PBR] Black Tactical Police Belt No Strap",
-      "creator": "memories la",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 620,
-      "sources": [
-        "KW:tactical #16"
-      ],
-      "keywords": [
-        "tactical"
-      ],
-      "best_rank": 16,
-      "breakout_score": 67.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/84586642874084"
-    },
-    {
-      "id": 129006829351423,
-      "name": "German Military Visor Cap Black",
-      "creator": "ATP JazzzC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 115,
-      "favs": 669,
-      "sources": [
-        "KW:visor #16"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 16,
-      "breakout_score": 66.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/129006829351423"
-    },
-    {
-      "id": 83950655384855,
-      "name": "Black Sigil Archive Handheld Duffel Bag",
-      "creator": "lawofattraction",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 4415,
-      "sources": [
-        "KW:sigil #4"
-      ],
-      "keywords": [
-        "sigil"
-      ],
-      "best_rank": 4,
-      "breakout_score": 66.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/83950655384855"
-    },
-    {
-      "id": 100520508115995,
-      "name": "Y2K Leather Shoulder Purse",
-      "creator": "Lexentia Wrld",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 463,
-      "sources": [
-        "KW:y2k #17"
-      ],
-      "keywords": [
-        "y2k"
-      ],
-      "best_rank": 17,
-      "breakout_score": 65.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/100520508115995"
-    },
-    {
-      "id": 14320306366,
-      "name": "Marine Desert LWH Helmet (Tan Straps)",
-      "creator": "Foxtrot Arms",
+      "id": 80626877554072,
+      "name": "Wpnz helmet",
+      "creator": "Permanent Placeholder",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 1270,
+      "favs": 271,
       "sources": [
-        "KW:desert #15"
+        "KW:helmet #17"
       ],
       "keywords": [
-        "desert"
+        "helmet"
       ],
-      "best_rank": 15,
-      "breakout_score": 65.9,
+      "best_rank": 17,
+      "breakout_score": 66.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/14320306366"
+      "url": "https://www.roblox.com/catalog/80626877554072"
     },
     {
-      "id": 111531186577468,
-      "name": "🦋 Monarch Butterflies On Torso [1.0]",
-      "creator": "Chaotiq",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 37,
+      "id": 101502521440627,
+      "name": "Cursed Red Noob Head Cluster",
+      "creator": "Virsions Fall",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 90,
+      "favs": 314,
       "sources": [
-        "KW:monarch #18"
+        "KW:cursed #17"
       ],
       "keywords": [
-        "monarch"
+        "cursed"
+      ],
+      "best_rank": 17,
+      "breakout_score": 66.6,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/101502521440627"
+    },
+    {
+      "id": 84106650774410,
+      "name": "Black Helm",
+      "creator": "Prosperious",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 743,
+      "sources": [
+        "Day Best #28",
+        "Day Rising #16"
+      ],
+      "keywords": [],
+      "best_rank": 16,
+      "breakout_score": 66.5,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/84106650774410"
+    },
+    {
+      "id": 136782552213933,
+      "name": "♡ : pastel cake frosting",
+      "creator": "Candifluff",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 95,
+      "favs": 401,
+      "sources": [
+        "KW:frost #17"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 17,
+      "breakout_score": 66.2,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/136782552213933"
+    },
+    {
+      "id": 71298572428491,
+      "name": ". ‿ ♡ yummy gingerbear frosting christmas headband",
+      "creator": "dear dad",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 52,
+      "sources": [
+        "KW:frost #18"
+      ],
+      "keywords": [
+        "frost"
       ],
       "best_rank": 18,
       "breakout_score": 65.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/111531186577468"
-    },
-    {
-      "id": 84767098915934,
-      "name": "Package Missing Texture Visor & Bow",
-      "creator": "SeonyeoHouse",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 4037,
-      "sources": [
-        "KW:visor #6"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 6,
-      "breakout_score": 65.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/84767098915934"
-    },
-    {
-      "id": 119381780095407,
-      "name": "Yastrub A-Core AMP Banded Headset, Desert Tan",
-      "creator": "Yastrub Systems",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 81,
-      "sources": [
-        "KW:desert #18"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 18,
-      "breakout_score": 65.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/119381780095407"
-    },
-    {
-      "id": 110900217632789,
-      "name": "💎 Silver Iced Out Chain",
-      "creator": "Motion Catalog",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 65,
-      "favs": 82,
-      "sources": [
-        "KW:chains #18"
-      ],
-      "keywords": [
-        "chains"
-      ],
-      "best_rank": 18,
-      "breakout_score": 65.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/110900217632789"
-    },
-    {
-      "id": 90863599862340,
-      "name": "Dragonborn Fang Silver Sword Blade v2 | Gaian",
-      "creator": "G A i A",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 2044,
-      "sources": [
-        "KW:blade #13"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 13,
-      "breakout_score": 65.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/90863599862340"
+      "url": "https://www.roblox.com/catalog/71298572428491"
     },
     {
       "id": 86091457138871,
@@ -4189,7 +2166,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Back",
       "floor": 140,
       "price": 140,
-      "favs": 3567,
+      "favs": 3591,
       "sources": [
         "KW:aura #8"
       ],
@@ -4197,73 +2174,31 @@ window.__DWANCHI_TRENDS__ = {
         "aura"
       ],
       "best_rank": 8,
-      "breakout_score": 65.5,
+      "breakout_score": 65.4,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/86091457138871"
     },
     {
-      "id": 129482388721486,
-      "name": "2020 Visor",
-      "creator": "Classic Limiteds",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 2421,
+      "id": 81539558743381,
+      "name": "Cartoony Red Hood Dragon Wings Aura Combo",
+      "creator": "Dodanuki UGC",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 169,
       "sources": [
-        "KW:visor #12"
+        "KW:aura #18"
       ],
       "keywords": [
-        "visor"
+        "aura"
       ],
-      "best_rank": 12,
-      "breakout_score": 65.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/129482388721486"
-    },
-    {
-      "id": 113290769453207,
-      "name": "Medieval Knight Helmet",
-      "creator": "Knertens Forge",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1387,
-      "sources": [
-        "KW:knight #15"
-      ],
-      "keywords": [
-        "knight"
-      ],
-      "best_rank": 15,
+      "best_rank": 18,
       "breakout_score": 65.3,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/113290769453207"
-    },
-    {
-      "id": 120521353498080,
-      "name": "Tactical Type 1 Vest",
-      "creator": "Luxeris",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 193,
-      "sources": [
-        "KW:tactical #18"
-      ],
-      "keywords": [
-        "tactical"
-      ],
-      "best_rank": 18,
-      "breakout_score": 65.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/120521353498080"
+      "url": "https://www.roblox.com/catalog/81539558743381"
     },
     {
       "id": 124813602555237,
@@ -4287,108 +2222,46 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/124813602555237"
     },
     {
-      "id": 12349194697,
-      "name": "Desert Camo Falcon 5 Backpack [US Flag]",
-      "creator": "Foxtrot Arms",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 3948,
+      "id": 100520508115995,
+      "name": "Y2K Leather Shoulder Purse",
+      "creator": "Lexentia Wrld",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 463,
       "sources": [
-        "KW:desert #7"
+        "KW:y2k #18"
       ],
       "keywords": [
-        "desert"
-      ],
-      "best_rank": 7,
-      "breakout_score": 64.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/12349194697"
-    },
-    {
-      "id": 127662133511369,
-      "name": "Pink Diamond of Domino Crown",
-      "creator": "ScriptingZek",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 676676676,
-      "favs": 310,
-      "sources": [
-        "Day Best #18",
-        "KW:crown #22"
-      ],
-      "keywords": [
-        "crown"
+        "y2k"
       ],
       "best_rank": 18,
-      "breakout_score": 64.6,
+      "breakout_score": 64.0,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/127662133511369"
+      "url": "https://www.roblox.com/catalog/100520508115995"
     },
     {
-      "id": 137228208028680,
-      "name": "Gold Monarch Valk",
-      "creator": "Brushwork",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 105,
-      "favs": 839,
-      "sources": [
-        "Day Rising #17"
-      ],
-      "keywords": [],
-      "best_rank": 17,
-      "breakout_score": 64.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/137228208028680"
-    },
-    {
-      "id": 133255638636935,
-      "name": "Boosting Gold Transparent Orange Visor",
-      "creator": "pop culture.",
-      "assetType": 8,
-      "slot": "Hat",
+      "id": 111012707675441,
+      "name": "🧁 kawaii messy cute frosting face sprinkles",
+      "creator": "playdates",
+      "assetType": 42,
+      "slot": "Face",
       "floor": 95,
       "price": 95,
-      "favs": 424,
+      "favs": 38,
       "sources": [
-        "KW:visor #18"
+        "KW:frost #19"
       ],
       "keywords": [
-        "visor"
+        "frost"
       ],
-      "best_rank": 18,
-      "breakout_score": 64.1,
+      "best_rank": 19,
+      "breakout_score": 63.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/133255638636935"
-    },
-    {
-      "id": 72138326516955,
-      "name": "Glowing Mask Devil Bunny Cyberpunk Emissive Black",
-      "creator": "Studio Miu",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 105,
-      "favs": 2006,
-      "sources": [
-        "KW:mask #14"
-      ],
-      "keywords": [
-        "mask"
-      ],
-      "best_rank": 14,
-      "breakout_score": 64.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/72138326516955"
+      "url": "https://www.roblox.com/catalog/111012707675441"
     },
     {
       "id": 126911659656733,
@@ -4398,7 +2271,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Back",
       "floor": 140,
       "price": 140,
-      "favs": 2344,
+      "favs": 2402,
       "sources": [
         "KW:wings #13"
       ],
@@ -4406,94 +2279,10 @@ window.__DWANCHI_TRENDS__ = {
         "wings"
       ],
       "best_rank": 13,
-      "breakout_score": 64.1,
+      "breakout_score": 63.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/126911659656733"
-    },
-    {
-      "id": 113564782793774,
-      "name": "🦋 Monarch Butterfles - Right Arm [1.0]",
-      "creator": "Chaotiq",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 60,
-      "favs": 9,
-      "sources": [
-        "KW:monarch #19"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 19,
-      "breakout_score": 64.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/113564782793774"
-    },
-    {
-      "id": 108409368282676,
-      "name": "Motorcycle Racing Cat Ears Helmet Pink Sigil",
-      "creator": "dueldgaming2",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 2369,
-      "sources": [
-        "KW:sigil #13"
-      ],
-      "keywords": [
-        "sigil"
-      ],
-      "best_rank": 13,
-      "breakout_score": 64.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/108409368282676"
-    },
-    {
-      "id": 138509996221745,
-      "name": "Red Knight Combi",
-      "creator": "Danalb UGC",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 95,
-      "favs": 20,
-      "sources": [
-        "KW:knight #19"
-      ],
-      "keywords": [
-        "knight"
-      ],
-      "best_rank": 19,
-      "breakout_score": 63.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/138509996221745"
-    },
-    {
-      "id": 107647707106261,
-      "name": "Christmas Crown",
-      "creator": "Horantem’s Zone",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 34,
-      "sources": [
-        "KW:crown #19"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 19,
-      "breakout_score": 63.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/107647707106261"
     },
     {
       "id": 134509324925691,
@@ -4503,143 +2292,100 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Neck",
       "floor": 55,
       "price": 55,
-      "favs": 4578,
+      "favs": 4597,
       "sources": [
-        "Day Best #41",
         "KW:chains #5"
       ],
       "keywords": [
         "chains"
       ],
       "best_rank": 5,
-      "breakout_score": 63.9,
+      "breakout_score": 63.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/134509324925691"
     },
     {
-      "id": 105448887067017,
-      "name": "Frozen Ice Guitar",
-      "creator": "bucket",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 48,
-      "sources": [
-        "KW:frozen #19"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 19,
-      "breakout_score": 63.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/105448887067017"
-    },
-    {
-      "id": 80694010890427,
-      "name": "Teryx Beanie",
-      "creator": "6 ᅠ ᅠ",
+      "id": 115863516867995,
+      "name": "Black Tactical Ski Mask",
+      "creator": "777〤",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 510,
+      "favs": 555,
       "sources": [
-        "Day Rising #18"
+        "KW:mask #18"
       ],
-      "keywords": [],
+      "keywords": [
+        "mask"
+      ],
       "best_rank": 18,
-      "breakout_score": 63.8,
+      "breakout_score": 63.6,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/80694010890427"
+      "url": "https://www.roblox.com/catalog/115863516867995"
     },
     {
-      "id": 117762492426010,
-      "name": "Alt Goth Scene Moe Vkei Studded Striped Bear Hood",
-      "creator": "cozysUGC",
+      "id": 113290769453207,
+      "name": "Medieval Knight Helmet",
+      "creator": "Knertens Forge",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 1700,
+      "favs": 1390,
       "sources": [
-        "KW:goth #15"
+        "KW:knight #16"
       ],
       "keywords": [
-        "goth"
+        "knight"
       ],
-      "best_rank": 15,
-      "breakout_score": 63.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/117762492426010"
-    },
-    {
-      "id": 89022123208501,
-      "name": "Oracle Ethereal Gaian Cloak Cape | Gold White",
-      "creator": "G A i A",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 2073,
-      "sources": [
-        "KW:cloak #14"
-      ],
-      "keywords": [
-        "cloak"
-      ],
-      "best_rank": 14,
-      "breakout_score": 63.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/89022123208501"
-    },
-    {
-      "id": 81273590707121,
-      "name": "Mimikyu Cloak Front",
-      "creator": "TenuiCreater",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 115,
-      "favs": 2474,
-      "sources": [
-        "KW:cloak #13"
-      ],
-      "keywords": [
-        "cloak"
-      ],
-      "best_rank": 13,
+      "best_rank": 16,
       "breakout_score": 63.5,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/81273590707121"
+      "url": "https://www.roblox.com/catalog/113290769453207"
     },
     {
-      "id": 99395479535946,
-      "name": "Red Cured Evil Spiky Chain Blade Horns",
-      "creator": "Cursed X Federation",
+      "id": 72138326516955,
+      "name": "Glowing Mask Devil Bunny Cyberpunk Emissive Black",
+      "creator": "Studio Miu",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
-      "price": 95,
-      "favs": 1419,
+      "price": 105,
+      "favs": 2141,
       "sources": [
-        "KW:blade #16"
+        "KW:mask #14"
       ],
       "keywords": [
-        "blade"
+        "mask"
       ],
-      "best_rank": 16,
+      "best_rank": 14,
       "breakout_score": 63.4,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/99395479535946"
+      "url": "https://www.roblox.com/catalog/72138326516955"
+    },
+    {
+      "id": 78708503573594,
+      "name": "Christmas Santa Bag",
+      "creator": "SANTA CLAUS CHRISTMAS",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 140,
+      "favs": 2826,
+      "sources": [
+        "Week Best #12"
+      ],
+      "keywords": [],
+      "best_rank": 12,
+      "breakout_score": 63.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/78708503573594"
     },
     {
       "id": 128368799369029,
@@ -4649,7 +2395,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Shoulder",
       "floor": 55,
       "price": 55,
-      "favs": 1454,
+      "favs": 1482,
       "sources": [
         "KW:aura #16"
       ],
@@ -4657,198 +2403,52 @@ window.__DWANCHI_TRENDS__ = {
         "aura"
       ],
       "best_rank": 16,
-      "breakout_score": 63.2,
+      "breakout_score": 63.1,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/128368799369029"
     },
     {
-      "id": 101502521440627,
-      "name": "Cursed Red Noob Head Cluster",
-      "creator": "Virsions Fall",
-      "assetType": 8,
-      "slot": "Hat",
+      "id": 128134122371201,
+      "name": "♡ : sweet vanilla sprinkle cupcake w/ frosting",
+      "creator": "pupsie",
+      "assetType": 42,
+      "slot": "Face",
       "floor": 95,
-      "price": 90,
-      "favs": 311,
+      "price": 95,
+      "favs": 3666,
       "sources": [
-        "KW:cursed #19"
+        "KW:frost #10"
       ],
       "keywords": [
-        "cursed"
+        "frost"
       ],
-      "best_rank": 19,
-      "breakout_score": 62.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/101502521440627"
-    },
-    {
-      "id": 135732368531171,
-      "name": "Holdable Purple Dual-Bladed Laser Saber Sword",
-      "creator": "Maxxell",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 60,
-      "favs": 4325,
-      "sources": [
-        "KW:blade #7"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 7,
-      "breakout_score": 62.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/135732368531171"
-    },
-    {
-      "id": 108585254211944,
-      "name": "[Animated] Weirdcore Following Eyes Aura",
-      "creator": "Chaotiq",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 5640,
-      "sources": [
-        "Day Rising #54",
-        "KW:aura #1"
-      ],
-      "keywords": [
-        "aura"
-      ],
-      "best_rank": 1,
-      "breakout_score": 62.4,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/108585254211944"
-    },
-    {
-      "id": 10962030096,
-      "name": "Frozen Gentleman [Christmas]",
-      "creator": "Clockset",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 100,
-      "favs": 2437,
-      "sources": [
-        "KW:frozen #14"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 14,
+      "best_rank": 10,
       "breakout_score": 62.0,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/10962030096"
+      "url": "https://www.roblox.com/catalog/128134122371201"
     },
     {
-      "id": 12415921084,
-      "name": "Desert Bundeswehr Operator Belt",
-      "creator": "Foxtrot Arms",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 484,
-      "sources": [
-        "KW:desert #19"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 19,
-      "breakout_score": 61.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/12415921084"
-    },
-    {
-      "id": 135175288672309,
-      "name": "M1 Helmet",
-      "creator": "Chaotiq",
+      "id": 103895807408094,
+      "name": "cute frosted gingerbread bear bonnet",
+      "creator": "fawnpet",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 3941,
+      "favs": 38,
       "sources": [
-        "KW:helmet #9"
+        "KW:frost #20"
       ],
       "keywords": [
-        "helmet"
-      ],
-      "best_rank": 9,
-      "breakout_score": 61.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/135175288672309"
-    },
-    {
-      "id": 99069011972633,
-      "name": "Stormbreak Horns addon Frozen Horns",
-      "creator": "renreick",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 120,
-      "favs": 42,
-      "sources": [
-        "KW:frozen #20"
-      ],
-      "keywords": [
-        "frozen"
+        "frost"
       ],
       "best_rank": 20,
       "breakout_score": 61.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/99069011972633"
-    },
-    {
-      "id": 94242886787992,
-      "name": "Celi Ski Goggles | Sideways",
-      "creator": "6 ᅠ ᅠ",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 510,
-      "sources": [
-        "Day Rising #19"
-      ],
-      "keywords": [],
-      "best_rank": 19,
-      "breakout_score": 61.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/94242886787992"
-    },
-    {
-      "id": 94880444689705,
-      "name": "Kira - Middle Apprentice Locked Thermal Blades",
-      "creator": "Rot lnc.",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 517,
-      "sources": [
-        "KW:blade #19"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 19,
-      "breakout_score": 61.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/94880444689705"
+      "url": "https://www.roblox.com/catalog/103895807408094"
     },
     {
       "id": 89682809128810,
@@ -4858,7 +2458,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 1372,
+      "favs": 1376,
       "sources": [
         "KW:knight #17"
       ],
@@ -4872,174 +2472,46 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/89682809128810"
     },
     {
-      "id": 130718979498809,
-      "name": "ACH Revisor Desert Looker Goggles Var 1(COVER/UCP)",
-      "creator": "Evil Spongman",
+      "id": 110900217632789,
+      "name": "💎 Silver Iced Out Chain",
+      "creator": "Motion Catalog",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 65,
+      "favs": 82,
+      "sources": [
+        "KW:chains #20"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 20,
+      "breakout_score": 61.7,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/110900217632789"
+    },
+    {
+      "id": 135175288672309,
+      "name": "M1 Helmet",
+      "creator": "Chaotiq",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 114,
+      "favs": 4009,
       "sources": [
-        "KW:desert #20"
+        "KW:helmet #9"
       ],
       "keywords": [
-        "desert"
+        "helmet"
       ],
-      "best_rank": 20,
+      "best_rank": 9,
       "breakout_score": 61.5,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/130718979498809"
-    },
-    {
-      "id": 112333687663079,
-      "name": "Tattered Cloak Cape Coat - Black",
-      "creator": "Chaotiq",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 178,
-      "sources": [
-        "KW:cloak #20"
-      ],
-      "keywords": [
-        "cloak"
-      ],
-      "best_rank": 20,
-      "breakout_score": 61.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/112333687663079"
-    },
-    {
-      "id": 129278995181160,
-      "name": "Christmas Hat Dark Red Santa New Year Natal 🎅",
-      "creator": "Chibi Couture",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 3605,
-      "sources": [
-        "Day Best #37",
-        "Week Best #20",
-        "KW:christmas #11"
-      ],
-      "keywords": [
-        "christmas"
-      ],
-      "best_rank": 11,
-      "breakout_score": 60.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/129278995181160"
-    },
-    {
-      "id": 16270298540,
-      "name": "White Tactical Hoodie",
-      "creator": "Foxtrot Arms",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 55,
-      "favs": 3030,
-      "sources": [
-        "KW:tactical #13"
-      ],
-      "keywords": [
-        "tactical"
-      ],
-      "best_rank": 13,
-      "breakout_score": 60.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/16270298540"
-    },
-    {
-      "id": 80812035227335,
-      "name": "Diamond of Domino Crown",
-      "creator": "ScriptingZek",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 999999999,
-      "favs": 380,
-      "sources": [
-        "KW:crown #20"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 20,
-      "breakout_score": 60.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/80812035227335"
-    },
-    {
-      "id": 89809594812664,
-      "name": "Two Time's Cloak",
-      "creator": "Baking Meshes",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 140,
-      "favs": 1684,
-      "sources": [
-        "KW:cloak #17"
-      ],
-      "keywords": [
-        "cloak"
-      ],
-      "best_rank": 17,
-      "breakout_score": 60.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/89809594812664"
-    },
-    {
-      "id": 90001040249317,
-      "name": "Shiesty Ski Mask YN Pro V1",
-      "creator": "Black_Market.",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 90,
-      "favs": 2407,
-      "sources": [
-        "KW:mask #15"
-      ],
-      "keywords": [
-        "mask"
-      ],
-      "best_rank": 15,
-      "breakout_score": 60.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/90001040249317"
-    },
-    {
-      "id": 78229234323335,
-      "name": "Cartoony Galaxy Crown🌌",
-      "creator": "B5 UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1717,
-      "sources": [
-        "KW:crown #17"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 17,
-      "breakout_score": 60.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/78229234323335"
+      "url": "https://www.roblox.com/catalog/135175288672309"
     },
     {
       "id": 88372968605381,
@@ -5049,7 +2521,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Face",
       "floor": 95,
       "price": 95,
-      "favs": 2108,
+      "favs": 2145,
       "sources": [
         "KW:mask #16"
       ],
@@ -5057,321 +2529,31 @@ window.__DWANCHI_TRENDS__ = {
         "mask"
       ],
       "best_rank": 16,
-      "breakout_score": 60.2,
+      "breakout_score": 60.0,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/88372968605381"
     },
     {
-      "id": 84400267306456,
-      "name": "Korblox Monarch Cape",
-      "creator": "Toebuu",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 23,
-      "sources": [
-        "KW:monarch #21"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 21,
-      "breakout_score": 59.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/84400267306456"
-    },
-    {
-      "id": 116363755762152,
-      "name": "Teryx Beanie",
-      "creator": "6 ᅠ ᅠ",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 506,
-      "sources": [
-        "Day Rising #20"
-      ],
-      "keywords": [],
-      "best_rank": 20,
-      "breakout_score": 59.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/116363755762152"
-    },
-    {
-      "id": 110739045786499,
-      "name": "Horror Bloody Saw Blades w Rust Prop",
-      "creator": "Jon_erikhexum57",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 1412,
-      "sources": [
-        "KW:blade #18"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 18,
-      "breakout_score": 59.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/110739045786499"
-    },
-    {
-      "id": 118197218764409,
-      "name": "Black Ski Mask Tan Face Red Eye",
-      "creator": "#BLACKOUT ENT",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 105,
-      "favs": 71,
-      "sources": [
-        "KW:mask #21"
-      ],
-      "keywords": [
-        "mask"
-      ],
-      "best_rank": 21,
-      "breakout_score": 59.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/118197218764409"
-    },
-    {
-      "id": 137712751127284,
-      "name": "🌟 Glowing + Animated  Christmas Santa Claus Horns",
-      "creator": "Prime UGC!",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 500,
-      "favs": 1036,
-      "sources": [
-        "KW:horns #19"
-      ],
-      "keywords": [
-        "horns"
-      ],
-      "best_rank": 19,
-      "breakout_score": 59.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/137712751127284"
-    },
-    {
-      "id": 112813784628163,
-      "name": "Secret weapon Cam. Recording Titan [Glow , Visor]",
-      "creator": "Alex's Prototypes",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 597,
-      "sources": [
-        "KW:visor #20"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 20,
-      "breakout_score": 59.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/112813784628163"
-    },
-    {
-      "id": 108895930101481,
-      "name": "Dragon Slayer Winter Frozen Ice Pauldron Right",
-      "creator": "rosepath",
+      "id": 108585254211944,
+      "name": "[Animated] Weirdcore Following Eyes Aura",
+      "creator": "Chaotiq",
       "assetType": 44,
       "slot": "Shoulder",
       "floor": 55,
       "price": 55,
-      "favs": 4640,
+      "favs": 5862,
       "sources": [
-        "KW:frozen #8"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 8,
-      "breakout_score": 59.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/108895930101481"
-    },
-    {
-      "id": 81539558743381,
-      "name": "Cartoony Red Hood Dragon Wings Aura Combo",
-      "creator": "Dodanuki UGC",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 167,
-      "sources": [
-        "KW:aura #21"
+        "KW:aura #2"
       ],
       "keywords": [
         "aura"
       ],
-      "best_rank": 21,
-      "breakout_score": 59.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/81539558743381"
-    },
-    {
-      "id": 88769686764300,
-      "name": "❄️Frozen Ice Fedora❄️",
-      "creator": "Next Generation UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 252,
-      "sources": [
-        "KW:frozen #21"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 21,
-      "breakout_score": 59.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/88769686764300"
-    },
-    {
-      "id": 17321891045,
-      "name": "black devil beret with Bows and horns",
-      "creator": "inveracity",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 5386,
-      "sources": [
-        "KW:horns #5"
-      ],
-      "keywords": [
-        "horns"
-      ],
-      "best_rank": 5,
-      "breakout_score": 59.0,
+      "best_rank": 2,
+      "breakout_score": 59.7,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/17321891045"
-    },
-    {
-      "id": 136002598008289,
-      "name": "The Dark Lord's Blade (AVA)",
-      "creator": "Animation vs Accessories (AvA)",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 766,
-      "sources": [
-        "KW:blade #20"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 20,
-      "breakout_score": 58.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/136002598008289"
-    },
-    {
-      "id": 85733097005136,
-      "name": "Goth DUEL Spiky Hanging Grunge Skull Keychain",
-      "creator": "DampCorner",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 406,
-      "sources": [
-        "KW:goth #21"
-      ],
-      "keywords": [
-        "goth"
-      ],
-      "best_rank": 21,
-      "breakout_score": 58.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/85733097005136"
-    },
-    {
-      "id": 80072356427081,
-      "name": "Teryx Beanie",
-      "creator": "6 ᅠ ᅠ",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 504,
-      "sources": [
-        "Day Rising #21"
-      ],
-      "keywords": [],
-      "best_rank": 21,
-      "breakout_score": 58.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/80072356427081"
-    },
-    {
-      "id": 100796445459743,
-      "name": "Desert Tan Tactical Utility Belt Military Duty Kit",
-      "creator": "Coast UGC",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 19,
-      "sources": [
-        "KW:desert #22"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 22,
-      "breakout_score": 57.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/100796445459743"
-    },
-    {
-      "id": 12399224634,
-      "name": "Desert Bundeswehr FAST Helmet",
-      "creator": "Foxtrot Arms",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 531,
-      "sources": [
-        "KW:desert #21"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 21,
-      "breakout_score": 57.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/12399224634"
+      "url": "https://www.roblox.com/catalog/108585254211944"
     },
     {
       "id": 132779076960661,
@@ -5381,18 +2563,79 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 96,
+      "favs": 97,
       "sources": [
-        "KW:cursed #22"
+        "KW:cursed #21"
       ],
       "keywords": [
         "cursed"
       ],
-      "best_rank": 22,
-      "breakout_score": 57.6,
+      "best_rank": 21,
+      "breakout_score": 59.6,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/132779076960661"
+    },
+    {
+      "id": 133234679850973,
+      "name": "Purple and Black Monarch Valk",
+      "creator": "Brushwork",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 105,
+      "favs": 657,
+      "sources": [
+        "Day Rising #20"
+      ],
+      "keywords": [],
+      "best_rank": 20,
+      "breakout_score": 59.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": false,
+      "url": "https://www.roblox.com/catalog/133234679850973"
+    },
+    {
+      "id": 97829151832247,
+      "name": "cute frosted gingerbread cat bonnet",
+      "creator": "fawnpet",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 484,
+      "sources": [
+        "KW:frost #21"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 21,
+      "breakout_score": 58.1,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/97829151832247"
+    },
+    {
+      "id": 138509996221745,
+      "name": "Red Knight Combi",
+      "creator": "Danalb UGC",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 95,
+      "favs": 21,
+      "sources": [
+        "KW:knight #22"
+      ],
+      "keywords": [
+        "knight"
+      ],
+      "best_rank": 22,
+      "breakout_score": 57.9,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/138509996221745"
     },
     {
       "id": 131770386517832,
@@ -5402,7 +2645,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Shoulder",
       "floor": 55,
       "price": 55,
-      "favs": 4456,
+      "favs": 4458,
       "sources": [
         "KW:knight #10"
       ],
@@ -5416,6 +2659,69 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/131770386517832"
     },
     {
+      "id": 103815529288099,
+      "name": "Curse Mark",
+      "creator": "[ Content Deleted 203002249 ]",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 2678,
+      "sources": [
+        "KW:cursed #16"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 16,
+      "breakout_score": 57.5,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/103815529288099"
+    },
+    {
+      "id": 101119051187182,
+      "name": "Clean Grey purple RedBull Motorcross Helmet",
+      "creator": "- Midnight-Studios -",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 1611,
+      "sources": [
+        "KW:helmet #19"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 19,
+      "breakout_score": 57.1,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/101119051187182"
+    },
+    {
+      "id": 90001040249317,
+      "name": "Shiesty Ski Mask YN Pro V1",
+      "creator": "Black_Market.",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 90,
+      "favs": 2415,
+      "sources": [
+        "KW:mask #17"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 17,
+      "breakout_score": 57.1,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/90001040249317"
+    },
+    {
       "id": 107573301072693,
       "name": ": Cursed Creepy Eyes",
       "creator": ": All Flesh Rots ୨*୧",
@@ -5423,7 +2729,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Face",
       "floor": 95,
       "price": 95,
-      "favs": 3129,
+      "favs": 3146,
       "sources": [
         "KW:cursed #15"
       ],
@@ -5431,31 +2737,52 @@ window.__DWANCHI_TRENDS__ = {
         "cursed"
       ],
       "best_rank": 15,
-      "breakout_score": 57.0,
+      "breakout_score": 56.9,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/107573301072693"
     },
     {
-      "id": 87473395488157,
-      "name": "Blade Dancer Right R6",
-      "creator": "BlackoutUGC",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 60,
-      "favs": 6097,
+      "id": 89067548784624,
+      "name": "Cartoony Foltyn Mask White",
+      "creator": "Cartoony Ugcs!",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 90,
+      "favs": 3212,
       "sources": [
-        "KW:blade #3"
+        "KW:mask #15"
       ],
       "keywords": [
-        "blade"
+        "mask"
       ],
-      "best_rank": 3,
-      "breakout_score": 57.0,
-      "low_fav_breakout": false,
+      "best_rank": 15,
+      "breakout_score": 56.6,
+      "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/87473395488157"
+      "url": "https://www.roblox.com/catalog/89067548784624"
+    },
+    {
+      "id": 95353365535806,
+      "name": "^ཀ^ pastel cupcake frosting in pink",
+      "creator": "kebyo",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 95,
+      "favs": 441,
+      "sources": [
+        "KW:frost #22"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 22,
+      "breakout_score": 56.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/95353365535806"
     },
     {
       "id": 93684902595797,
@@ -5465,7 +2792,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Shoulder",
       "floor": 55,
       "price": 95,
-      "favs": 2565,
+      "favs": 2587,
       "sources": [
         "KW:aura #17"
       ],
@@ -5473,33 +2800,10 @@ window.__DWANCHI_TRENDS__ = {
         "aura"
       ],
       "best_rank": 17,
-      "breakout_score": 56.4,
+      "breakout_score": 56.3,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/93684902595797"
-    },
-    {
-      "id": 90255318356340,
-      "name": "Balaclava Black Mask Tactical Goggles Distressed",
-      "creator": "Coast UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 90,
-      "favs": 6383,
-      "sources": [
-        "KW:mask #10",
-        "KW:tactical #2"
-      ],
-      "keywords": [
-        "mask",
-        "tactical"
-      ],
-      "best_rank": 2,
-      "breakout_score": 56.3,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/90255318356340"
     },
     {
       "id": 113936189730604,
@@ -5509,74 +2813,30 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Neck",
       "floor": 55,
       "price": 55,
-      "favs": 6550,
+      "favs": 6592,
       "sources": [
-        "Day Best #19",
-        "Week Best #12",
-        "KW:mask #1",
-        "KW:tactical #1"
+        "Day Best #15",
+        "Week Best #11",
+        "KW:mask #1"
       ],
       "keywords": [
-        "mask",
-        "tactical"
+        "mask"
       ],
       "best_rank": 1,
-      "breakout_score": 56.3,
+      "breakout_score": 56.1,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/113936189730604"
     },
     {
-      "id": 71736762903936,
-      "name": "Oracle Ethereal Gaian Cloak Cape | Black Gold",
-      "creator": "G A i A",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 987,
-      "sources": [
-        "KW:cloak #21"
-      ],
-      "keywords": [
-        "cloak"
-      ],
-      "best_rank": 21,
-      "breakout_score": 56.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/71736762903936"
-    },
-    {
-      "id": 105226437753080,
-      "name": "Miku's Pirate Blades",
-      "creator": "Birdy's clothing shop",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 65,
-      "favs": 13,
-      "sources": [
-        "KW:blade #23"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 23,
-      "breakout_score": 56.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/105226437753080"
-    },
-    {
-      "id": 134778385470845,
+      "id": 80694010890427,
       "name": "Teryx Beanie",
       "creator": "6 ᅠ ᅠ",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 506,
+      "favs": 510,
       "sources": [
         "Day Rising #22"
       ],
@@ -5585,70 +2845,28 @@ window.__DWANCHI_TRENDS__ = {
       "breakout_score": 56.0,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/134778385470845"
+      "url": "https://www.roblox.com/catalog/80694010890427"
     },
     {
-      "id": 105371807065439,
-      "name": "⏳ Spiked Purple Horns",
-      "creator": "Prime UGC!",
+      "id": 118197218764409,
+      "name": "Black Ski Mask Tan Face Red Eye",
+      "creator": "#BLACKOUT ENT",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
-      "price": 249,
-      "favs": 544,
+      "price": 105,
+      "favs": 71,
       "sources": [
-        "KW:horns #22"
+        "KW:mask #23"
       ],
       "keywords": [
-        "horns"
-      ],
-      "best_rank": 22,
-      "breakout_score": 55.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/105371807065439"
-    },
-    {
-      "id": 103815529288099,
-      "name": "Curse Mark",
-      "creator": "[ Content Deleted 203002249 ]",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 2675,
-      "sources": [
-        "KW:cursed #17"
-      ],
-      "keywords": [
-        "cursed"
-      ],
-      "best_rank": 17,
-      "breakout_score": 55.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/103815529288099"
-    },
-    {
-      "id": 119173200378198,
-      "name": "Red Vampire Monarch Cape",
-      "creator": "Toebuu",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 41,
-      "sources": [
-        "KW:monarch #23"
-      ],
-      "keywords": [
-        "monarch"
+        "mask"
       ],
       "best_rank": 23,
-      "breakout_score": 55.8,
+      "breakout_score": 55.7,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/119173200378198"
+      "url": "https://www.roblox.com/catalog/118197218764409"
     },
     {
       "id": 86390779578903,
@@ -5658,7 +2876,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Shoulder",
       "floor": 55,
       "price": 55,
-      "favs": 102,
+      "favs": 104,
       "sources": [
         "KW:aura #23"
       ],
@@ -5670,90 +2888,6 @@ window.__DWANCHI_TRENDS__ = {
       "low_fav_breakout": true,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/86390779578903"
-    },
-    {
-      "id": 82990049684177,
-      "name": "Desert Tan Tactical Military Scarf Cowl Mask",
-      "creator": "tappyslap",
-      "assetType": 42,
-      "slot": "Face",
-      "floor": 95,
-      "price": 95,
-      "favs": 104,
-      "sources": [
-        "KW:desert #23"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 23,
-      "breakout_score": 55.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/82990049684177"
-    },
-    {
-      "id": 15625910919,
-      "name": "Army Helmet",
-      "creator": "ps tactical",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 5521,
-      "sources": [
-        "KW:helmet #7"
-      ],
-      "keywords": [
-        "helmet"
-      ],
-      "best_rank": 7,
-      "breakout_score": 55.6,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/15625910919"
-    },
-    {
-      "id": 135857462982395,
-      "name": "Frozen Fedora",
-      "creator": "Classic Limiteds",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 144,
-      "sources": [
-        "KW:frozen #23"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 23,
-      "breakout_score": 55.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/135857462982395"
-    },
-    {
-      "id": 101119051187182,
-      "name": "Clean Grey purple RedBull Motorcross Helmet",
-      "creator": "- Midnight-Studios -",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1605,
-      "sources": [
-        "KW:helmet #20"
-      ],
-      "keywords": [
-        "helmet"
-      ],
-      "best_rank": 20,
-      "breakout_score": 55.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/101119051187182"
     },
     {
       "id": 94331025881670,
@@ -5777,142 +2911,77 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/94331025881670"
     },
     {
-      "id": 100005684353996,
-      "name": "Knight",
-      "creator": "Dodanuki UGC",
+      "id": 104182016113597,
+      "name": "Cute Pink Kawaii Fluffy Frosting Sprinkles Tail",
+      "creator": "Mewaul Army",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 140,
+      "favs": 353,
+      "sources": [
+        "KW:frost #23"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 23,
+      "breakout_score": 54.7,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/104182016113597"
+    },
+    {
+      "id": 95354532032715,
+      "name": "Black Iron Forged Knight Chestplate",
+      "creator": "† nocturne",
       "assetType": 45,
       "slot": "Front",
       "floor": 55,
       "price": 55,
-      "favs": 270,
+      "favs": 1868,
       "sources": [
-        "KW:knight #23"
+        "KW:knight #20"
       ],
       "keywords": [
         "knight"
       ],
-      "best_rank": 23,
-      "breakout_score": 55.0,
+      "best_rank": 20,
+      "breakout_score": 54.3,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/100005684353996"
+      "url": "https://www.roblox.com/catalog/95354532032715"
     },
     {
-      "id": 135559890234978,
-      "name": "⏳ Rainbow Animated Neon Fiery Horns",
-      "creator": "Aura Drops",
+      "id": 15625910919,
+      "name": "Army Helmet",
+      "creator": "ps tactical",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 5863,
+      "favs": 5527,
       "sources": [
-        "KW:horns #6"
+        "KW:helmet #8"
       ],
       "keywords": [
-        "horns"
+        "helmet"
       ],
-      "best_rank": 6,
-      "breakout_score": 54.8,
+      "best_rank": 8,
+      "breakout_score": 54.3,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/135559890234978"
+      "url": "https://www.roblox.com/catalog/15625910919"
     },
     {
-      "id": 83744891539048,
-      "name": "⛧pentagram forehead sigil in black",
-      "creator": "blankshell",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 350,
-      "sources": [
-        "KW:sigil #23"
-      ],
-      "keywords": [
-        "sigil"
-      ],
-      "best_rank": 23,
-      "breakout_score": 54.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/83744891539048"
-    },
-    {
-      "id": 122855531423397,
-      "name": "Strapped Tactical Shoulder Knife",
-      "creator": "Controller General",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 65,
-      "favs": 4489,
-      "sources": [
-        "KW:tactical #12"
-      ],
-      "keywords": [
-        "tactical"
-      ],
-      "best_rank": 12,
-      "breakout_score": 54.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/122855531423397"
-    },
-    {
-      "id": 109846586679793,
-      "name": "Betrayed 1x1x1x1 Cloak | Forsaken",
-      "creator": "Veloura's Ugc",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 881,
-      "sources": [
-        "KW:cloak #22"
-      ],
-      "keywords": [
-        "cloak"
-      ],
-      "best_rank": 22,
-      "breakout_score": 54.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/109846586679793"
-    },
-    {
-      "id": 75390563404923,
-      "name": "[ANIMATED] Cursed Blade",
-      "creator": "hav_iir",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 5014,
-      "sources": [
-        "KW:cursed #14",
-        "KW:blade #10"
-      ],
-      "keywords": [
-        "cursed",
-        "blade"
-      ],
-      "best_rank": 10,
-      "breakout_score": 54.6,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/75390563404923"
-    },
-    {
-      "id": 132556197006307,
-      "name": "Teryx Beanie",
+      "id": 94242886787992,
+      "name": "Celi Ski Goggles | Sideways",
       "creator": "6 ᅠ ᅠ",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 503,
+      "favs": 510,
       "sources": [
         "Day Rising #23"
       ],
@@ -5921,7 +2990,7 @@ window.__DWANCHI_TRENDS__ = {
       "breakout_score": 54.1,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/132556197006307"
+      "url": "https://www.roblox.com/catalog/94242886787992"
     },
     {
       "id": 111930050311091,
@@ -5945,301 +3014,25 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/111930050311091"
     },
     {
-      "id": 101640139046477,
-      "name": "Silver Star Cyber Sigil Crown 2.0",
-      "creator": "Khoi UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 3399,
-      "sources": [
-        "KW:sigil #16"
-      ],
-      "keywords": [
-        "sigil"
-      ],
-      "best_rank": 16,
-      "breakout_score": 54.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/101640139046477"
-    },
-    {
-      "id": 129014094570907,
-      "name": "Tactical Shotgun Sling Bag (Back)",
-      "creator": "Optic Enhancements",
+      "id": 88359947465336,
+      "name": ". ‿ ♡ yummy gingerbear frosting christmas corset !",
+      "creator": "dear dad",
       "assetType": 45,
       "slot": "Front",
       "floor": 55,
-      "price": 140,
-      "favs": 543,
+      "price": 75,
+      "favs": 121,
       "sources": [
-        "KW:tactical #23"
+        "KW:frost #24"
       ],
       "keywords": [
-        "tactical"
-      ],
-      "best_rank": 23,
-      "breakout_score": 54.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/129014094570907"
-    },
-    {
-      "id": 95384160412060,
-      "name": "drain gang fake blade(e) necklace",
-      "creator": "necros decay",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 55,
-      "favs": 15,
-      "sources": [
-        "KW:blade #24"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 24,
-      "breakout_score": 53.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/95384160412060"
-    },
-    {
-      "id": 123852450352032,
-      "name": "Glacial Crystal Scarf - Frozen in Eternity",
-      "creator": "ULTRA OFICIAL",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 55,
-      "favs": 24,
-      "sources": [
-        "KW:frozen #24"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 24,
-      "breakout_score": 53.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/123852450352032"
-    },
-    {
-      "id": 98220489861265,
-      "name": "Emo Goth Skull Distressed Torn Scarf Red",
-      "creator": "Only Emo Gothic",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 55,
-      "favs": 2372,
-      "sources": [
-        "KW:goth #19"
-      ],
-      "keywords": [
-        "goth"
-      ],
-      "best_rank": 19,
-      "breakout_score": 53.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/98220489861265"
-    },
-    {
-      "id": 95505790039368,
-      "name": "onyx heart & blade chain",
-      "creator": "OBSCURE DESIGNZ",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 1083,
-      "sources": [
-        "KW:blade #22"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 22,
-      "breakout_score": 53.8,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/95505790039368"
-    },
-    {
-      "id": 117021544168081,
-      "name": "christmas hat with bow ♡",
-      "creator": "Few Bux's UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 6030,
-      "sources": [
-        "Day Best #8",
-        "Week Best #9",
-        "Day Rising #34",
-        "KW:christmas #6"
-      ],
-      "keywords": [
-        "christmas"
-      ],
-      "best_rank": 6,
-      "breakout_score": 53.7,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/117021544168081"
-    },
-    {
-      "id": 126042850945182,
-      "name": "[Floor] Gold Time Aura",
-      "creator": "Drip Rush",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 124,
-      "sources": [
-        "KW:aura #24"
-      ],
-      "keywords": [
-        "aura"
+        "frost"
       ],
       "best_rank": 24,
       "breakout_score": 53.6,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/126042850945182"
-    },
-    {
-      "id": 99883758077787,
-      "name": "Moonshard Valk",
-      "creator": "JuiceStudio",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 700000,
-      "favs": 640,
-      "sources": [
-        "Day Best #23"
-      ],
-      "keywords": [],
-      "best_rank": 23,
-      "breakout_score": 53.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/99883758077787"
-    },
-    {
-      "id": 10120248293,
-      "name": "Monarchs's Laurel - Gold",
-      "creator": "deerdharok",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 2031,
-      "sources": [
-        "KW:monarch #20"
-      ],
-      "keywords": [
-        "monarch"
-      ],
-      "best_rank": 20,
-      "breakout_score": 53.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/10120248293"
-    },
-    {
-      "id": 136009314414206,
-      "name": "White and Gold Starlight Crown",
-      "creator": "bucket",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 688,
-      "sources": [
-        "KW:crown #23"
-      ],
-      "keywords": [
-        "crown"
-      ],
-      "best_rank": 23,
-      "breakout_score": 53.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/136009314414206"
-    },
-    {
-      "id": 89067548784624,
-      "name": "Cartoony Foltyn Mask White",
-      "creator": "Cartoony Ugcs!",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 90,
-      "favs": 3210,
-      "sources": [
-        "KW:mask #17"
-      ],
-      "keywords": [
-        "mask"
-      ],
-      "best_rank": 17,
-      "breakout_score": 53.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/89067548784624"
-    },
-    {
-      "id": 86503301869769,
-      "name": "Christmas",
-      "creator": "Coast UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1220,
-      "sources": [
-        "Day Best #49",
-        "Week Best #54",
-        "KW:christmas #22"
-      ],
-      "keywords": [
-        "christmas"
-      ],
-      "best_rank": 22,
-      "breakout_score": 53.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/86503301869769"
-    },
-    {
-      "id": 73030269424313,
-      "name": "[ANIMATED] Devil & Angel Wings V3",
-      "creator": "hav_iir",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 140,
-      "favs": 2907,
-      "sources": [
-        "KW:wings #18"
-      ],
-      "keywords": [
-        "wings"
-      ],
-      "best_rank": 18,
-      "breakout_score": 53.2,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/73030269424313"
+      "url": "https://www.roblox.com/catalog/88359947465336"
     },
     {
       "id": 89754389040466,
@@ -6249,7 +3042,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Neck",
       "floor": 55,
       "price": 55,
-      "favs": 3260,
+      "favs": 3269,
       "sources": [
         "KW:chains #17"
       ],
@@ -6263,67 +3056,46 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/89754389040466"
     },
     {
-      "id": 122776318835788,
-      "name": "Vulkan-5 Ballistic helmet (visor lifted)",
-      "creator": "HSST Federation",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 1271,
-      "sources": [
-        "KW:visor #22"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 22,
-      "breakout_score": 53.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/122776318835788"
-    },
-    {
-      "id": 109349282861393,
-      "name": "ᨳ dreamy unicorn princess horn pastel sprinkles",
-      "creator": "tinsier",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 3018,
-      "sources": [
-        "KW:horns #18"
-      ],
-      "keywords": [
-        "horns"
-      ],
-      "best_rank": 18,
-      "breakout_score": 52.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/109349282861393"
-    },
-    {
-      "id": 17046896957,
-      "name": "Beast Monarch Fur Shoulder",
-      "creator": "minaarex",
-      "assetType": 44,
-      "slot": "Shoulder",
+      "id": 100005684353996,
+      "name": "Knight",
+      "creator": "Dodanuki UGC",
+      "assetType": 45,
+      "slot": "Front",
       "floor": 55,
-      "price": 85,
-      "favs": 388,
+      "price": 55,
+      "favs": 274,
       "sources": [
-        "KW:monarch #24"
+        "KW:knight #24"
       ],
       "keywords": [
-        "monarch"
+        "knight"
       ],
       "best_rank": 24,
+      "breakout_score": 53.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/100005684353996"
+    },
+    {
+      "id": 122106343482288,
+      "name": "Angel Wing Hair Clip in White",
+      "creator": "TEEZE",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 2266,
+      "sources": [
+        "KW:wings #20"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 20,
       "breakout_score": 52.6,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/17046896957"
+      "url": "https://www.roblox.com/catalog/122106343482288"
     },
     {
       "id": 127292540343907,
@@ -6347,79 +3119,14 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/127292540343907"
     },
     {
-      "id": 95354532032715,
-      "name": "Black Iron Forged Knight Chestplate",
-      "creator": "† nocturne",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 1866,
-      "sources": [
-        "KW:knight #21"
-      ],
-      "keywords": [
-        "knight"
-      ],
-      "best_rank": 21,
-      "breakout_score": 52.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/95354532032715"
-    },
-    {
-      "id": 87011934138281,
-      "name": "Yearn quote | emo, vkey, moe, goth",
-      "creator": "UGC deluxe",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 55,
-      "favs": 1447,
-      "sources": [
-        "KW:goth #22"
-      ],
-      "keywords": [
-        "goth"
-      ],
-      "best_rank": 22,
-      "breakout_score": 52.4,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/87011934138281"
-    },
-    {
-      "id": 126569274661003,
-      "name": "Christmas Santa Hat",
-      "creator": "Santii UGC",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 4101,
-      "sources": [
-        "Day Best #42",
-        "Week Best #34",
-        "KW:christmas #15"
-      ],
-      "keywords": [
-        "christmas"
-      ],
-      "best_rank": 15,
-      "breakout_score": 52.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/126569274661003"
-    },
-    {
-      "id": 97354681168246,
+      "id": 116363755762152,
       "name": "Teryx Beanie",
       "creator": "6 ᅠ ᅠ",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 503,
+      "favs": 506,
       "sources": [
         "Day Rising #24"
       ],
@@ -6428,91 +3135,28 @@ window.__DWANCHI_TRENDS__ = {
       "breakout_score": 52.2,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/97354681168246"
+      "url": "https://www.roblox.com/catalog/116363755762152"
     },
     {
-      "id": 83104465831644,
-      "name": "R6 1.0 Goth Girl Femme Soule Collar",
-      "creator": "Orca 1.0 UGC Official",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 55,
-      "favs": 559,
-      "sources": [
-        "KW:goth #24"
-      ],
-      "keywords": [
-        "goth"
-      ],
-      "best_rank": 24,
-      "breakout_score": 52.0,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/83104465831644"
-    },
-    {
-      "id": 108040522730994,
-      "name": "White Iron Horns",
-      "creator": "cvrsee.",
+      "id": 77858939300925,
+      "name": "Sweet Sprinkled Frosting On Your Head",
+      "creator": "#bunie",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 35,
+      "favs": 24,
       "sources": [
-        "KW:horns #25"
+        "KW:frost #25"
       ],
       "keywords": [
-        "horns"
+        "frost"
       ],
       "best_rank": 25,
       "breakout_score": 51.9,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/108040522730994"
-    },
-    {
-      "id": 122786930779173,
-      "name": "[🌟 Glowing Emissive] 🧊 Christmas Frozen Ice Horn",
-      "creator": "Prime UGC!",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 500,
-      "favs": 42,
-      "sources": [
-        "KW:frozen #25"
-      ],
-      "keywords": [
-        "frozen"
-      ],
-      "best_rank": 25,
-      "breakout_score": 51.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/122786930779173"
-    },
-    {
-      "id": 72529450074488,
-      "name": "Holdable Red Dual-Bladed Laser Saber Sword",
-      "creator": "Maxxell",
-      "assetType": 46,
-      "slot": "Back",
-      "floor": 140,
-      "price": 140,
-      "favs": 4188,
-      "sources": [
-        "KW:blade #15"
-      ],
-      "keywords": [
-        "blade"
-      ],
-      "best_rank": 15,
-      "breakout_score": 51.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/72529450074488"
+      "url": "https://www.roblox.com/catalog/77858939300925"
     },
     {
       "id": 77212552394175,
@@ -6522,7 +3166,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 642,
+      "favs": 643,
       "sources": [
         "KW:helmet #24"
       ],
@@ -6536,151 +3180,88 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/77212552394175"
     },
     {
-      "id": 118100454317283,
-      "name": "Galaxy Charm Stacked Necklaces Emo Goth Silver",
-      "creator": "Only Emo Gothic",
-      "assetType": 43,
-      "slot": "Neck",
-      "floor": 55,
-      "price": 55,
-      "favs": 3248,
-      "sources": [
-        "KW:goth #18"
-      ],
-      "keywords": [
-        "goth"
-      ],
-      "best_rank": 18,
-      "breakout_score": 51.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/118100454317283"
-    },
-    {
-      "id": 82942329628640,
-      "name": "Rolled Up Shiesty Ski Mask",
-      "creator": "Trap Archives",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 6743,
-      "sources": [
-        "KW:mask #4"
-      ],
-      "keywords": [
-        "mask"
-      ],
-      "best_rank": 4,
-      "breakout_score": 51.7,
-      "low_fav_breakout": false,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/82942329628640"
-    },
-    {
-      "id": 108562445523930,
-      "name": "Y2K Cyber Sigil Heart Back Tattoo [Black]",
-      "creator": "DollHouse Co.",
+      "id": 126042850945182,
+      "name": "[Floor] Gold Time Aura",
+      "creator": "Drip Rush",
       "assetType": 47,
       "slot": "Waist",
       "floor": 65,
       "price": 65,
-      "favs": 2901,
+      "favs": 124,
       "sources": [
-        "KW:sigil #19"
+        "KW:aura #25"
       ],
       "keywords": [
-        "sigil"
+        "aura"
       ],
-      "best_rank": 19,
+      "best_rank": 25,
       "breakout_score": 51.6,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/108562445523930"
+      "url": "https://www.roblox.com/catalog/126042850945182"
     },
     {
-      "id": 96050229412902,
-      "name": "Monarch HGU-55",
-      "creator": "BloKrispies",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 156,
+      "id": 139081587496666,
+      "name": "[Animated] Sky Blue Starry Heart Aura",
+      "creator": "MFSC Ugc",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 695,
       "sources": [
-        "KW:monarch #25"
+        "KW:aura #24"
       ],
       "keywords": [
-        "monarch"
+        "aura"
       ],
-      "best_rank": 25,
+      "best_rank": 24,
       "breakout_score": 51.5,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/96050229412902"
+      "url": "https://www.roblox.com/catalog/139081587496666"
     },
     {
-      "id": 129167667943121,
-      "name": "Black Sigil Spiked Vintage Leather Newspaper Cap",
-      "creator": "aftertone",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 95,
-      "favs": 157,
+      "id": 73030269424313,
+      "name": "[ANIMATED] Devil & Angel Wings V3",
+      "creator": "hav_iir",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 140,
+      "favs": 3039,
       "sources": [
-        "KW:sigil #25"
+        "KW:wings #19"
       ],
       "keywords": [
-        "sigil"
+        "wings"
       ],
-      "best_rank": 25,
-      "breakout_score": 51.5,
+      "best_rank": 19,
+      "breakout_score": 51.0,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/129167667943121"
+      "url": "https://www.roblox.com/catalog/73030269424313"
     },
     {
-      "id": 15176373664,
-      "name": "Green DOOM Cloak",
-      "creator": "Wabbit UGC",
+      "id": 90804131036308,
+      "name": "Blue Fire Knight Cape",
+      "creator": "Rektway",
       "assetType": 46,
       "slot": "Back",
       "floor": 140,
-      "price": 140,
-      "favs": 3965,
+      "price": 145,
+      "favs": 2302,
       "sources": [
-        "KW:cloak #16"
+        "KW:knight #21"
       ],
       "keywords": [
-        "cloak"
-      ],
-      "best_rank": 16,
-      "breakout_score": 51.5,
-      "low_fav_breakout": true,
-      "copyright_clean_title": false,
-      "url": "https://www.roblox.com/catalog/15176373664"
-    },
-    {
-      "id": 14402116472,
-      "name": "Y2K Neon Green Drip Visor",
-      "creator": "Luka's Workshop",
-      "assetType": 42,
-      "slot": "Face",
-      "floor": 95,
-      "price": 95,
-      "favs": 2209,
-      "sources": [
-        "KW:visor #21"
-      ],
-      "keywords": [
-        "visor"
+        "knight"
       ],
       "best_rank": 21,
-      "breakout_score": 51.2,
+      "breakout_score": 50.8,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/14402116472"
+      "url": "https://www.roblox.com/catalog/90804131036308"
     },
     {
       "id": 92538521686806,
@@ -6690,7 +3271,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Neck",
       "floor": 55,
       "price": 55,
-      "favs": 6466,
+      "favs": 6579,
       "sources": [
         "KW:y2k #6"
       ],
@@ -6698,125 +3279,41 @@ window.__DWANCHI_TRENDS__ = {
         "y2k"
       ],
       "best_rank": 6,
-      "breakout_score": 51.2,
+      "breakout_score": 50.5,
       "low_fav_breakout": false,
       "copyright_clean_title": true,
       "url": "https://www.roblox.com/catalog/92538521686806"
     },
     {
-      "id": 107574596420190,
-      "name": "Red Bandit Cloak",
-      "creator": "Optic Enhancements",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 1305,
-      "sources": [
-        "KW:cloak #23"
-      ],
-      "keywords": [
-        "cloak"
-      ],
-      "best_rank": 23,
-      "breakout_score": 51.1,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/107574596420190"
-    },
-    {
-      "id": 123281214791315,
-      "name": "Mafioso Frozen Soul Accurate Face",
-      "creator": "ShirnaKusakabe",
-      "assetType": 42,
-      "slot": "Face",
+      "id": 82942329628640,
+      "name": "Rolled Up Shiesty Ski Mask",
+      "creator": "Trap Archives",
+      "assetType": 8,
+      "slot": "Hat",
       "floor": 95,
-      "price": 90,
-      "favs": 3406,
+      "price": 95,
+      "favs": 6761,
       "sources": [
-        "KW:frozen #18"
+        "KW:mask #5"
       ],
       "keywords": [
-        "frozen"
+        "mask"
       ],
-      "best_rank": 18,
-      "breakout_score": 51.0,
-      "low_fav_breakout": true,
+      "best_rank": 5,
+      "breakout_score": 50.5,
+      "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/123281214791315"
+      "url": "https://www.roblox.com/catalog/82942329628640"
     },
     {
-      "id": 101097110784408,
-      "name": "Black Sigil Gothic Esoteric Handheld Duffel Bag",
-      "creator": "lawofattraction",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 866,
-      "sources": [
-        "KW:sigil #24"
-      ],
-      "keywords": [
-        "sigil"
-      ],
-      "best_rank": 24,
-      "breakout_score": 50.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/101097110784408"
-    },
-    {
-      "id": 93859735826910,
-      "name": "Black Military Tactical Battle Belt Kit",
-      "creator": "Effort UGC",
-      "assetType": 47,
-      "slot": "Waist",
-      "floor": 65,
-      "price": 65,
-      "favs": 386,
-      "sources": [
-        "KW:tactical #25"
-      ],
-      "keywords": [
-        "tactical"
-      ],
-      "best_rank": 25,
-      "breakout_score": 50.7,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/93859735826910"
-    },
-    {
-      "id": 95778132742041,
-      "name": "Wings",
-      "creator": "mudspook",
-      "assetType": 44,
-      "slot": "Shoulder",
-      "floor": 55,
-      "price": 140,
-      "favs": 2765,
-      "sources": [
-        "KW:wings #20"
-      ],
-      "keywords": [
-        "wings"
-      ],
-      "best_rank": 20,
-      "breakout_score": 50.6,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/95778132742041"
-    },
-    {
-      "id": 87114942575211,
+      "id": 80072356427081,
       "name": "Teryx Beanie",
       "creator": "6 ᅠ ᅠ",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 501,
+      "favs": 504,
       "sources": [
         "Day Rising #25"
       ],
@@ -6825,49 +3322,28 @@ window.__DWANCHI_TRENDS__ = {
       "breakout_score": 50.3,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/87114942575211"
+      "url": "https://www.roblox.com/catalog/80072356427081"
     },
     {
-      "id": 12415914376,
-      "name": "Desert Bundeswehr APC Vest",
-      "creator": "Foxtrot Arms",
-      "assetType": 45,
-      "slot": "Front",
-      "floor": 55,
-      "price": 55,
-      "favs": 502,
-      "sources": [
-        "KW:desert #25"
-      ],
-      "keywords": [
-        "desert"
-      ],
-      "best_rank": 25,
-      "breakout_score": 50.3,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/12415914376"
-    },
-    {
-      "id": 80136370097144,
-      "name": "Sunraku Togetsu (Moon Blade)",
-      "creator": "Valexi",
+      "id": 118999287920689,
+      "name": "Metallic Y2k grunge Aluminum Side Chains",
+      "creator": "Mythical Slayys",
       "assetType": 47,
       "slot": "Waist",
       "floor": 65,
-      "price": 140,
-      "favs": 520,
+      "price": 65,
+      "favs": 1518,
       "sources": [
-        "KW:blade #25"
+        "KW:chains #23"
       ],
       "keywords": [
-        "blade"
+        "chains"
       ],
-      "best_rank": 25,
-      "breakout_score": 50.2,
+      "best_rank": 23,
+      "breakout_score": 50.3,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/80136370097144"
+      "url": "https://www.roblox.com/catalog/118999287920689"
     },
     {
       "id": 82271587901691,
@@ -6877,7 +3353,7 @@ window.__DWANCHI_TRENDS__ = {
       "slot": "Back",
       "floor": 140,
       "price": 115,
-      "favs": 5087,
+      "favs": 5101,
       "sources": [
         "KW:cursed #13"
       ],
@@ -6891,88 +3367,3347 @@ window.__DWANCHI_TRENDS__ = {
       "url": "https://www.roblox.com/catalog/82271587901691"
     },
     {
-      "id": 72996843143848,
-      "name": "Crown of the Frozen North",
-      "creator": "Omen's Events",
+      "id": 96772157936324,
+      "name": "Frosted Yule Crown 🎄",
+      "creator": "1CCU Studios",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
-      "price": 100,
-      "favs": 7,
+      "price": 1161633,
+      "favs": 9,
       "sources": [
-        "KW:frozen #26"
+        "KW:frost #26"
       ],
       "keywords": [
-        "frozen"
+        "frost"
       ],
       "best_rank": 26,
       "breakout_score": 50.0,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/72996843143848"
+      "url": "https://www.roblox.com/catalog/96772157936324"
     },
     {
-      "id": 96125744091718,
-      "name": "Black Dark Monarch Cape",
-      "creator": "Toebuu",
+      "id": 75390563404923,
+      "name": "[ANIMATED] Cursed Blade",
+      "creator": "hav_iir",
       "assetType": 46,
       "slot": "Back",
       "floor": 140,
       "price": 140,
-      "favs": 10,
+      "favs": 5024,
       "sources": [
-        "KW:monarch #26"
+        "KW:cursed #14"
       ],
       "keywords": [
-        "monarch"
+        "cursed"
       ],
-      "best_rank": 26,
-      "breakout_score": 50.0,
-      "low_fav_breakout": true,
+      "best_rank": 14,
+      "breakout_score": 49.2,
+      "low_fav_breakout": false,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/96125744091718"
+      "url": "https://www.roblox.com/catalog/75390563404923"
     },
     {
-      "id": 95269442158911,
-      "name": "Protogen Visor | Retrowave",
-      "creator": "fikofoxx's suit shop",
-      "assetType": 8,
-      "slot": "Hat",
-      "floor": 95,
-      "price": 105,
-      "favs": 620,
-      "sources": [
-        "KW:visor #25"
-      ],
-      "keywords": [
-        "visor"
-      ],
-      "best_rank": 25,
-      "breakout_score": 49.9,
-      "low_fav_breakout": true,
-      "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/95269442158911"
-    },
-    {
-      "id": 122106343482288,
-      "name": "Angel Wing Hair Clip in White",
-      "creator": "TEEZE",
+      "id": 117021544168081,
+      "name": "christmas hat with bow ♡",
+      "creator": "Few Bux's UGC",
       "assetType": 8,
       "slot": "Hat",
       "floor": 95,
       "price": 95,
-      "favs": 2131,
+      "favs": 6216,
       "sources": [
-        "KW:wings #22"
+        "Day Best #10",
+        "Week Best #9"
+      ],
+      "keywords": [],
+      "best_rank": 9,
+      "breakout_score": 49.2,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/117021544168081"
+    },
+    {
+      "id": 125090100414498,
+      "name": "Bikelife Helmet Fullface Ultra Rydr Replica Black",
+      "creator": "#2KZY",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 275,
+      "sources": [
+        "KW:helmet #26"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 26,
+      "breakout_score": 49.1,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/125090100414498"
+    },
+    {
+      "id": 125803056444891,
+      "name": "Zodiac Capricorn Purple Cursed Siren Goat Tail",
+      "creator": "Embryo",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 140,
+      "favs": 293,
+      "sources": [
+        "KW:cursed #26"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 26,
+      "breakout_score": 49.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/125803056444891"
+    },
+    {
+      "id": 116475119442061,
+      "name": "Glitched Polygon White Mask Black Eyes",
+      "creator": "Chaotiq",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 5612,
+      "sources": [
+        "KW:mask #12"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 12,
+      "breakout_score": 48.8,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/116475119442061"
+    },
+    {
+      "id": 95778132742041,
+      "name": "Wings",
+      "creator": "mudspook",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 140,
+      "favs": 2833,
+      "sources": [
+        "KW:wings #21"
       ],
       "keywords": [
         "wings"
       ],
-      "best_rank": 22,
-      "breakout_score": 49.8,
+      "best_rank": 21,
+      "breakout_score": 48.7,
       "low_fav_breakout": true,
       "copyright_clean_title": true,
-      "url": "https://www.roblox.com/catalog/122106343482288"
+      "url": "https://www.roblox.com/catalog/95778132742041"
+    },
+    {
+      "id": 118151825099730,
+      "name": "Knight",
+      "creator": "Dodanuki UGC",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 55,
+      "favs": 469,
+      "sources": [
+        "KW:knight #26"
+      ],
+      "keywords": [
+        "knight"
+      ],
+      "best_rank": 26,
+      "breakout_score": 48.4,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/118151825099730"
+    },
+    {
+      "id": 134778385470845,
+      "name": "Teryx Beanie",
+      "creator": "6 ᅠ ᅠ",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 506,
+      "sources": [
+        "Day Rising #26"
+      ],
+      "keywords": [],
+      "best_rank": 26,
+      "breakout_score": 48.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/134778385470845"
+    },
+    {
+      "id": 129712802347221,
+      "name": "Soul Knight Helmet V2",
+      "creator": "Broken Order",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 5235,
+      "sources": [
+        "KW:knight #14"
+      ],
+      "keywords": [
+        "knight"
+      ],
+      "best_rank": 14,
+      "breakout_score": 48.2,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/129712802347221"
+    },
+    {
+      "id": 133479905800930,
+      "name": "F.C Frost Angel Mask 🎭",
+      "creator": "Campany",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 17,
+      "sources": [
+        "KW:frost #27"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 27,
+      "breakout_score": 47.9,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/133479905800930"
+    },
+    {
+      "id": 90001829954539,
+      "name": "Cursed Hanging Gothic Skull",
+      "creator": "x3 Designs",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 65,
+      "favs": 1269,
+      "sources": [
+        "KW:cursed #25"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 25,
+      "breakout_score": 47.6,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/90001829954539"
+    },
+    {
+      "id": 385892357,
+      "name": "Tix Vision Goggles",
+      "creator": "Roblox",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 15000,
+      "favs": 2319,
+      "sources": [
+        "Day Best #23"
+      ],
+      "keywords": [],
+      "best_rank": 23,
+      "breakout_score": 47.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/385892357"
+    },
+    {
+      "id": 90255318356340,
+      "name": "Balaclava Black Mask Tactical Goggles Distressed",
+      "creator": "Coast UGC",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 90,
+      "favs": 6400,
+      "sources": [
+        "KW:mask #10"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 10,
+      "breakout_score": 47.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/90255318356340"
+    },
+    {
+      "id": 129278995181160,
+      "name": "Christmas Hat Dark Red Santa New Year Natal 🎅",
+      "creator": "Chibi Couture",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 3650,
+      "sources": [
+        "Week Best #20"
+      ],
+      "keywords": [],
+      "best_rank": 20,
+      "breakout_score": 46.9,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/129278995181160"
+    },
+    {
+      "id": 108525494404332,
+      "name": "Tactical Snow White FAST Helmet",
+      "creator": "Sela UGC's",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 1593,
+      "sources": [
+        "KW:helmet #25"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 25,
+      "breakout_score": 46.5,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/108525494404332"
+    },
+    {
+      "id": 107448001621585,
+      "name": "♡.' stockholm y2k white polka dot cute city bag",
+      "creator": "aureola.",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 55,
+      "favs": 5822,
+      "sources": [
+        "KW:y2k #13"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 13,
+      "breakout_score": 46.5,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/107448001621585"
+    },
+    {
+      "id": 132556197006307,
+      "name": "Teryx Beanie",
+      "creator": "6 ᅠ ᅠ",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 503,
+      "sources": [
+        "Day Rising #27"
+      ],
+      "keywords": [],
+      "best_rank": 27,
+      "breakout_score": 46.4,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/132556197006307"
+    },
+    {
+      "id": 72034106330136,
+      "name": "Dark Knight Pauldrons",
+      "creator": "Jarmo's Community",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 6318,
+      "sources": [
+        "KW:knight #11"
+      ],
+      "keywords": [
+        "knight"
+      ],
+      "best_rank": 11,
+      "breakout_score": 46.3,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/72034106330136"
+    },
+    {
+      "id": 132084475511258,
+      "name": ". ‿ ♡ frosted sprinkle christmas tree cookie bow !",
+      "creator": "dear dad",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 44,
+      "sources": [
+        "KW:frost #28"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 28,
+      "breakout_score": 45.9,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/132084475511258"
+    },
+    {
+      "id": 81964730609735,
+      "name": "Military Camo Helmet Sand Army War Ops",
+      "creator": "Only Costumes",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 695,
+      "sources": [
+        "KW:helmet #27"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 27,
+      "breakout_score": 45.8,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/81964730609735"
+    },
+    {
+      "id": 139923143384643,
+      "name": "wings",
+      "creator": "Dodanuki UGC",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 5182,
+      "sources": [
+        "KW:wings #16"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 16,
+      "breakout_score": 45.8,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/139923143384643"
+    },
+    {
+      "id": 124782115160264,
+      "name": "[ANIMATED] Cursed Blade V2",
+      "creator": "hav_iir",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 117,
+      "sources": [
+        "KW:cursed #28"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 28,
+      "breakout_score": 45.6,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/124782115160264"
+    },
+    {
+      "id": 125595815252435,
+      "name": "Glitched Knight Armor - Left Pauldron [1.0]",
+      "creator": "Chaotiq",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 2893,
+      "sources": [
+        "KW:knight #23"
+      ],
+      "keywords": [
+        "knight"
+      ],
+      "best_rank": 23,
+      "breakout_score": 45.2,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/125595815252435"
+    },
+    {
+      "id": 129318860590830,
+      "name": "Black Tactical Military Helmet w Mask & Goggles",
+      "creator": "aftertone",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 314,
+      "sources": [
+        "KW:helmet #28"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 28,
+      "breakout_score": 45.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/129318860590830"
+    },
+    {
+      "id": 113933545818013,
+      "name": "Demon Black Wings",
+      "creator": "Kairo Acessories",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 140,
+      "favs": 1501,
+      "sources": [
+        "KW:wings #26"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 26,
+      "breakout_score": 45.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/113933545818013"
+    },
+    {
+      "id": 79526523831550,
+      "name": "☆ Gold Pretty Sparkle Waist Chain",
+      "creator": "Mind & Beauty",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 65,
+      "favs": 4468,
+      "sources": [
+        "KW:chains #19"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 19,
+      "breakout_score": 44.9,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/79526523831550"
+    },
+    {
+      "id": 133529609574592,
+      "name": "wings",
+      "creator": "Dodanuki UGC",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 4832,
+      "sources": [
+        "KW:wings #18"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 18,
+      "breakout_score": 44.7,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/133529609574592"
+    },
+    {
+      "id": 97354681168246,
+      "name": "Teryx Beanie",
+      "creator": "6 ᅠ ᅠ",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 503,
+      "sources": [
+        "Day Rising #28"
+      ],
+      "keywords": [],
+      "best_rank": 28,
+      "breakout_score": 44.5,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/97354681168246"
+    },
+    {
+      "id": 71870975243694,
+      "name": "White Leopard Print Y2k Beanie",
+      "creator": "M11!",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 3886,
+      "sources": [
+        "KW:y2k #21"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 21,
+      "breakout_score": 44.5,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/71870975243694"
+    },
+    {
+      "id": 111646016281767,
+      "name": "Stars Aura - Yellow",
+      "creator": "Grame",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 1131,
+      "sources": [
+        "KW:aura #27"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 27,
+      "breakout_score": 44.4,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/111646016281767"
+    },
+    {
+      "id": 123725951778786,
+      "name": "Christmas",
+      "creator": "50k Christmas",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 7962,
+      "sources": [
+        "Day Best #7",
+        "Week Best #4"
+      ],
+      "keywords": [],
+      "best_rank": 4,
+      "breakout_score": 44.1,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/123725951778786"
+    },
+    {
+      "id": 117218817568545,
+      "name": "3.0 Snow Cannon Frosted Winter Cloak - blue",
+      "creator": "Enchanted Radiance",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 33,
+      "sources": [
+        "KW:frost #29"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 29,
+      "breakout_score": 43.9,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/117218817568545"
+    },
+    {
+      "id": 129375656926682,
+      "name": "Ikari Saint Divine Cursed Stitches",
+      "creator": "INWHITE",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 4392,
+      "sources": [
+        "KW:cursed #20"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 20,
+      "breakout_score": 43.8,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/129375656926682"
+    },
+    {
+      "id": 111044849661542,
+      "name": "Fast Military Helmet",
+      "creator": "DuoBloom",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 8385,
+      "sources": [
+        "KW:helmet #2"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 2,
+      "breakout_score": 43.2,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/111044849661542"
+    },
+    {
+      "id": 136603749391589,
+      "name": "3.0 Puffer Vest Hood White Cleezy Warm Jacket Y2K",
+      "creator": "Coast UGC",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 55,
+      "favs": 5494,
+      "sources": [
+        "KW:y2k #17"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 17,
+      "breakout_score": 43.1,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/136603749391589"
+    },
+    {
+      "id": 117062582557294,
+      "name": "🍀Astronaut Cat Helmet(Frutiger Aero Eco)",
+      "creator": "LILY & LIFFY",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 3479,
+      "sources": [
+        "KW:helmet #23"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 23,
+      "breakout_score": 43.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/117062582557294"
+    },
+    {
+      "id": 80070678526794,
+      "name": "Iron Forged Knight Chestplate",
+      "creator": "Knertens Forge",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 55,
+      "favs": 1634,
+      "sources": [
+        "KW:knight #27"
+      ],
+      "keywords": [
+        "knight"
+      ],
+      "best_rank": 27,
+      "breakout_score": 42.8,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/80070678526794"
+    },
+    {
+      "id": 98457274089411,
+      "name": "Jeffy's Skate Helmet",
+      "creator": "Official SML Studios",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 437,
+      "sources": [
+        "KW:helmet #29"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 29,
+      "breakout_score": 42.7,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/98457274089411"
+    },
+    {
+      "id": 87114942575211,
+      "name": "Teryx Beanie",
+      "creator": "6 ᅠ ᅠ",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 501,
+      "sources": [
+        "Day Rising #29"
+      ],
+      "keywords": [],
+      "best_rank": 29,
+      "breakout_score": 42.5,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/87114942575211"
+    },
+    {
+      "id": 135867224950531,
+      "name": "Glitched Knight Armor - Helmet (for lower faces)",
+      "creator": "Chaotiq",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 2895,
+      "sources": [
+        "KW:knight #25"
+      ],
+      "keywords": [
+        "knight"
+      ],
+      "best_rank": 25,
+      "breakout_score": 42.0,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/135867224950531"
+    },
+    {
+      "id": 113952738867144,
+      "name": "Royal Knight Coat - White Black",
+      "creator": "TryHard Style",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 145,
+      "favs": 39,
+      "sources": [
+        "KW:knight #30"
+      ],
+      "keywords": [
+        "knight"
+      ],
+      "best_rank": 30,
+      "breakout_score": 41.9,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/113952738867144"
+    },
+    {
+      "id": 134058863242910,
+      "name": ". ‿ ♡ frosted sprinkle christmas tree cookie dress",
+      "creator": "dear dad",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 75,
+      "favs": 50,
+      "sources": [
+        "KW:frost #30"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 30,
+      "breakout_score": 41.9,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/134058863242910"
+    },
+    {
+      "id": 135043010030681,
+      "name": ": ♡ white cupcake frosting swirl w/ strawberry . ˖",
+      "creator": "ows",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 6754,
+      "sources": [
+        "KW:frost #13"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 13,
+      "breakout_score": 41.8,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/135043010030681"
+    },
+    {
+      "id": 107718130950152,
+      "name": "Black and White Rivals Chain",
+      "creator": "hubrls",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 270,
+      "sources": [
+        "KW:chains #30"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 30,
+      "breakout_score": 41.2,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/107718130950152"
+    },
+    {
+      "id": 116959444437099,
+      "name": "Sasuke Curse Mark",
+      "creator": "Dao UGC",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 100,
+      "favs": 395,
+      "sources": [
+        "KW:cursed #30"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 30,
+      "breakout_score": 40.9,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/116959444437099"
+    },
+    {
+      "id": 125265342152421,
+      "name": "Helmet Protogen White - Black [ Shiny ]",
+      "creator": "TenuiCreater",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 450,
+      "sources": [
+        "KW:helmet #30"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 30,
+      "breakout_score": 40.7,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/125265342152421"
+    },
+    {
+      "id": 113153293885288,
+      "name": "Teryx Beanie",
+      "creator": "6 ᅠ ᅠ",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 501,
+      "sources": [
+        "Day Rising #30"
+      ],
+      "keywords": [],
+      "best_rank": 30,
+      "breakout_score": 40.6,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/113153293885288"
+    },
+    {
+      "id": 79051349287789,
+      "name": "Fallen Star Crown",
+      "creator": "JuiceStudio",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 800000,
+      "favs": 1260,
+      "sources": [
+        "Day Best #29"
+      ],
+      "keywords": [],
+      "best_rank": 29,
+      "breakout_score": 40.3,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/79051349287789"
+    },
+    {
+      "id": 85629759312362,
+      "name": "[ANIMATED] Horror Dreamcore Eye Face Mask",
+      "creator": "Impulse UGC",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 95,
+      "favs": 5275,
+      "sources": [
+        "KW:mask #20"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 20,
+      "breakout_score": 40.2,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/85629759312362"
+    },
+    {
+      "id": 86860019017790,
+      "name": "israel aura",
+      "creator": "tarhany",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 5018,
+      "sources": [
+        "KW:aura #21"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 21,
+      "breakout_score": 39.9,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/86860019017790"
+    },
+    {
+      "id": 132489699322284,
+      "name": "Wings",
+      "creator": "memories la",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 140,
+      "favs": 1445,
+      "sources": [
+        "KW:wings #29"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 29,
+      "breakout_score": 39.8,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/132489699322284"
+    },
+    {
+      "id": 130401494378299,
+      "name": "born to feel helmet black",
+      "creator": "archiest",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 9028,
+      "sources": [
+        "KW:helmet #1"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 1,
+      "breakout_score": 39.8,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/130401494378299"
+    },
+    {
+      "id": 131536373946103,
+      "name": "Knight Helmet - Open",
+      "creator": "Saving the UGC Society",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 1510,
+      "sources": [
+        "KW:knight #29"
+      ],
+      "keywords": [
+        "knight"
+      ],
+      "best_rank": 29,
+      "breakout_score": 39.6,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/131536373946103"
+    },
+    {
+      "id": 122579724457754,
+      "name": "♡ Cute Mini Y2K Denim Blue Skirt",
+      "creator": "rosepath",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 60,
+      "favs": 928,
+      "sources": [
+        "KW:y2k #30"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 30,
+      "breakout_score": 39.4,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/122579724457754"
+    },
+    {
+      "id": 129442970600130,
+      "name": "Emo Gothic Y2K Glasses Chain Black",
+      "creator": "Only Emo Gothic",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 95,
+      "favs": 8120,
+      "sources": [
+        "KW:chains #8",
+        "KW:y2k #10"
+      ],
+      "keywords": [
+        "chains",
+        "y2k"
+      ],
+      "best_rank": 8,
+      "breakout_score": 39.4,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/129442970600130"
+    },
+    {
+      "id": 82172080254364,
+      "name": "(Left) Silver Chrome Waist Chain",
+      "creator": "R3dux",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 65,
+      "favs": 4117,
+      "sources": [
+        "KW:chains #24"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 24,
+      "breakout_score": 39.2,
+      "low_fav_breakout": true,
+      "copyright_clean_title": false,
+      "url": "https://www.roblox.com/catalog/82172080254364"
+    },
+    {
+      "id": 76609951909769,
+      "name": "bunnyman cursed creepy sinister horror weird",
+      "creator": "lostmedia",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 90,
+      "favs": 8689,
+      "sources": [
+        "KW:cursed #5"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 5,
+      "breakout_score": 38.7,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/76609951909769"
+    },
+    {
+      "id": 93877604670828,
+      "name": "Divine Godly Angelic Wings",
+      "creator": "gothicify",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 140,
+      "favs": 3081,
+      "sources": [
+        "KW:wings #27"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 27,
+      "breakout_score": 38.1,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/93877604670828"
+    },
+    {
+      "id": 17812905231,
+      "name": "Y2k Retro Personality Headphones Silver & Black",
+      "creator": "Tycoon Company",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 3100,
+      "sources": [
+        "KW:y2k #27"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 27,
+      "breakout_score": 38.1,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/17812905231"
+    },
+    {
+      "id": 82506262177515,
+      "name": "Girl Avatar Bundle Shoulder",
+      "creator": "Bundles For People",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 8087,
+      "sources": [
+        "Day Best #11",
+        "Week Best #10",
+        "Day Rising #14"
+      ],
+      "keywords": [],
+      "best_rank": 10,
+      "breakout_score": 37.8,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/82506262177515"
+    },
+    {
+      "id": 135079676737605,
+      "name": "Hollow Knight",
+      "creator": "Nesmetic",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 8860,
+      "sources": [
+        "KW:knight #5"
+      ],
+      "keywords": [
+        "knight"
+      ],
+      "best_rank": 5,
+      "breakout_score": 37.7,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/135079676737605"
+    },
+    {
+      "id": 113259026648744,
+      "name": "Boy Avatar Shoulder",
+      "creator": "MiniMe Dynamics",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 7785,
+      "sources": [
+        "Day Best #25",
+        "Week Best #13",
+        "Day Rising #13"
+      ],
+      "keywords": [],
+      "best_rank": 13,
+      "breakout_score": 36.6,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/113259026648744"
+    },
+    {
+      "id": 93183581073176,
+      "name": "Ghost Mask",
+      "creator": "Anime_UGC",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 90,
+      "favs": 2217,
+      "sources": [
+        "KW:mask #30"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 30,
+      "breakout_score": 35.8,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/93183581073176"
+    },
+    {
+      "id": 73892432995357,
+      "name": "Black Scarf Neck Mask",
+      "creator": "Rektway",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 95,
+      "favs": 4764,
+      "sources": [
+        "KW:mask #25"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 25,
+      "breakout_score": 35.5,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/73892432995357"
+    },
+    {
+      "id": 77255394336471,
+      "name": "Cursed From Monday Shadowed Face",
+      "creator": "ArtiSocial",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 90,
+      "favs": 7140,
+      "sources": [
+        "KW:cursed #18"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 18,
+      "breakout_score": 34.6,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/77255394336471"
+    },
+    {
+      "id": 74643804526528,
+      "name": "Classic Noli Tragedy Mask [OLD Glow]",
+      "creator": "ShadedSmiles Co",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 90,
+      "favs": 5160,
+      "sources": [
+        "KW:mask #26"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 26,
+      "breakout_score": 32.8,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/74643804526528"
+    },
+    {
+      "id": 110726641326457,
+      "name": "Jesus Aura",
+      "creator": "SOULHEAVEN",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 8775,
+      "sources": [
+        "KW:aura #12"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 12,
+      "breakout_score": 32.4,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/110726641326457"
+    },
+    {
+      "id": 96708313304217,
+      "name": "♡ gothic laced ribbon mask white",
+      "creator": "pianokeys",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 95,
+      "favs": 10062,
+      "sources": [
+        "KW:mask #3"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 3,
+      "breakout_score": 31.6,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/96708313304217"
+    },
+    {
+      "id": 121602964174680,
+      "name": "Count Fuggula Cursed Waist Doll",
+      "creator": "iseder",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 65,
+      "favs": 6795,
+      "sources": [
+        "KW:cursed #23"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 23,
+      "breakout_score": 30.6,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/121602964174680"
+    },
+    {
+      "id": 93448468211775,
+      "name": "absorbent matching blue",
+      "creator": "pippo ୨ৎ",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 65,
+      "favs": 8681,
+      "sources": [
+        "Day Best #21",
+        "Week Best #15"
+      ],
+      "keywords": [],
+      "best_rank": 15,
+      "breakout_score": 30.3,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/93448468211775"
+    },
+    {
+      "id": 127788341921145,
+      "name": "anime bunny camohood (◍ ´꒳` ◍)",
+      "creator": "xoi7o",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 8714,
+      "sources": [
+        "Day Rising #15"
+      ],
+      "keywords": [],
+      "best_rank": 15,
+      "breakout_score": 30.2,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/127788341921145"
+    },
+    {
+      "id": 83040254004991,
+      "name": "Curse Mark",
+      "creator": "Late UGC",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 95,
+      "favs": 10225,
+      "sources": [
+        "KW:cursed #4"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 4,
+      "breakout_score": 29.9,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/83040254004991"
+    },
+    {
+      "id": 74991452464943,
+      "name": "Menacing Aura Jojo's Animated",
+      "creator": "[ MULTIVERSE ]",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 4512,
+      "sources": [
+        "KW:aura #30"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 30,
+      "breakout_score": 29.4,
+      "low_fav_breakout": true,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/74991452464943"
+    },
+    {
+      "id": 82748628551739,
+      "name": "cross chain",
+      "creator": "AW UGC",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 7649,
+      "sources": [
+        "KW:chains #22"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 22,
+      "breakout_score": 28.4,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/82748628551739"
+    },
+    {
+      "id": 83389659801057,
+      "name": "Brown Fur Fluffy Winter Earmuffs",
+      "creator": "qliz",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 5793,
+      "sources": [
+        "Week Best #28"
+      ],
+      "keywords": [],
+      "best_rank": 28,
+      "breakout_score": 28.2,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/83389659801057"
+    },
+    {
+      "id": 86404483074277,
+      "name": "V2.0 Christmas Lights (Colored)",
+      "creator": "damagingdragoncat",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 55,
+      "favs": 8775,
+      "sources": [
+        "Day Best #19",
+        "Week Best #17"
+      ],
+      "keywords": [],
+      "best_rank": 17,
+      "breakout_score": 28.2,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/86404483074277"
+    },
+    {
+      "id": 95185642728267,
+      "name": "Earmuffs + Scarf Brown Fluffy Winter Christmas y2k",
+      "creator": "Gatas Only",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 10230,
+      "sources": [
+        "KW:y2k #7"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 7,
+      "breakout_score": 28.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/95185642728267"
+    },
+    {
+      "id": 92702312104894,
+      "name": "1.0 Iced Out Stacked Twin Toys Chain",
+      "creator": "Round 2 NYC",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 6267,
+      "sources": [
+        "KW:chains #28"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 28,
+      "breakout_score": 26.8,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/92702312104894"
+    },
+    {
+      "id": 140362273975016,
+      "name": "Y2k Jeweled Cross Necklaces 3.0 (Gold)",
+      "creator": "#JEWELED",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 5977,
+      "sources": [
+        "KW:y2k #29"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 29,
+      "breakout_score": 26.5,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/140362273975016"
+    },
+    {
+      "id": 137494069288837,
+      "name": "Black Dragon Wings",
+      "creator": "Clover Tree",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 6412,
+      "sources": [
+        "KW:wings #28"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 28,
+      "breakout_score": 26.3,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/137494069288837"
+    },
+    {
+      "id": 112392352424467,
+      "name": "Red Demon Four Eyed Curse",
+      "creator": "TRUEgligreez",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 90,
+      "favs": 6796,
+      "sources": [
+        "KW:cursed #27"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 27,
+      "breakout_score": 26.3,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/112392352424467"
+    },
+    {
+      "id": 106003694317880,
+      "name": "Spider's Brand New Day Full Mask",
+      "creator": "|:| Wall-Crawler’s Wardrobe |:|",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 90,
+      "favs": 6169,
+      "sources": [
+        "KW:mask #29"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 29,
+      "breakout_score": 25.9,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/106003694317880"
+    },
+    {
+      "id": 77412693261562,
+      "name": "Black Torn Waist Coat w/ Chains",
+      "creator": "The BitSquid Fan Club",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 65,
+      "favs": 10697,
+      "sources": [
+        "KW:chains #7"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 7,
+      "breakout_score": 25.2,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/77412693261562"
+    },
+    {
+      "id": 79802642771513,
+      "name": "Girl Emo Avatar",
+      "creator": "shynz",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 10545,
+      "sources": [
+        "Day Best #20",
+        "Week Best #29",
+        "Day Rising #12"
+      ],
+      "keywords": [],
+      "best_rank": 12,
+      "breakout_score": 23.2,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/79802642771513"
+    },
+    {
+      "id": 91595308408602,
+      "name": "Human Anatomy Label Weirdcore Dreamcore Aura (Red)",
+      "creator": "Vellichore",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 7640,
+      "sources": [
+        "KW:aura #29"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 29,
+      "breakout_score": 21.6,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/91595308408602"
+    },
+    {
+      "id": 84801024081185,
+      "name": "shark aura in blue",
+      "creator": "Save",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 8169,
+      "sources": [
+        "KW:aura #28"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 28,
+      "breakout_score": 20.9,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/84801024081185"
+    },
+    {
+      "id": 100467838297249,
+      "name": "Christmas",
+      "creator": "chunky mayo",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 7711,
+      "sources": [
+        "Week Best #30"
+      ],
+      "keywords": [],
+      "best_rank": 30,
+      "breakout_score": 20.4,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/100467838297249"
+    },
+    {
+      "id": 136111341664823,
+      "name": "Shadowed Soul Spirit Qi Fire Ring Back Halo Aura",
+      "creator": "AlexAstral Studios",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 10792,
+      "sources": [
+        "KW:aura #15"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 15,
+      "breakout_score": 20.2,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/136111341664823"
+    },
+    {
+      "id": 106525820556777,
+      "name": "Black Wing ( Right )",
+      "creator": "Crafting UGC",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 140,
+      "favs": 11030,
+      "sources": [
+        "KW:wings #17"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 17,
+      "breakout_score": 18.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/106525820556777"
+    },
+    {
+      "id": 107964139402106,
+      "name": "67 rainbow chain necklace",
+      "creator": "On Clearance",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 11465,
+      "sources": [
+        "KW:chains #14"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 14,
+      "breakout_score": 17.4,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/107964139402106"
+    },
+    {
+      "id": 16080747107,
+      "name": "Heian King of Curses Arms",
+      "creator": "chikn ugc",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 55,
+      "favs": 10824,
+      "sources": [
+        "KW:cursed #22"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 22,
+      "breakout_score": 16.1,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/16080747107"
+    },
+    {
+      "id": 99026660375515,
+      "name": "Studded Yellow Goth Yabujin Y2K Evade Spiked Hood",
+      "creator": "Linphéa",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 10259,
+      "sources": [
+        "KW:y2k #26"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 26,
+      "breakout_score": 15.8,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/99026660375515"
+    },
+    {
+      "id": 14388400042,
+      "name": "CURSE x GLXW 'Ashes' Pendant Chain 1.0",
+      "creator": "CURSE x GLXW",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 12407,
+      "sources": [
+        "KW:cursed #6"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 6,
+      "breakout_score": 15.6,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/14388400042"
+    },
+    {
+      "id": 118698382892148,
+      "name": "Cute Ufo Alien Ship Attack Green Aura Glow👽🚀",
+      "creator": "Little Pain",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 10346,
+      "sources": [
+        "KW:aura #26"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 26,
+      "breakout_score": 15.5,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/118698382892148"
+    },
+    {
+      "id": 16080584631,
+      "name": "King of Curses Scorched Cloth",
+      "creator": "chikn ugc",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 60,
+      "favs": 12557,
+      "sources": [
+        "KW:cursed #7"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 7,
+      "breakout_score": 14.3,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/16080584631"
+    },
+    {
+      "id": 107798422192878,
+      "name": "Fairy Wings",
+      "creator": "NeoCraft Pixel",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 140,
+      "favs": 12757,
+      "sources": [
+        "KW:wings #5"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 5,
+      "breakout_score": 13.8,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/107798422192878"
+    },
+    {
+      "id": 90644173562335,
+      "name": "wing",
+      "creator": "Dodanuki UGC",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 140,
+      "favs": 12460,
+      "sources": [
+        "KW:wings #11"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 11,
+      "breakout_score": 13.5,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/90644173562335"
+    },
+    {
+      "id": 108675636408540,
+      "name": "⊹ Emo Studded Bow & Chained Headband",
+      "creator": "skulltour",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 10942,
+      "sources": [
+        "KW:chains #27"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 27,
+      "breakout_score": 13.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/108675636408540"
+    },
+    {
+      "id": 126696340075766,
+      "name": "Black Fast Military Helmet Kit",
+      "creator": "Shadow Revenants",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 12685,
+      "sources": [
+        "KW:helmet #13"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 13,
+      "breakout_score": 11.7,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/126696340075766"
+    },
+    {
+      "id": 105738972859591,
+      "name": "Aesthetic Raised Y2K Glasses",
+      "creator": "FrostyCherries",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 12632,
+      "sources": [
+        "KW:y2k #23"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 23,
+      "breakout_score": 8.8,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/105738972859591"
+    },
+    {
+      "id": 73342575980321,
+      "name": "Demon Tail Black Devil Y2K Halloween Goth Emo Hell",
+      "creator": "Chibi Couture",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 140,
+      "favs": 12517,
+      "sources": [
+        "KW:y2k #25"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 25,
+      "breakout_score": 8.6,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/73342575980321"
+    },
+    {
+      "id": 73764714382181,
+      "name": "Y2K Star Chain Trendy Low Thin Siren Nerd Glasses",
+      "creator": "chibi dolls cafe",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 95,
+      "favs": 14525,
+      "sources": [
+        "KW:chains #3",
+        "KW:y2k #4"
+      ],
+      "keywords": [
+        "chains",
+        "y2k"
+      ],
+      "best_rank": 3,
+      "breakout_score": 3.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/73764714382181"
+    },
+    {
+      "id": 6036559440,
+      "name": "Riding Helmet - Black Sparkle",
+      "creator": "Mimi_Dev",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 14349,
+      "sources": [
+        "KW:helmet #21"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 21,
+      "breakout_score": 2.6,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/6036559440"
+    },
+    {
+      "id": 116632165344726,
+      "name": "♡ : sweet strawberry sprinkle cupcake w/ frosting",
+      "creator": "pupsie",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 95,
+      "favs": 14621,
+      "sources": [
+        "KW:frost #4"
+      ],
+      "keywords": [
+        "frost"
+      ],
+      "best_rank": 4,
+      "breakout_score": 2.4,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/116632165344726"
+    },
+    {
+      "id": 95774677838427,
+      "name": "*ANIMATED* Weirdcore \"Run\" Text Box Aura",
+      "creator": "•Perfection Studios•",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 55,
+      "favs": 14611,
+      "sources": [
+        "KW:aura #9"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 9,
+      "breakout_score": 2.2,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/95774677838427"
+    },
+    {
+      "id": 74450601740888,
+      "name": "Oldschool Animation Pack Shoulder",
+      "creator": "FaceNorth",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 14655,
+      "sources": [
+        "Day Best #24",
+        "Week Best #18"
+      ],
+      "keywords": [],
+      "best_rank": 18,
+      "breakout_score": 1.5,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/74450601740888"
+    },
+    {
+      "id": 81565816813355,
+      "name": "[GLITCHED] Black Electric Aura Top",
+      "creator": "DAYMENSION",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 15057,
+      "sources": [
+        "KW:aura #19"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 19,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/81565816813355"
+    },
+    {
+      "id": 84358105999481,
+      "name": "Simple Military Helmet",
+      "creator": "FluffyyRae",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 15057,
+      "sources": [
+        "KW:helmet #11"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 11,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/84358105999481"
+    },
+    {
+      "id": 130500650503623,
+      "name": "Black Valk🖤[CODE：7003]🖤Cheap",
+      "creator": "23:58",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 15414,
+      "sources": [
+        "Day Rising #11"
+      ],
+      "keywords": [],
+      "best_rank": 11,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": false,
+      "url": "https://www.roblox.com/catalog/130500650503623"
+    },
+    {
+      "id": 18282597112,
+      "name": "LAPD 90s Riot Helmet",
+      "creator": "Law UGC",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 15845,
+      "sources": [
+        "KW:helmet #4"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 4,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/18282597112"
+    },
+    {
+      "id": 106012774319975,
+      "name": "Static Wolf Head",
+      "creator": "Hlghnoon",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 90,
+      "favs": 16681,
+      "sources": [
+        "Day Rising #3"
+      ],
+      "keywords": [],
+      "best_rank": 3,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/106012774319975"
+    },
+    {
+      "id": 93925027487695,
+      "name": "3.0 Realistic Y2K Neck Fur Collar Beige",
+      "creator": "Peak Street",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 16924,
+      "sources": [
+        "KW:y2k #16"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 16,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/93925027487695"
+    },
+    {
+      "id": 82367619524356,
+      "name": "propeller hat",
+      "creator": "get silly",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 17154,
+      "sources": [
+        "Day Best #14"
+      ],
+      "keywords": [],
+      "best_rank": 14,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/82367619524356"
+    },
+    {
+      "id": 120942680394863,
+      "name": "♡ bow aura",
+      "creator": "avaeta's ugc",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 17267,
+      "sources": [
+        "KW:aura #20"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 20,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/120942680394863"
+    },
+    {
+      "id": 71952845983802,
+      "name": "Winter Scarf w/ Rosary Chains 3.0",
+      "creator": "xThree",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 55,
+      "favs": 17412,
+      "sources": [
+        "KW:chains #11"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 11,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/71952845983802"
+    },
+    {
+      "id": 138491096513196,
+      "name": "OG Alien Galactic MM2 astronaut helmet Raygun beam",
+      "creator": "FEVER’",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 17663,
+      "sources": [
+        "KW:helmet #20"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 20,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/138491096513196"
+    },
+    {
+      "id": 135185992068354,
+      "name": "Cute White Angel Wings",
+      "creator": "Cloud Blast",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 140,
+      "favs": 17718,
+      "sources": [
+        "KW:wings #2"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 2,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/135185992068354"
+    },
+    {
+      "id": 96943282159690,
+      "name": "gold 67 chain necklace",
+      "creator": "On Clearance",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 17926,
+      "sources": [
+        "KW:chains #4"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 4,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/96943282159690"
+    },
+    {
+      "id": 101395496512811,
+      "name": "swat helmet with dog ears",
+      "creator": "aikuo",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 17955,
+      "sources": [
+        "KW:helmet #7"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 7,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/101395496512811"
+    },
+    {
+      "id": 121131647099837,
+      "name": "White Dark Light Chained Heraldic Pendant Neck Fur",
+      "creator": "Divine Messenger",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 17959,
+      "sources": [
+        "KW:chains #16"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 16,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/121131647099837"
+    },
+    {
+      "id": 15415706666,
+      "name": "Green Elf Hat",
+      "creator": "Add+",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 18842,
+      "sources": [
+        "Week Best #25"
+      ],
+      "keywords": [],
+      "best_rank": 25,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/15415706666"
+    },
+    {
+      "id": 79072785183686,
+      "name": "Beret Cap Black Buckle Belt Studded Punk 2000s Y2K",
+      "creator": "Gatas Only",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 18971,
+      "sources": [
+        "KW:y2k #20"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 20,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/79072785183686"
+    },
+    {
+      "id": 129055253489985,
+      "name": "cross chain",
+      "creator": "aurified",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 19504,
+      "sources": [
+        "KW:chains #2"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 2,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/129055253489985"
+    },
+    {
+      "id": 128204743036275,
+      "name": "goth lita doll gas mask",
+      "creator": "doll like innocence",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 95,
+      "favs": 19674,
+      "sources": [
+        "KW:mask #27"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 27,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/128204743036275"
+    },
+    {
+      "id": 93095347285282,
+      "name": "Black Scarf Neck Mask (Low)",
+      "creator": "Rektway",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 55,
+      "favs": 20093,
+      "sources": [
+        "KW:mask #11"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 11,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/93095347285282"
+    },
+    {
+      "id": 99755707652009,
+      "name": "Layered Gold Waist Chain",
+      "creator": "amorea",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 65,
+      "favs": 20431,
+      "sources": [
+        "KW:chains #26"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 26,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/99755707652009"
+    },
+    {
+      "id": 111838079775622,
+      "name": "👻Y2K Emo White Alice Fitted Hat👻",
+      "creator": "djan",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 20902,
+      "sources": [
+        "KW:y2k #3"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 3,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/111838079775622"
+    },
+    {
+      "id": 138072396896936,
+      "name": "Black Chrome Choker Chain",
+      "creator": "Sacred Envoy",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 21312,
+      "sources": [
+        "KW:chains #15"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 15,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": false,
+      "url": "https://www.roblox.com/catalog/138072396896936"
+    },
+    {
+      "id": 121026705834392,
+      "name": "Clean White Motorcross Helmet",
+      "creator": "- Midnight-Studios -",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 21851,
+      "sources": [
+        "KW:helmet #10"
+      ],
+      "keywords": [
+        "helmet"
+      ],
+      "best_rank": 10,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/121026705834392"
+    },
+    {
+      "id": 106391512510357,
+      "name": "Y2K Star Necklace (White)",
+      "creator": "loveanwgel",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 22058,
+      "sources": [
+        "KW:y2k #9"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 9,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/106391512510357"
+    },
+    {
+      "id": 98145245029080,
+      "name": "star aura (black)",
+      "creator": "avaeta's ugc",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 22720,
+      "sources": [
+        "KW:aura #22"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 22,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/98145245029080"
+    },
+    {
+      "id": 126757604055962,
+      "name": "gothic black lace mini skirt 3.0 + emo chain mace",
+      "creator": "our demise",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 60,
+      "favs": 23204,
+      "sources": [
+        "KW:chains #13"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 13,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/126757604055962"
+    },
+    {
+      "id": 17683147768,
+      "name": "Y2K Sunglasses (raised)",
+      "creator": "Tycoon Company",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 23322,
+      "sources": [
+        "KW:y2k #28"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 28,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/17683147768"
+    },
+    {
+      "id": 91370944326188,
+      "name": "Y2K Black Winter Fur Hood in Black",
+      "creator": "raekaro",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 23639,
+      "sources": [
+        "KW:y2k #2"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 2,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/91370944326188"
+    },
+    {
+      "id": 128430656691718,
+      "name": "Y2K Guitar w/ Chain",
+      "creator": "Orbic",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 24342,
+      "sources": [
+        "KW:chains #10",
+        "KW:y2k #12"
+      ],
+      "keywords": [
+        "chains",
+        "y2k"
+      ],
+      "best_rank": 10,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/128430656691718"
+    },
+    {
+      "id": 15058238195,
+      "name": "Iced Out Cuban Link Silver Chain",
+      "creator": "viorrz",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 24665,
+      "sources": [
+        "KW:chains #25"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 25,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/15058238195"
+    },
+    {
+      "id": 125520016047317,
+      "name": "Angel Wings",
+      "creator": "Classic Limiteds",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 24704,
+      "sources": [
+        "KW:wings #24"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 24,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/125520016047317"
+    },
+    {
+      "id": 73707675897123,
+      "name": "Fairy Wings",
+      "creator": "LightMaxxing",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 140,
+      "favs": 24710,
+      "sources": [
+        "KW:wings #15"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 15,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/73707675897123"
+    },
+    {
+      "id": 76687759281618,
+      "name": "Void Hollow Knight Buddy (R)",
+      "creator": "PerroWorks",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 24959,
+      "sources": [
+        "KW:knight #3"
+      ],
+      "keywords": [
+        "knight"
+      ],
+      "best_rank": 3,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/76687759281618"
+    },
+    {
+      "id": 91660469604072,
+      "name": "Red Rose Vintage Lapel Pin With Silver Chains",
+      "creator": "Szeloba",
+      "assetType": 45,
+      "slot": "Front",
+      "floor": 55,
+      "price": 55,
+      "favs": 25976,
+      "sources": [
+        "KW:chains #29"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 29,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/91660469604072"
+    },
+    {
+      "id": 72173440970233,
+      "name": "Christmas Hat Red Santa Holiday New Year Natal 🎅",
+      "creator": "Chibi Couture",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 26027,
+      "sources": [
+        "Day Best #5",
+        "Week Best #2"
+      ],
+      "keywords": [],
+      "best_rank": 2,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/72173440970233"
+    },
+    {
+      "id": 75908917097690,
+      "name": "Comfy Dark Red Christmas Santa Hat",
+      "creator": "vuriae",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 26144,
+      "sources": [
+        "Day Best #9",
+        "Week Best #7"
+      ],
+      "keywords": [],
+      "best_rank": 7,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/75908917097690"
+    },
+    {
+      "id": 17899826050,
+      "name": "Y2K Geek Chic Glasses (Tortoise)",
+      "creator": "polarberrys",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 26553,
+      "sources": [
+        "KW:y2k #19"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 19,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/17899826050"
+    },
+    {
+      "id": 75460469697445,
+      "name": "Comfy Black Christmas Santa Hat",
+      "creator": "vuriae",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 26562,
+      "sources": [
+        "Day Best #18"
+      ],
+      "keywords": [],
+      "best_rank": 18,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/75460469697445"
+    },
+    {
+      "id": 108363403079326,
+      "name": "Y2k Gold Hoops",
+      "creator": "x3 Designs",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 27227,
+      "sources": [
+        "KW:y2k #8"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 8,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/108363403079326"
+    },
+    {
+      "id": 83556819387243,
+      "name": "Cursed Since Monday Face Glowing Eyes - White",
+      "creator": "ArtiSocial",
+      "assetType": 42,
+      "slot": "Face",
+      "floor": 95,
+      "price": 90,
+      "favs": 27381,
+      "sources": [
+        "KW:cursed #19"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 19,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/83556819387243"
+    },
+    {
+      "id": 83794697297571,
+      "name": "3.0 Plaid Scarf Beige Snow Cozy Striped Knit y2k",
+      "creator": "Coast UGC",
+      "assetType": 43,
+      "slot": "Neck",
+      "floor": 55,
+      "price": 55,
+      "favs": 29101,
+      "sources": [
+        "KW:y2k #15"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 15,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/83794697297571"
+    },
+    {
+      "id": 95917669199740,
+      "name": "celebrity bling aura",
+      "creator": "Mega Ugc!",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 29307,
+      "sources": [
+        "KW:aura #13"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 13,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/95917669199740"
+    },
+    {
+      "id": 105348350627301,
+      "name": "Sleep Mask",
+      "creator": "AW UGC",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 29401,
+      "sources": [
+        "KW:mask #22"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 22,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/105348350627301"
+    },
+    {
+      "id": 119153912220117,
+      "name": "Comfy Pink Christmas Santa Hat",
+      "creator": "vuriae",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 30198,
+      "sources": [
+        "Week Best #27"
+      ],
+      "keywords": [],
+      "best_rank": 27,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/119153912220117"
+    },
+    {
+      "id": 140094373109538,
+      "name": "Goat Mask",
+      "creator": "Grame",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 30398,
+      "sources": [
+        "KW:mask #2"
+      ],
+      "keywords": [
+        "mask"
+      ],
+      "best_rank": 2,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/140094373109538"
+    },
+    {
+      "id": 112416963940858,
+      "name": "(ANIMATED) Alya cape",
+      "creator": "Oboreru?",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 31842,
+      "sources": [
+        "Day Rising #21"
+      ],
+      "keywords": [],
+      "best_rank": 21,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/112416963940858"
+    },
+    {
+      "id": 109543446057602,
+      "name": "Brown Leather Beret Hat (Gold)",
+      "creator": "Zentrix UGC",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 32844,
+      "sources": [
+        "Day Best #27",
+        "Week Best #22"
+      ],
+      "keywords": [],
+      "best_rank": 22,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/109543446057602"
+    },
+    {
+      "id": 84181171518044,
+      "name": "Red and Black Angel Wings",
+      "creator": "bucket",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 140,
+      "favs": 33214,
+      "sources": [
+        "KW:wings #8"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 8,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/84181171518044"
+    },
+    {
+      "id": 101664457145124,
+      "name": "[1.0] Tucked Bandana Waist Chain",
+      "creator": "JON.",
+      "assetType": 47,
+      "slot": "Waist",
+      "floor": 65,
+      "price": 65,
+      "favs": 35350,
+      "sources": [
+        "KW:chains #18"
+      ],
+      "keywords": [
+        "chains"
+      ],
+      "best_rank": 18,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/101664457145124"
+    },
+    {
+      "id": 132641613427329,
+      "name": "Black Dark Devil Wings",
+      "creator": "Manwire UGC",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 140,
+      "favs": 36491,
+      "sources": [
+        "KW:wings #6"
+      ],
+      "keywords": [
+        "wings"
+      ],
+      "best_rank": 6,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/132641613427329"
+    },
+    {
+      "id": 131733977411620,
+      "name": "Rob Lucci Haki Aura",
+      "creator": "Grupo Do Lord",
+      "assetType": 44,
+      "slot": "Shoulder",
+      "floor": 55,
+      "price": 55,
+      "favs": 36524,
+      "sources": [
+        "KW:aura #10"
+      ],
+      "keywords": [
+        "aura"
+      ],
+      "best_rank": 10,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/131733977411620"
+    },
+    {
+      "id": 15607064233,
+      "name": "Y2K Bougie Bamboo Hoops | Gold",
+      "creator": "KIKI'S SYNTHETICS",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 37215,
+      "sources": [
+        "KW:y2k #14"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 14,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/15607064233"
+    },
+    {
+      "id": 5829844318,
+      "name": "Become the Cursed Reaper",
+      "creator": "Reverse_Polarity",
+      "assetType": 46,
+      "slot": "Back",
+      "floor": 140,
+      "price": 115,
+      "favs": 39381,
+      "sources": [
+        "KW:cursed #24"
+      ],
+      "keywords": [
+        "cursed"
+      ],
+      "best_rank": 24,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/5829844318"
+    },
+    {
+      "id": 129075478278594,
+      "name": "Raised Spikey Y2k Glasses (Black)",
+      "creator": "loveanwgel",
+      "assetType": 8,
+      "slot": "Hat",
+      "floor": 95,
+      "price": 95,
+      "favs": 39510,
+      "sources": [
+        "KW:y2k #24"
+      ],
+      "keywords": [
+        "y2k"
+      ],
+      "best_rank": 24,
+      "breakout_score": 0.0,
+      "low_fav_breakout": false,
+      "copyright_clean_title": true,
+      "url": "https://www.roblox.com/catalog/129075478278594"
     }
   ]
 };
